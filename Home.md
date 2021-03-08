@@ -1,1 +1,2 @@
-Welcome to the admin2 wiki!
+Ceci est une magnifique page Home la joie et l amour est present alors Inchallah ca passe
+
