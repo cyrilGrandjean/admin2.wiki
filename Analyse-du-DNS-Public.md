@@ -1,1 +1,3 @@
-ici viendra l analyse du DNS public
+# Besoins techniques
+
+Le client aura besoin d'un plan d'adressage IP
