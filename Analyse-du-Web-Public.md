@@ -7,16 +7,9 @@ Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine sta
 1. Apache HTTP Server
 2. Nginx
 3. Tomcat
-{|
-|-
-| A
-| B
-| C
-|-
-| D
-| E
-| F
-|}
+| A | B | C |
+|:-:|:-:|:-:|
+| D | E | F |
 ## Comparatif
 ## Choix de la solution et justification
 # Éléments de configuration
