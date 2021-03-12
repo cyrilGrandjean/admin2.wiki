@@ -10,12 +10,12 @@
 - Mise en place d'un NAT
 - Mise en place de différent role au sein même de l'entreprise
 - Empécher le footprinting: 
-      - Faire en sorte que les routeur transmette un minimum d'information qui pourrait être intercepter par du footprinting
-      - Fermer les ports de serveur qui sont inutiles
-      - Utiliser un IDS qui est un service de detection d'intrusion
-      - Utiliser soit même un footprinting pour connaitre qu'elle information peuvent être recuperer par celui-ci
-      - Ne pas lister les dossier sur un serveur
-      - enregister le domaine de facon anonyme 
+> - Faire en sorte que les routeur transmette un minimum d'information qui pourrait être intercepter par du footprinting
+> - Fermer les ports de serveur qui sont inutiles
+> - Utiliser un IDS qui est un service de detection d'intrusion
+> - Utiliser soit même un footprinting pour connaitre qu'elle information peuvent être recuperer par celui-ci
+> - Ne pas lister les dossier sur un serveur
+> - enregister le domaine de facon anonyme 
 
 
 # justification
