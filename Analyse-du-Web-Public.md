@@ -15,7 +15,7 @@ Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine sta
 | ----------- | --------- | -------- | ----------------- | ------------- | ----------- | --------- | ---------- |
 | Apache      | *****     | *****    | ***               | Windows, Unix | *****       | *****     | *****      |
 | Nginx       | *****     | *****    | *****             | Windows, Unix | *****       | ****      | ****       |
-| Tomcat      | *****     | *****    | ***               | Windows, Unix | ***         | ***       | ***        |
+| IIS         | *****     | *****    | ***               | Windows, Unix | ***         | ***       | ***        |
 | Lighttpd    | *****     | *****    | *****             | Windows, Unix | *****       | ****      | ****       |
 
 ## Choix de la solution et justification
