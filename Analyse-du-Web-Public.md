@@ -7,10 +7,10 @@ Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine sta
 1. Apache HTTP Server
 2. Nginx
 3. Tomcat
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+
+| Serveur Web | Fiabilité | Sécurité | Gestion du trafic | 
+| ----------- | :-------- | -------: | :---------------: |
+
 ## Comparatif
 ## Choix de la solution et justification
 # Éléments de configuration
