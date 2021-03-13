@@ -8,33 +8,39 @@ Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine sta
 1. Apache HTTP Server
 Architecture basée sur des processus. Chaque requête créé un nouveau processus.
 2. Nginx
-Architecture basée sur des évenements. Plusieurs requêtes sont gérées par un thread au sein d'un processus.
+Architecture basée sur des évènements. Plusieurs requêtes sont gérées par un thread au sein d'un processus.
 3. IIS
+Architecture basée sur le traitement de requête. Chaque requête créé un nouveau processus.
+
 
 
 ## Comparatif
 
-  La performance de chaque serveur web a été mesurée par la vitesse de transfert de contenu statique au navigateur web. Nginx est environ 2.5x plus rapide qu'Apache, tout en consommant moins de mémoire. Cependant, pour le contenu dynamique, Nginix n'est pas capable de le traiter en interne comme Apache le fait. Le contenu dynamique est passé à un processus externe (ex: php-fpm) le contenu final sera renvoyé à Nginix. (Le serveur web peut délivrer du contenu dynamique si il est utilisé avec le protocole SCGI (Simple Common Gateway Interface) et le module FastCGI.)
+  La performance de chaque serveur web a été mesurée par la vitesse de transfert de contenu statique au navigateur web. Nginx est environ 2.5x plus rapide qu'Apache, tout en consommant moins de mémoire et Apache est plus rapide qu'IIS et consomme moins de ressource que le serveur windows. Cependant, pour le contenu dynamique, Nginix n'est pas capable de le traiter en interne comme Apache le fait. Le contenu dynamique est passé à un processus externe (ex: php-fpm) le contenu final sera renvoyé à Nginix. (Le serveur web peut délivrer du contenu dynamique si il est utilisé avec le protocole SCGI (Simple Common Gateway Interface) et le module FastCGI.)
 
-  La sécurité des 2 serveurs web est excellente ils sont tout les 2 vastement utilisés.
+  La sécurité des 3 serveurs web est excellente ils sont tout les 3 vastement utilisés. Ils représentent à eux 3 plus de 75% de l'utilisation des serveurs web. Apache (34.3%) Nginx (33.7%) IIS (7.1%) selon les chiffres de W3Techs.
 
-  La Gestion du trafic correspond au nombre de connections par seconde que le serveur web est capable de gérer. Apache de part son architecture plus demandeuse en ressource est moins performant que Nginx.
-
-  Apache et Nginx sont tous les deux disponibles sous Windows et toutes les versions Unix. Cependant Nginx est moins stable sous Windows.
+  La Gestion du trafic correspond au nombre de connections simultanés que le serveur web est capable de gérer. Apache de part son architecture plus demandeuse en ressource est moins performant que Nginx. L'architecture d' Information Internet Service ne lui permet pas de rivaliser avec Apache.
+ 
+  Apache et Nginx sont tous les deux disponibles sous Windows et toutes les versions Unix. Cependant Nginx est moins stable sous Windows. IIS n'est disponible que sous Windows et à été développé en vue de travailler avec le framework .NET et la database MSSQL.
 
   Apache est adaptable en fonction des besoins du clients. En effet, 60 modules officiels chargeable dynamiquement peuvent être installés, il en existe bien d'autre sur internet. Nginx ne fournit pas de modules officiels, il existe cependant des modules développé par des tiers, ceux-ci ne sont pas chargeable dynamiquement. Apache permet également aux utilisateurs non privilégié de créer une configuration supplémentaire par répertoire via des fichiers .htaccess. Cela permet aux utilisateurs de contrôler certains aspect de leur sites web sans modifier la configuration principale.
 
-  De part sa popularité, la documentation disponible pour Apache est plus importante que Nginx.
+  De part leur popularité et le fait qu'il soit open-source, Apache et Nginx sont fortement documenté. De son côté, le support d'IIS n'est fourni que par Microsoft. 
+
+  Apache et Nginx peuvent fonctionner ensemble, Nginx serai configuré comme un reverse proxy afin de protéger le serveur Apache.
 
 
 
  
 | Serveur Web | Performance | Sécurité | Gestion du trafic | Plateforme    | Usage mémoire | Adaptable | Support  |
 | ----------- | ----------- | -------- | ----------------- | ------------- | ------------- | --------- | -------- |
-| Apache      | ****        | *****    | <10k connections  | Windows, Unix | ****          | *****     | *****    |
-| Nginx       | *****       | *****    | >10k connections  | Windows, Unix | *****         | ****      | ****     |
-| IIS         | *****       | *****    | ***               | Windows       | ***           | ***       | ****     |
+| Apache      | ****        | *****    | <Nginx            | Windows, Unix | ****          | *****     | *****    |
+| Nginx       | *****       | *****    | >Apache           | Windows, Unix | *****         | ****      | ****     |
+| IIS         | ***         | *****    | <Apache           | Windows       | ***           | ***       | ***      |
 
 
 ## Choix de la solution et justification
+ 
+  Nous avons choisi de nous orienter vers Apache. Apache est disponible sous Linux et fonctionne parfaitement avec du contenu statique tout comme du contenu dynamique.
 # Éléments de configuration
