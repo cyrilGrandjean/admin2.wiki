@@ -10,7 +10,7 @@ Architecture basée sur des processus. Chaque requête créé un nouveau process
 2. Nginx
 Architecture basée sur des évenements. Plusieurs requêtes sont gérées par un thread au sein d'un processus.
 3. IIS
-4. Lighttpd
+
 
 ## Comparatif
 
@@ -34,7 +34,7 @@ Architecture basée sur des évenements. Plusieurs requêtes sont gérées par u
 | Apache      | ****        | *****    | <10k connections  | Windows, Unix | ****          | *****     | *****    |
 | Nginx       | *****       | *****    | >10k connections  | Windows, Unix | *****         | ****      | ****     |
 | IIS         | *****       | *****    | ***               | Windows       | ***           | ***       | ****     |
-| Lighttpd    | *****       | *****    | *****             | Windows, Unix | *****         | ****      | ***      |
+
 
 ## Choix de la solution et justification
 # Éléments de configuration
