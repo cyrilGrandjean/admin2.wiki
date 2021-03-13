@@ -1,41 +1,25 @@
-#  Besoins techniques
+# Besoin technique
+Le client demande que chaqu'un de c'est employer puisse avoir un accès à leur mail et cela où qu'il soit. Il demande aussi que c'est client puisse avoir à accès au site web de présentation de produits(www.woodytoys.be) et que les revendeur puisse accéder au site de revente (b2b.woodytoys.be)
 
-Le client aura besoin d'un plan d'adressage IP
 
-posséder un fichier de configuration apellé resolv.conf
-car sans cela le resolveur ne pourrait pas être utiliser 
+Identification des besoins
+Pour mettre en place cela une possibilité serait d'utiliser un vps qui contiendra une image docker DNS
+Plusieurs logiciel peuvent être utiliser pour ce faire comme par exemple:
+- AnserX
 
-posséder un fichier named.conf car celui-ci permet de gérer les tables de noms et doit être lancé pendant la procédure d'initialisation du système d'exploitation
+- Bind
+- Registraire de réseau Cisco
+- ...
+Bind:
+Bind est le logiciel dns le plus utilisé, il est totalement libre et est donné avec la plus part des plate forme UNIX et LINUX
 
-Faire des requête DNS au resolveur DNS 
-Utilisation de l'outil dig car cette commande permet d'interoger le serveurs DNS et de diagnostiquer s'il y a un problème dans la résolution de nom
+Dnsmasq:
+Dnsmasq est léger et facile à configurer. Il est fait pour de petite infrastructure, il répond au requète grace à un petit cache local ou en les transmettant à un veritable serveur dns
 
-Chaque client doit avoir en ca possetion une liste des serveurs de noms racines
-solution:
-> garder une liste à jour (pas très performant)
-
-> Utiliser un resolveur DNS
-
-le resolveur DNS Va s'occuper d'éxécuter les requètes DNS à la place des hotes en maintenant la liste des serveur de noms racines à jour et pour que cela soit plus rapide une possibilité de mise en cache peut être envisagé ce qui diminuerait le nombre de requètes devant être faite
-
-Pouvoir faire des questions et des réponses DNS
-Les questions et reponse DNS sont appelé ressource records 
-Utilisation des ressource records car il possède le nom et l'hote ou du domaine qui est concerné par un requête, ainsi que le types de ressource records devant être fait (A, SOA, NS, ...) et le champs qui va permettre au serveur de nom de pouvoir encoder les information demandé
-
-posséder un dossier reprenant tout les noms de domaines, domaines associer, ...
-c est dossier sont appellé fichier de zones 
-Ils sont utiliser car il regroupe beaucoup d'information:
-- Nom de domaines et domaines secondaires associer
-- addresse ip
-- serveur mail
-- enregistre aussi le ressource records
+djbdns:
 
 
 
-# Élément de configuration 
-- [ ] Faire le plan d'adressage IP
-- [ ] resolv.conf
-- [ ] named.conf
-- [ ] résolveur
-- [ ] ressource records
-- [ ] fichier de zones
+choix
+Nous avons décider de nous tourner vers le logiciel Bind qui est le logiciel le plus utilisé, de plus il est très flexible et complet. De plus Bind est open source ce qui veut dire que si nous le désirons nous pouvons y ajouter des fonctionnalité.
+Comme il est très largement utilisé, il y a une grande communauté sur les réseau ce qui veut dire qu'il est beaucoup plus facile et rapide de trouver de l'aide ou des information concernant la configuration
