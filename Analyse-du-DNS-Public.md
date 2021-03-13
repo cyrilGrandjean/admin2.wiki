@@ -2,13 +2,15 @@
 
 Le client aura besoin d'un plan d'adressage IP
 
-Des ip fixe seront utiliser pr implémenter l adressage
-les postes bénéficie -> accès service interne/externe
+posséder un fichier de configuration apellé resolv.conf
+car sans cela le resolveur ne pourrait pas être utiliser 
+
+posséder un fichier named.conf car celui-ci permet de gérer les tables de noms et doit être lancé pendant la procédure d'initialisation du système d'exploitation
 
 Faire des requête DNS au resolveur DNS 
-Utilisation de l'outil dig
+Utilisation de l'outil dig car cette commande permet d'interoger le serveurs DNS et de diagnostiquer s'il y a un problème dans la résolution de nom
 
-Chaque client doit avoir en ca possetion une liste des seurveurs de noms racines
+Chaque client doit avoir en ca possetion une liste des serveurs de noms racines
 solution:
 > garder une liste à jour (pas très performant)
 
@@ -32,6 +34,8 @@ Ils sont utiliser car il regroupe beaucoup d'information:
 
 # Élément de configuration 
 - [ ] Faire le plan d'adressage IP
+- [ ] resolv.conf
+- [ ] named.conf
 - [ ] résolveur
 - [ ] ressource records
 - [ ] fichier de zones
