@@ -13,6 +13,7 @@ Utilisation de l'outil dig
 possetion de la liste:
 > garder une liste à jour (pas très performant)
 > Utiliser un resolveur DNS
+
 Les questions et reponse DNS sont appelé ressource records 
 
 # justification solution
