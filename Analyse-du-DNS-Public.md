@@ -3,7 +3,8 @@ Le client demande que chaqu'un de c'est employer puisse avoir un accès à leur 
 
 
 # Identification des besoins
-Pour mettre en place cela une possibilité serait d'utiliser un vps qui contiendra une image docker DNS
+Mise en place d'un serveur mail(mx)
+Mise en place d'un vps qui contiendra une image docker DNS
 Plusieurs logiciel peuvent être utiliser pour ce faire comme par exemple:
 - AnserX
 - Bind
