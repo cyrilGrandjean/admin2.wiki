@@ -43,6 +43,7 @@ Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en
 * Mécanisme de sécurité inadéquat
 
 ### Qmail
+un MTA pour linux et autre dérivés d'Unix. Il possède la même utilitée que sendmail mais possède une architecture modulaire.
 #### Avantages
 * sécurité convenable
 * Compatible avec sendmail
