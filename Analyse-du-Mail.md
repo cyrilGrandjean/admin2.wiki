@@ -12,22 +12,22 @@ pour le MTA (SMTP)
  3. postfix 	Service SMTP open source crée en 1995
 
 pour le MDA (IMAP/POP)
- 1. procmail	crée en 1990
- 2. dovecot		cree en 2002
+ 1. procmail	crée en 1990 (service MDA)
+ 2. dovecot		cree en 2002 (Service IMAP et POP incluant un MDA)
 ## Comparatif
 ### Postfix
 Un MTA gratuit et open source le plus couramment utilisé pour décider des itinéraires et envoyer des e-mails. Il s'agit d'un serveur de messagerie multiplateforme qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveur et client, dans lesquels les programmes serveur s'exécutent principalement dans le backend et les programmes client sont appelés par l'administrateur système ou les programmes utilisateur.
 
 #### Avantages
-Serveur de messagerie orienté sécurité
-Fournit une documentation détaillée
-Fonctionne bien dans les opérations de mise en file d'attente élevée
-Fournit la compatibilité Sendmail
-Développement actif
-Configuration est simple, selon les paramètres du fichier de configuration
+* Serveur de messagerie orienté sécurité
+* Fournit une documentation détaillée
+* Fonctionne bien dans les opérations de mise en file d'attente élevée
+* Fournit la compatibilité Sendmail
+* Développement actif
+* Configuration est simple, selon les paramètres du fichier de configuration
 
 #### inconvénients
-Difficile à personnaliser selon les besoins des utilisateurs
+* Difficile à personnaliser selon les besoins des utilisateurs
 
 ### Sendmail
 Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
