@@ -1,1 +1,1 @@
-ici viendra l'etat de configuration du mail
+# Etat de focntionnement
