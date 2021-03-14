@@ -48,7 +48,7 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 # Éléments de configuration
 
-- [] Configurer Apache pour l'hébergement d'un site statique (vitrine)
-- [] Configurer Apache pour l'hébergement du site dynamique B2B
-- [] Configurer Apache pour l'hébergement de l'ERP (accessible uniquement depuis le réseau local de Woodytoys) 
+- [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
+- [ ] Configurer Apache pour l'hébergement du site dynamique B2B
+- [ ] Configurer Apache pour l'hébergement de l'ERP (accessible uniquement depuis le réseau local de Woodytoys) 
  
