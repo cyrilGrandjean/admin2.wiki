@@ -17,7 +17,7 @@ pour le MDA (IMAP/POP)
  2. dovecot		cree en 2002 (Service IMAP et POP incluant un MDA)
 
 ## Comparatif
-###Pour le MTA
+### Pour le MTA
 #### Sendmail
 Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
 
