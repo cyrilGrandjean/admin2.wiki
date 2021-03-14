@@ -7,9 +7,9 @@ elle possède déjà les deux adresses suivantes:
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
 pour le MTA (SMTP)
- 1. sendmail
- 2. qmail
- 3. postfix
+ 1. sendmail	Service SMTP open source 
+ 2. qmail		Service SMTP open source
+ 3. postfix 	Service SMTP open source
 
 pour le MDA (IMAP/POP)
  1. procmail
