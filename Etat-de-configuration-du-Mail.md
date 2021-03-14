@@ -1,1 +1,1 @@
-# Etat de focntionnement
+# Etat de fonctionnement
