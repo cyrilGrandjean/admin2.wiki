@@ -28,3 +28,7 @@
 - Enregistrer sont domaine de facon anonyme permettra d'empécher le WHOIS, car celui permet d'obtenir des information sur des addresse IP et des noms de domaines 
 - Pour enmpécher le Ddos, il faut mettre en place une architecture réseau redondante ce qui permet que si un serveur devait être attaquer l'autres pourrait prendre le relait 
 - Une mise en place d'un serveur tampon peut aussi être une solution car il permettrait de filtrer et de nettoyer le trafic ce qui limitera les menaces pouvant s'attaquer au serveur 
+
+# risque résiduel
+- panne de service
+- destruction physique du matériel
