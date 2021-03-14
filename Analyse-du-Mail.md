@@ -7,12 +7,11 @@ elle possède déjà les deux adresses suivantes:
 ## Descriptif des solutions possibles
 pour le MTA (SMTP)
  1. sendmail
- 2.
- 3.
+ 2. qmail
+ 3. postfix
 pour le MDA (IMAP/POP)
- 1. 
- 2.
- 3.
+ 1. procmail
+ 2. dovecot
 ## Comparatif
 ## Choix, descriptif précis et justification de la solution
 ## Eléments de configuration
