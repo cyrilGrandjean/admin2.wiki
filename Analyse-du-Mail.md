@@ -51,6 +51,10 @@ Un MTA gratuit et open source le plus couramment utilisé pour décider des itin
 ##### Inconvénients
 * Difficile à personnaliser selon les besoins des utilisateurs
 
+###Pour le MDA
+#### 1. procmail
+#### 2. dovecot
+
 
 
 ## Choix, descriptif précis et justification de la solution
