@@ -1,1 +1,1 @@
-ici viendra l'état de configuration du réseaux interne
+# Etat de fonctionnement
