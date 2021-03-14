@@ -7,7 +7,9 @@
 
   Les comptables disposent d'un poste téléphonique par bureau (2). Ils peuvent joindre tous les départements interne sauf le directeur, ils peuvent aussi joindre l'extérieur. Chaque poste possède 2 numéros un numéro spécifique au bureau et un autre qui fera sonner les 2 téléphones.
 
+  Les commerciaux disposent de smartphones, ils peuvent joindre l'extérieur et tous les départements en interne sauf le directeur.
 
+  Le directeur dispose d'un poste téléphonique il peut joindre tous les autres postes en interne et l'extérieur. Tous les appels vers le directeur sont redirigé vers la secrétaire (sauf la secrétaire).  
 
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
