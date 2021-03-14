@@ -64,3 +64,9 @@ Pour les MTA, nous allons utiliser Postfix. Il possède une documentation détai
 Pour les MDA, nous allons utiliser Dovecot qui permet de mettre en place le service POP3 et IMAP. Il a été développer de tels façons a favoriser la sécurité.
 
 ## Eléments de configuration
+Pour MTA:
+[ ] installer Postfix
+[ ] configurer le service
+Pour DMA:
+[ ] installer dovecot-imapd et dovecot-pop3d
+[ ] configurer le service.
