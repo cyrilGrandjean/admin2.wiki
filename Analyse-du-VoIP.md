@@ -20,7 +20,7 @@ L'entreprise Woodytoys à besoin d'un pbx (private branch exchange).
 2. Elastix/3CX logiciel open source créé en 2006 racheté en 2016 par 3CX
 3. 
 ## Comparatif
-###**Asterisk/FreePBX**
+### **Asterisk/FreePBX**
 Plateforme:
 Linux, FreeBSD
 Fonctionnalités:
@@ -43,7 +43,7 @@ FreePBX propose des modules afin de customiser le service en fonction des besoin
 Popularité:
 Utilisé par plus de 1 000 000 d'entreprises (PME et GE).
 
-###**Elastix/3CX**
+### **Elastix/3CX**
 
 ## Choix, descriptif précis et justification de la solution
 ## Eléments de configuration
