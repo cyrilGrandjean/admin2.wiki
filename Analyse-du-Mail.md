@@ -9,6 +9,7 @@ pour le MTA (SMTP)
  1. sendmail
  2. qmail
  3. postfix
+
 pour le MDA (IMAP/POP)
  1. procmail
  2. dovecot
