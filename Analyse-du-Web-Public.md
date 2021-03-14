@@ -1,10 +1,12 @@
 # Besoins techniques
 Le client désire utiliser un outil ERP pour la gestion des contacts clients, des commandes, des stocks et l’organisation de la production. L'ERP doit être accessible uniquement via le réseau interne.
-Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine statique (www.woodytoys.be) et un site dynamique destiné aux revendeurs (b2b.woodytoys.be)  
+Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine statique (www.woodytoys.be) et un site dynamique destiné aux revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
 
 # Identification des Solutions possibles
 
 ## Descriptif des solutions possibles
+
+**Pour le serveur web:**
 1. Apache HTTP Server
 Architecture basée sur des processus. Chaque requête créé un nouveau processus.
 2. Nginx
@@ -42,5 +44,6 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 ## Choix de la solution et justification
  
-  Nous avons choisi de nous orienter vers Apache. Apache est disponible sous Linux et fonctionne parfaitement avec du contenu statique tout comme du contenu dynamique.
+  Nous avons choisi de nous orienter vers Apache. Apache est disponible sous Linux et fonctionne parfaitement avec du contenu statique tout comme du contenu dynamique. Apache est capable de traiter du PHP sans passer par un processus externe.
 # Éléments de configuration
+-[ ]
