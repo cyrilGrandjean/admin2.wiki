@@ -1,10 +1,10 @@
-Risque
+# Risque
 - Le standard SMTP envoie les mail de manière non crypté et sans authentification, chaque message étant donc exposer à la vue de n'importe qui
 - usurpation du noms de c'est colaborateur 
 - déviation des réponse
 - utilisation d'un mail d'un collaborateur en créen une addresse très proche de l'original
 
-contre mesure
+# contre mesure
 - utiliser ssl/tls (secure sockets layer)
 - utiliser STARTTLS 
 - utiliser SPF 
@@ -26,3 +26,6 @@ SPF permet d'empécher les envoies de mail de n'importe où dans le monde ce qui
 
 DKIM offre une cryptographie grâce à une signature numérique. Cette signature ne sera connue que par le serveur et seul les mail ayant la bonne clef ne seront pas qualifier de spam
 
+# Risque résiduel 
+- Si les utilisateurs de mails ne font pas attention et clic sur des liens noms sécuriser dans des mails
+- Si certain utilisateur c'est mail ce font voler leur information
