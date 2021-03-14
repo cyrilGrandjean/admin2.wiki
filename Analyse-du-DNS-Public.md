@@ -5,9 +5,9 @@ Il demande que c'est client puisse avoir à accès au site web de présentation 
 # Identification des besoins
 Mise en place d'un vps qui contiendra une image docker DNS
 Plusieurs service peuvent être utiliser pour ce faire comme par exemple:
-- AnserX
 - Bind
-- Registraire de réseau Cisco
+- Dnsmasq
+- djbdns
 - ...
 
 Bind:
