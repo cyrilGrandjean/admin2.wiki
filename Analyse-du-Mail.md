@@ -18,7 +18,7 @@ pour le MDA (IMAP/POP)
 
 ## Comparatif
 ### Pour le MTA
-#### Sendmail
+#### 1. Sendmail
 Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
 
 ##### Avantages
@@ -30,14 +30,14 @@ Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en
 * Difficile à personnaliser
 * Mécanisme de sécurité inadéquat
 
-#### Qmail
+#### 2. Qmail
 un MTA pour linux et autre dérivés d'Unix. Il possède la même utilitée que sendmail mais possède une architecture modulaire.
 ##### Avantages
 * sécurité convenable
 * Compatible avec sendmail
 ##### Inconvénients
 * 
-#### Postfix
+#### 3. Postfix
 Un MTA gratuit et open source le plus couramment utilisé pour décider des itinéraires et envoyer des e-mails. Il s'agit d'un serveur de messagerie multiplateforme qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveur et client, dans lesquels les programmes serveur s'exécutent principalement dans le backend et les programmes client sont appelés par l'administrateur système ou les programmes utilisateur.
 
 ##### Avantages
