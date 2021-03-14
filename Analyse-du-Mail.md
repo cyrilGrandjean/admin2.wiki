@@ -55,7 +55,7 @@ Un MTA gratuit et open source le plus couramment utilisé pour décider des itin
 #### 1. procmail
 un utilitaire de traitement des e-mails, qui peut aider à filtrer les e-mails. Il peut trier le courrier entrant en fonction de l'expéditeur, de la ligne d'objet, de la longueur du message, des mots-clés du message, etc.
 #### 2. dovecot
-
+un serveur de messagerie open source IMAP et POP3 pour les systèmes de type Linux / UNIX, écrit avec la sécurité avant tout.
 
 
 ## Choix, descriptif précis et justification de la solution
