@@ -1,1 +1,1 @@
-ici viendra l'etat de configuration du VoIP
+# Etat de fonctionnement
