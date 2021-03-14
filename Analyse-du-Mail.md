@@ -30,17 +30,17 @@ Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en
 * Difficile à personnaliser
 * Mécanisme de sécurité inadéquat
 
-### Qmail
+#### Qmail
 un MTA pour linux et autre dérivés d'Unix. Il possède la même utilitée que sendmail mais possède une architecture modulaire.
-#### Avantages
+##### Avantages
 * sécurité convenable
 * Compatible avec sendmail
-#### Inconvénients
+##### Inconvénients
 * 
-### Postfix
+#### Postfix
 Un MTA gratuit et open source le plus couramment utilisé pour décider des itinéraires et envoyer des e-mails. Il s'agit d'un serveur de messagerie multiplateforme qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveur et client, dans lesquels les programmes serveur s'exécutent principalement dans le backend et les programmes client sont appelés par l'administrateur système ou les programmes utilisateur.
 
-#### Avantages
+##### Avantages
 * Serveur de messagerie orienté sécurité
 * Fournit une documentation détaillée
 * Fonctionne bien dans les opérations de mise en file d'attente élevée
@@ -48,7 +48,7 @@ Un MTA gratuit et open source le plus couramment utilisé pour décider des itin
 * Développement actif
 * Configuration est simple, selon les paramètres du fichier de configuration
 
-#### Inconvénients
+##### Inconvénients
 * Difficile à personnaliser selon les besoins des utilisateurs
 
 
