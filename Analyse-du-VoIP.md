@@ -9,11 +9,38 @@
 
   Les commerciaux disposent de smartphones, ils peuvent joindre l'extérieur et tous les départements en interne sauf le directeur.
 
-  Le directeur dispose d'un poste téléphonique il peut joindre tous les autres postes en interne et l'extérieur. Tous les appels vers le directeur sont redirigé vers la secrétaire (sauf la secrétaire).  
+  Le directeur dispose d'un poste téléphonique il peut joindre tous les autres postes en interne et l'extérieur. Tous les appels vers le directeur sont redirigé vers la secrétaire (sauf la secrétaire).
+
+  Les employés doivent avoir une messagerie vocale personnalisée.  
 
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
-L'entreprise Woodytoys à besoin d'un pbx(private branch exchange)
+L'entreprise Woodytoys à besoin d'un pbx (private branch exchange).
+1. Asterisk/FreePBX logiciel open source créé en 1999 
+2. Elastix
+3. 
 ## Comparatif
+
+Fonctionnalités:
+* Possibilité de laisser des messages vocaux
+* Appel de conférence
+* Interactive voice response (IVR), possibilité d'interagir avec l'appareil via la voix
+* Transfert d'appel automatique
+* Calendrier
+* appels vidéos
+* Transfert d'appel
+
+Compatibilité:
+* téléphone VoIP => oui
+* softphone => oui 
+* smartphone => oui (via une app)
+
+Adaptable:
+FreePBX propose des modules afin de customiser le service en fonction des besoins du client. Ces modules sont cependant payants.
+
+Popularité:
+Utilisé par plus de 1 000 000 d'entreprises (PME et GE).
+
+
 ## Choix, descriptif précis et justification de la solution
 ## Eléments de configuration
