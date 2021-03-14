@@ -1,1 +1,1 @@
-ici viendra l'état de configuration du DNS Public
+# Etat de focntionnement
