@@ -7,14 +7,18 @@ elle possède déjà les deux adresses suivantes:
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
 pour le MTA (SMTP)
- 1. sendmail	Service SMTP open source 
- 2. qmail		Service SMTP open source
- 3. postfix 	Service SMTP open source
+ 1. sendmail	Service SMTP open source crée en 1983
+ 2. qmail		Service SMTP open source crée en 1998
+ 3. postfix 	Service SMTP open source crée en 1995
 
 pour le MDA (IMAP/POP)
- 1. procmail
- 2. dovecot
+ 1. procmail	crée en 1990
+ 2. dovecot		cree en 2002
 ## Comparatif
+Postfix est le MTA (Mail Transfer Agent) gratuit et open source le plus couramment utilisé pour décider des itinéraires et envoyer des e-mails. Il s'agit d'un serveur de messagerie multiplateforme qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveur et client, dans lesquels les programmes serveur s'exécutent principalement dans le backend et les programmes client sont appelés par l'administrateur système ou les programmes utilisateur.
+
+Sendmail est un MTA à usage général utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
+
 
 ## Choix, descriptif précis et justification de la solution
 ## Eléments de configuration
