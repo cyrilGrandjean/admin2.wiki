@@ -4,6 +4,7 @@ La société souhaite fournir une adresse mail à chacun de ses employés sous l
 elle possède déjà les deux adresses suivantes:
 * contact@woodytoys.be (redirigée chez la secrétaire)
 * b2b@woddytoys.be (redirigée sur les commerciaux)
+
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
 pour le MTA (SMTP)
@@ -16,15 +17,16 @@ pour le MDA (IMAP/POP)
  2. dovecot		cree en 2002 (Service IMAP et POP incluant un MDA)
 
 ## Comparatif
-### Sendmail
+###Pour le MTA
+#### Sendmail
 Un MTA à usage généralement utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
 
-#### Avantages
+##### Avantages
 * Portabilité
 * Souplesse
 * Facile à configurer
 
-#### Inconvénients
+##### Inconvénients
 * Difficile à personnaliser
 * Mécanisme de sécurité inadéquat
 
