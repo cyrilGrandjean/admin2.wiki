@@ -1,7 +1,8 @@
 A modifier:
--comment rajouter du php avec apache
--enlever ERP
--éléments de config ajouter php
+- Comment rajouter du php avec apache
+- Enlever ERP
+- Eléments de config ajouter php
+- Ajouter sources pour la comparaison
 # Besoins techniques
 Le client utilise un outil ERP pour la gestion des contacts clients, des commandes, des stocks et l’organisation de la production. L'ERP doit être accessible uniquement via le réseau interne.
 Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine statique (www.woodytoys.be) et un site dynamique destiné aux revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
