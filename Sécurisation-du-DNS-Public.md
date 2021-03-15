@@ -1,5 +1,6 @@
-# Risque
-- attaque venant de l'extérieur du réseau
+# Risque "plus precis pour le dns"
+- attaque venant de l'extérieur du résea
+cache poisenng enpoisonner ke cache
 - attaque venant de l'intérieur du réseau
 - footprinting (qui récupère nom de domaine, nom d'ordinateur DNS et les adresse IP)
 - attaque par déni de service (suppression d'un service en l'inondant de requêtes)
@@ -7,8 +8,8 @@
 - redirection (rediriger requête vers un autres serveur
 
 # contre-mesure 
-- Mise en place d'un NAT
-- Mise en place de différent rôle au sein même de l'entreprise
+- Mise en place d'un NAT "pas vraiment pour la secu"
+- Mise en place de différent rôle au sein même de l'entreprise "trop generiqe"
 - Empêcher le footprinting: 
 > - Faire en sorte que les routeurs transmettent un minimum d'information qui pourrait être intercepter par du footprinting
 > - Fermer les ports de serveur qui sont inutilisé
