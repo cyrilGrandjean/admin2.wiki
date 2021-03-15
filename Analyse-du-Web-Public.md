@@ -1,5 +1,5 @@
 A modifier:
-- Comment rajouter du php avec apache
+- Comment php est géré avec apache
 - Enlever ERP
 - Eléments de config ajouter php
 - Ajouter sources pour la comparaison
