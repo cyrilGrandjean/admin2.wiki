@@ -68,7 +68,7 @@ Adaptable:
 Popularité:
 3CX est populaire auprès de nombreuses grandes entreprises comme Pepsi, Hugo Boss, Harley Davidson, Mitsubishi, Boeing.
 
-## Choix, descriptif précis et justification de la solution
+## Choix et justification de la solution
 Nous avons choisi Asterisk/FreePBX car il répond aux critères de Woodytoys. 
   - Il permet d'enregistrer une messagerie vocale personnalisée
   - Il est disponible en version ordinateur pour la secrétaire (softphone)
