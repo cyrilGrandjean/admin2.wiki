@@ -25,25 +25,49 @@ Plateforme:
 Linux, FreeBSD
 Fonctionnalités:
 * Possibilité de laisser des messages vocaux
-* Appel de conférence
+* Appels de groupe
 * Interactive voice response (IVR), possibilité d'interagir avec l'appareil via la voix
 * Transfert d'appel automatique
 * Calendrier
-* appels vidéos
+* Appels vidéos
 * Transfert d'appel
+* Partage d'écran
 
 Compatibilité:
-* téléphone VoIP => oui
-* softphone => oui 
-* smartphone => oui (via une app)
+* Téléphone VoIP => oui
+* Softphone => oui 
+* Smartphone => oui (via une app)
 
 Adaptable:
 FreePBX propose des modules afin de customiser le service en fonction des besoins du client. Ces modules sont cependant payants.
 
 Popularité:
-Utilisé par plus de 1 000 000 d'entreprises (PME et GE).
+Utilisé par plus de 1 000 000 d'entreprises (PME et GE). Grâce à sa popularité la documentation.
 
 ### **Elastix/3CX**
+Plateforme:
+Linux
+Fonctionnalités:
+* Transfert d'appel
+* Appels vidéos
+* Appels de groupe
+* Partage d'écran
+* Intégration Outlook
+* Possibilité de laisser des messages vocaux
+* Intégration Microsoft 365
+* Gestion de messages Facebook
+
+Compatibilité:
+* Téléphone VoIP => oui
+* Softphone => oui 
+* Smartphone => oui (via une app)
+
+Adaptable:
+3CX n'est pas bien adaptable, il existe 3 plans tarifaires avec différentes options. La première année peut être gratuite mais le nombre de fonctionnalités sont réduite de moitié. Le tarif dépend du nombre d'utilisateurs par mois. 
+
+Popularité:
+3CX est populaire auprès de nombreuses grandes entreprises comme Pepsi, Hugo Boss, Harley Davidson, Mitsubishi, Boeing.
 
 ## Choix, descriptif précis et justification de la solution
+Asterisk/FreePBX
 ## Eléments de configuration
