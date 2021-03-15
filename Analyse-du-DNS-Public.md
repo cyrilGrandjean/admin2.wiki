@@ -1,4 +1,4 @@
-# Besoin technique "besoin précis SOA,..."
+# Besoin technique "besoin précis SOA,... pas le cdc"
 Il demande que ces clients puissent avoir accès au site web de présentation de produits(www.woodytoys.be) et que les revendeurs puissent accéder au site de revente (b2b.woodytoys.be)
 
 "pas parler de docker"
