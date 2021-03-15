@@ -1,3 +1,10 @@
+A modifier:
+- Enlever les fonctionnalités
+- décrire les besoins (serveur voip, ...)
+- Préciser l'intro
+- Préciser pq on ne prend pas 3CX
+- les appels vers l'extérieur implique le DNS préciser
+     
 # Besoin techniques
   Le client désire un configuration VoIP. 
 
