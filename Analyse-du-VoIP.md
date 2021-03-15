@@ -76,18 +76,18 @@ Nous avons choisi Asterisk/FreePBX car il répond aux critères de Woodytoys.
   - Il permet de redirigé les appels destinés au directeur vers la secrétaire 
 
 ## Eléments de configuration
-[ ] Configurer les postes téléphoniques fixes des ouvriers (ils peuvent appeler tout le monde en interne)
-[ ] Configurer le softphone de la secrétaire
-  [ ] Autorisez les appels externes
-  [ ] Rediriger les appels internes destinés au directeur sur le softphone de la secrétaire
-[ ] Configurer les 2 postes téléphoniques des comptables
-  [ ] Autoriser les appels vers l'extérieur 
-  [ ] Un numéro par poste
-  [ ] Un numéro commun au 2 postes (qui appelle les 2 téléphones)
-[ ] Configurer les smartphones des commerciaux
-  [ ] Ils peuvent joindre l'extérieur
-  [ ] Ils peuvent joindre tous les départements en interne
-[ ] Configurer le poste téléphonique du directeur
-  [ ] Il peut appeler n'importe qui en interne comme en externe
-  [ ] Tout appel qui est destiné au directeur sera d'abord reçu par la secrétaire
-[ ] Mettre en place une messagerie vocale pour chaque employé
+- [ ] Configurer les postes téléphoniques fixes des ouvriers (ils peuvent appeler tout le monde en interne)
+- [ ] Configurer le softphone de la secrétaire
+   - [ ] Autorisez les appels externes
+   - [ ] Rediriger les appels internes destinés au directeur sur le softphone de la secrétaire
+- [ ] Configurer les 2 postes téléphoniques des comptables
+   - [ ] Autoriser les appels vers l'extérieur 
+   - [ ] Un numéro par poste
+   - [ ] Un numéro commun au 2 postes (qui appelle les 2 téléphones)
+- [ ] Configurer les smartphones des commerciaux
+   - [ ] Ils peuvent joindre l'extérieur
+   - [ ] Ils peuvent joindre tous les départements en interne
+- [ ] Configurer le poste téléphonique du directeur
+   - [ ] Il peut appeler n'importe qui en interne comme en externe
+   - [ ] Tout appel qui est destiné au directeur sera d'abord reçu par la secrétaire
+- [ ] Mettre en place une messagerie vocale pour chaque employé
