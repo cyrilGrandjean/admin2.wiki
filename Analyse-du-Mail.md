@@ -66,10 +66,10 @@ Pour les MDA, nous allons utiliser Dovecot qui permet de mettre en place le serv
 ## Eléments de configuration
 Pour MTA:
 
-[ ] installer Postfix
-[ ] configurer le service
+installer Postfix
+configurer le service
 
 Pour DMA:
 
-[ ] installer dovecot-imapd et dovecot-pop3d
-[ ] configurer le service.
+installer dovecot-imapd et dovecot-pop3d
+configurer le service.
