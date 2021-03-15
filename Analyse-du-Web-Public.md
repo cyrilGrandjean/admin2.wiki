@@ -44,12 +44,19 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 ## Choix de la solution et justification
  
-  Nous avons choisi de nous orienter vers Apache. Apache est disponible sous Linux et fonctionne parfaitement avec du contenu statique tout comme du contenu dynamique. Apache est capable de traiter du PHP sans passer par un processus externe.
+  Nous avons choisi de nous orienter vers Apache. L'hébergeur web est parfait pour Woodytoys. Les différents sites web de l'entreprise sont codés en HTML/CSS (statique) et PHP/MySQL (dynamique). Apache n'a aucun problème à traiter du PHP en interne.
+
+  Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys. Il fournira un hébergement stable, rapide d'accès et performant.
+
+  De part ses nombreux modules, Apache peut être configuré dynamiquement selon les besoins de Woodytoys.
+
+  Enfin, Apache est très bien sécurisé ce qui en fait aujourd'hui l'hébergeur web le plus utilisé au monde.
 
 # Éléments de configuration
 
 - [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
 - [ ] Configurer Apache pour l'hébergement du site dynamique B2B
-- [ ] Configurer Apache pour l'hébergement de l'ERP (accessible uniquement depuis le réseau local de Woodytoys)
+- [ ] Configurer Apache pour l'hébergement de l'ERP 
+  - [ ] Accessible seulement depuis le réseau local de Woodytoys
 - [ ] ***Bonus:** Configurer Nginx comme reverse proxy*
  
