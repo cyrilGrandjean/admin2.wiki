@@ -18,7 +18,7 @@
 L'entreprise Woodytoys à besoin d'un pbx (private branch exchange).
 1. Asterisk/FreePBX logiciel open source créé en 1999 
 2. Elastix/3CX logiciel open source créé en 2006 racheté en 2016 par 3CX
-3. 
+
 ## Comparatif
 ### **Asterisk/FreePBX**
 Plateforme:
