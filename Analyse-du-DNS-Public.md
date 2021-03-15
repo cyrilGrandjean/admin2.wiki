@@ -1,5 +1,5 @@
 # Besoin technique
-Il demande que c'est client puisse avoir à accès au site web de présentation de produits(www.woodytoys.be) et que les revendeur puisse accéder au site de revente (b2b.woodytoys.be)
+Il demande que ces clients puisse avoir accès au site web de présentation de produits(www.woodytoys.be) et que les revendeur puisse accéder au site de revente (b2b.woodytoys.be)
 
 
 # Identification des besoins
