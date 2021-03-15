@@ -76,7 +76,8 @@ Nous avons choisi Asterisk/FreePBX car il répond aux critères de Woodytoys.
   - Il permet de redirigé les appels destinés au directeur vers la secrétaire 
 
 ## Eléments de configuration
-- [ ] Configurer les postes téléphoniques fixes des ouvriers (ils peuvent appeler tout le monde en interne)
+- [ ] Configurer les postes téléphoniques fixes des ouvriers
+   - [ ] Autorisez les appels internes
 - [ ] Configurer le softphone de la secrétaire
    - [ ] Autorisez les appels externes
    - [ ] Rediriger les appels internes destinés au directeur sur le softphone de la secrétaire
