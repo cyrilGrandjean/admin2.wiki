@@ -1,9 +1,8 @@
 # Besoin techniques
-La société souhaite fournir une adresse mail à chacun de ses employés sous le format suivant: nom.prenom@woodytoys.be.
+L'entreprise a besoin:
+ * d'un service SMTP
+ * d'un service IMAP/POP3
 
-elle possède déjà les deux adresses suivantes:
-* contact@woodytoys.be (redirigée chez la secrétaire)
-* b2b@woddytoys.be (redirigée sur les commerciaux)
 
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
