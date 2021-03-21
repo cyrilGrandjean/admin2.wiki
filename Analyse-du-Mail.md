@@ -74,9 +74,9 @@ Pour DMA:
 - [ ] configurer le service.
 
 Effectuer des tests d'envoi de mail:
- * intérieur vers intérieur
- * intérieur vers extérieur
- * extérieur vers intérieur
+- [ ] intérieur vers intérieur
+- [ ] intérieur vers extérieur
+- [ ] extérieur vers intérieur
 
 ***
 ###### Source:
