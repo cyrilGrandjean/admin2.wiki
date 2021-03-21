@@ -73,6 +73,11 @@ Pour DMA:
 - [ ] installer dovecot-imapd et dovecot-pop3d
 - [ ] configurer le service.
 
+Effectuer des tests d'envoi de mail:
+ * intérieur vers intérieur
+ * intérieur vers extérieur
+ * extérieur vers intérieur
+
 ***
 ###### Source:
 https://fr.wikipedia.org/wiki/Sendmail
