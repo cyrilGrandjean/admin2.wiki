@@ -1,6 +1,5 @@
 A modifier:
-- Comment php est géré avec apache
-https://stackoverflow.com/questions/2772400/how-does-php-interface-with-apache/2772929
+- Comment php est géré avec apache OK
 - Enlever ERP dans les besoins techniques OK
 - Eléments de config ajouter php
 - Ajouter sources pour la comparaison
@@ -51,9 +50,9 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
   Nous avons choisi de nous orienter vers Apache. L'hébergeur web est parfait pour Woodytoys. Les différents sites web de l'entreprise sont codés en HTML/CSS (statique) et PHP/MySQL (dynamique). Apache n'a aucun problème à traiter du PHP en interne. L'hébergeur web dispose de 3 manières différentes d'interactions avec Apache:
 - 1) Comme un module, cela implique de lier l'interpréteur PHP à une librairie de "hooks" (ces derniers agissent comme des fonctions) publiée par Apache
 
-- 2) CGI
+- 2) CGI (Common Gateway Interface) est une API qui permet la communication entre le serveur web et le programme. Apache démarre une nouvelle instance de l'interpréteur pour chaque nouvelle requête. Remplacé par SCGI ou FastCGI car CGI présente de gros risques de sécurité et nécessite donc une attention particulière.
 
-- 3) FastCGI   
+- 3) FastCGI un seul processus est créé. L'API a été conçue pour réduire le temps d'interaction entre le serveur web et le programme.   
 
   Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys. Il fournira un hébergement stable, rapide d'accès et performant.
 
