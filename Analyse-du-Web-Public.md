@@ -1,12 +1,11 @@
 A modifier:
 - Comment php est géré avec apache
-- Enlever ERP
+https://stackoverflow.com/questions/2772400/how-does-php-interface-with-apache/2772929
+- Enlever ERP dans les besoins techniques OK
 - Eléments de config ajouter php
 - Ajouter sources pour la comparaison
 # Besoins techniques
-Le client utilise un outil ERP pour la gestion des contacts clients, des commandes, des stocks et l’organisation de la production. L'ERP doit être accessible uniquement via le réseau interne.
-Le client souhaite héberger deux sites web ainsi que l'ERP, un site vitrine statique (www.woodytoys.be) et un site dynamique destiné aux revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
-
+Le client désire un hébergeur web afin d'héberger 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
 # Identification des Solutions possibles
 
 ## Descriptif des solutions possibles
@@ -49,7 +48,12 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 ## Choix de la solution et justification
  
-  Nous avons choisi de nous orienter vers Apache. L'hébergeur web est parfait pour Woodytoys. Les différents sites web de l'entreprise sont codés en HTML/CSS (statique) et PHP/MySQL (dynamique). Apache n'a aucun problème à traiter du PHP en interne.
+  Nous avons choisi de nous orienter vers Apache. L'hébergeur web est parfait pour Woodytoys. Les différents sites web de l'entreprise sont codés en HTML/CSS (statique) et PHP/MySQL (dynamique). Apache n'a aucun problème à traiter du PHP en interne. L'hébergeur web dispose de 3 manières différentes d'interactions avec Apache:
+- 1) Comme un module, cela implique de lier l'interpréteur PHP à une librairie de "hooks" (ces derniers agissent comme des fonctions) publiée par Apache
+
+- 2) CGI
+
+- 3) FastCGI   
 
   Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys. Il fournira un hébergement stable, rapide d'accès et performant.
 
@@ -61,7 +65,5 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 - [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
 - [ ] Configurer Apache pour l'hébergement du site dynamique B2B
-- [ ] Configurer Apache pour l'hébergement de l'ERP 
-  - [ ] Accessible seulement depuis le réseau local de Woodytoys
 - [ ] ***Bonus:** Configurer Nginx comme reverse proxy*
  
