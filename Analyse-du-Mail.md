@@ -58,7 +58,7 @@ un serveur de messagerie open source IMAP et POP3 pour les systèmes de type Lin
 
 
 ## Choix, descriptif précis et justification de la solution
-Pour les MTA, nous allons utiliser Postfix. Il possède une documentation détaillée, se serveur de messagerie est orienté sécurité. Sa configuration est simple selon les paramètres du fichier de configuration.
+Pour les MTA, nous allons utiliser Postfix.  Il possède une documentation détaillée, se serveur de messagerie est orienté sécurité.  Sa configuration est simple selon les paramètres du fichier de configuration.  Il s'agit d'un serveur de messagerie multi-plateforme qui peut être installé sur la plupart des systèmes d'exploitation UNIX.
 
 Pour les MDA, nous allons utiliser Dovecot qui permet de mettre en place le service POP3 et IMAP. Il a été développer de tels façons a favoriser la sécurité.
 
