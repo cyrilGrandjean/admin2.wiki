@@ -1,7 +1,7 @@
 A modifier:
 - Comment php est géré avec apache OK
 - Enlever ERP dans les besoins techniques OK
-- Eléments de config ajouter php OK
+- Eléments de config ajouter php/MySQL 
 - Ajouter sources pour la comparaison OK
 - Créer une page à part url page/auteur/date de consultation
 # Besoins techniques
