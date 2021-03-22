@@ -1,8 +1,8 @@
 A modifier:
 - Comment php est géré avec apache OK
 - Enlever ERP dans les besoins techniques OK
-- Eléments de config ajouter php
-- Ajouter sources pour la comparaison
+- Eléments de config ajouter php OK
+- Ajouter sources pour la comparaison OK
 # Besoins techniques
 Le client désire un hébergeur web afin d'héberger 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
 # Identification des Solutions possibles
@@ -48,11 +48,11 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 ## Choix de la solution et justification
  
   Nous avons choisi de nous orienter vers Apache. L'hébergeur web est parfait pour Woodytoys. Les différents sites web de l'entreprise sont codés en HTML/CSS (statique) et PHP/MySQL (dynamique). Apache n'a aucun problème à traiter du PHP en interne. L'hébergeur web dispose de 3 manières différentes d'interactions avec Apache:
-- 1) Comme un module, cela implique de lier l'interpréteur PHP à une librairie de "hooks" (ces derniers agissent comme des fonctions) publiée par Apache
+- 1) Comme un module, cela implique de lier l'interpréteur PHP à une librairie de "hooks" (ces derniers agissent comme des fonctions) publiée par Apache (mod-php)
 
 - 2) CGI (Common Gateway Interface) est une API qui permet la communication entre le serveur web et le programme. Apache démarre une nouvelle instance de l'interpréteur pour chaque nouvelle requête. Remplacé par SCGI ou FastCGI car CGI présente de gros risques de sécurité et nécessite donc une attention particulière.
 
-- 3) FastCGI un seul processus est créé. L'API a été conçue pour réduire le temps d'interaction entre le serveur web et le programme.   
+- 3) FastCGI un seul processus est créé. L'API a été conçue pour réduire le temps d'interaction entre le serveur web et le programme. (php-fpm)   
 
   Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys. Il fournira un hébergement stable, rapide d'accès et performant.
 
@@ -64,5 +64,6 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 - [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
 - [ ] Configurer Apache pour l'hébergement du site dynamique B2B
+ - [ ] Configurer le module Apache mod-php pour la gestion des interactions entre le serveur et php 
 - [ ] ***Bonus:** Configurer Nginx comme reverse proxy*
  
