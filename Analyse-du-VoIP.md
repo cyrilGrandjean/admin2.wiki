@@ -3,7 +3,7 @@ A modifier:
 - décrire les besoins (serveur voip, ...) OK
 - Préciser l'intro OK
 - Préciser pq on ne prend pas 3CX OK
-- les appels vers l'extérieur implique le DNS préciser
+- les appels vers l'extérieur implique le DNS préciser (lorsque un client externe appelle woodytoys le DNS doit pouvoir rediriger (contact@woodytoys.be) vers l'adresse IP du téléphone)
      
 # Besoin techniques
   Le client désire installer un moyen de communication disponible dans les bureaux mais aussi à l'extérieur. Les types d'appareils suivants doivent permettre aux employés de communiqué entre eux: PC, téléphone VoIP, Smartphone. Le service le plus adapté pour répondre aux besoins de Woodytoys est un PBX (Private Branch Exchange). Pour mettre en place se service, le client aurait également besoin d'un serveur VoIP.   
