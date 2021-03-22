@@ -23,8 +23,26 @@ djbdns:
 Est l'un des services DNS libre le plus utilisé. De plus il possède une forte sécurisation. Il prend aussi l'ipv6 en charge.
 
 
-| Serveur Web | Autoritaire | Récursivité | Mode secondaire | Cache | DNSSEC  | IPv6     | Software gratuit | Interface                                |
-| ----------- | ----------- | ----------- | --------------- | ----- | ------- | -------- | ---------------- | ---------------------------------------- |
-| Bind        | oui         | oui         | oui             | oui   | oui     | oui      | oui              | Ligne de commande sur internet           |
-| pdnsd       | Partiel     | oui         | Partiel         | oui   | non     | oui      | oui              | Ligne de commande et pdnsd-ctl programme |
-| djbdns      | oui         | oui         | oui             | oui   | Partiel | Partiel  | oui              | Ligne de commande et internet            |
+| Serveur Web | Mode primaire | Récursivité | Mode secondaire | Cache | DNSSEC  | IPv6     | Software gratuit | Interface                                |
+| ----------- | ------------- | ----------- | --------------- | ----- | ------- | -------- | ---------------- | ---------------------------------------- |
+| Bind        | oui           | oui         | oui             | oui   | oui     | oui      | oui              | Ligne de commande sur internet           |
+| pdnsd       | Partiel       | oui         | Partiel         | oui   | non     | oui      | oui              | Ligne de commande et pdnsd-ctl programme |
+| djbdns      | oui           | oui         | oui             | oui   | Partiel | Partiel  | oui              | Ligne de commande et internet            |
+
+primaire: contient les noms de domaines 
+
+secondaires: utiliser en complément de l'authoritative, il sert de copie aux zones configuré
+
+cache: ce rappel des requetes ce qui diminue utilisation bande passante
+
+DNSSEC: permet de sécuriser le DNS
+
+IPv6: Permet d'écouter les addresse IPv6
+
+interface: comment le dns peut être configuré
+
+# Élément de configuration 
+- [ ] Les fichiers de zones
+- [ ] le resoleur
+- [ ] le SOA	
+- [ ] fichier de zones
