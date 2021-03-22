@@ -16,7 +16,7 @@ qui comprendra:
 Bind:
 Bind est le service DNS le plus utilisé 70%, il est totalement open source et est donné avec la plus part des plates forme UNIX et LINUX, il prend en charge l'ipv6 et est gratuit. De plus il utilise une signatures de transaction.
 
-pdnsd
+pdnsd:
 pdnsd est un serveur proxy DNS qui va mettre en cache pour stocker les enregistrements DNS. Il est surtout adapter pour les connections du réseau sont lent, pas très fiable, indisponible ou hautement dynamique. De plus il est sous la licence de GPL qui est une licence de logiciel libre
 
 djbdns:
@@ -40,6 +40,13 @@ DNSSEC: permet de sécuriser le DNS
 IPv6: Permet d'écouter les addresse IPv6
 
 interface: comment le dns peut être configuré
+
+# Choix
+Tout d'abord bind est un logiciel open source et c'est le logiciel le plus utilisé dans le monde, il possède donc une grande communauté ce qui veut dire qu'il y a beaucoup de de documentation sur internet.
+C'est aussi un DNS qui est stable et qui prend l'IPv6 en charge. 
+Bind est peut gourment en ressource et possède une bonne sécurité entre autre grace au faite que depuis bind9, bind prend complètement en charge DNSSEC qui est une 
+spécification de l'IETF et cela va par exemple, permettre de fournnir au client DNS un cryptage au niveau de l'authentification. Bind propose aussi de bonne performance.
+Il est aussi un DNS à part entière et ne sers pas d'intermediaire.
 
 # Élément de configuration 
 - [ ] Les fichiers de zones
