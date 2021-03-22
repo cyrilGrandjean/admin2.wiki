@@ -1,30 +1,17 @@
 A modifier:
-- Enlever les fonctionnalités
-- décrire les besoins (serveur voip, ...)
-- Préciser l'intro
-- Préciser pq on ne prend pas 3CX
+- Enlever les fonctionnalités OK
+- décrire les besoins (serveur voip, ...) OK
+- Préciser l'intro OK
+- Préciser pq on ne prend pas 3CX OK
 - les appels vers l'extérieur implique le DNS préciser
      
 # Besoin techniques
-  Le client désire un configuration VoIP. 
-
-  La secrétaire doit être joignable par tout le monde en interne et en externe. Elle ne dispose pas d'un poste de téléphone physique mais bien d'un softphone. Son adresse de contact est "contact@woodytoys.be".
-
-  Les ouvriers disposent de 2 postes téléphonique un dans le hangar et l'autre dans l'atelier de production. Ils peuvent joindre n'importe quel département en interne.
-
-  Les comptables disposent d'un poste téléphonique par bureau (2). Ils peuvent joindre tous les départements interne sauf le directeur, ils peuvent aussi joindre l'extérieur. Chaque poste possède 2 numéros un numéro spécifique au bureau et un autre qui fera sonner les 2 téléphones.
-
-  Les commerciaux disposent de smartphones, ils peuvent joindre l'extérieur et tous les départements en interne sauf le directeur.
-
-  Le directeur dispose d'un poste téléphonique il peut joindre tous les autres postes en interne et l'extérieur. Tous les appels vers le directeur sont redirigé vers la secrétaire (sauf la secrétaire).
-
-  Les employés doivent avoir une messagerie vocale personnalisée.  
+  Le client désire installer un moyen de communication disponible dans les bureaux mais aussi à l'extérieur. Les types d'appareils suivants doivent permettre aux employés de communiqué entre eux: PC, téléphone VoIP, Smartphone. Le service le plus adapté pour répondre aux besoins de Woodytoys est un PBX (Private Branch Exchange). Pour mettre en place se service, le client aurait également besoin d'un serveur VoIP.   
 
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
-L'entreprise Woodytoys à besoin d'un pbx (private branch exchange).
-1. Asterisk/FreePBX logiciel open source créé en 1999 
-2. Elastix/3CX logiciel open source créé en 2006 racheté en 2016 par 3CX
+1. Asterisk/FreePBX:  Asterisk est un logiciel open source gratuit créé en 1999. Depuis 2018, l'entreprise est devenue une division de Sangoma Technologies Corporation. Asterisk est le logiciel de communication pbx open source le plus utilisé. Il est régulièrement mis à jour et est connu pour être très sécurisé.   
+2. Elastix/3CX logiciel open source créé en 2006 racheté en 2016 par 3CX. 3CX est le logiciel pbx le plus utilisé, de nombreuses grosses entreprises l'utilise tel que Pepsi, McDonalds, etc (src: www.3cx.com). 
 
 ## Comparatif
 ### **Asterisk/FreePBX**
@@ -80,7 +67,9 @@ Nous avons choisi Asterisk/FreePBX car il répond aux critères de Woodytoys.
   - Il permet d'enregistrer une messagerie vocale personnalisée
   - Il est disponible en version ordinateur pour la secrétaire (softphone)
   - Il existe une application smartphone (Sangoma Connect)
-  - Il permet de redirigé les appels destinés au directeur vers la secrétaire 
+  - Il permet de redirigé les appels destinés au directeur vers la secrétaire
+
+Nous ne nous sommes pas tournés vers 3CX car le logiciel coûte cher, il est peu adaptable en fonction des besoins de Woodytoys. Les services les plus intéressants et utiles ne sont pas compris dans le prix de base ce qui rendrait le logiciel encore plus cher. De plus, seul l'entreprise 3CX fournit le support.    
 
 ## Eléments de configuration
 - [ ] Configurer les postes téléphoniques fixes des ouvriers
