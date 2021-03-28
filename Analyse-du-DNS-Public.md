@@ -4,6 +4,7 @@ De plus il nous faudra posséder un soa avec un fichier de configuration appelé
 qui comprendra, les adresse et ports que le serveur écoutera, un allow-recursion qui permet d'empêcher les requêtes récursives de n'importe qu'elle adresse et lui indique la zone dont il est responsable
 
 https://www.it-connect.fr/chapitres/dns-installer-un-serveur-bind-sous-linux/
+
 https://www.zytrax.com/books/dns/ch4/
 
 # Identification des besoins
@@ -11,6 +12,7 @@ Bind:
 Bind est le service DNS le plus utilisé 70%, il est totalement open source et est donné avec la plus part des plates forme UNIX et LINUX, il prend en charge l'ipv6 et est gratuit. De plus il utilise une signatures de transaction.
 
 http://mydns.bboy.net./survey/
+
 https://www.isc.org/bind/
 
 pdnsd:
