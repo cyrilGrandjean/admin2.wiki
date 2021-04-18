@@ -54,6 +54,8 @@ Il fallait aussi que ce DNS soit sécuriser et Bind prend complétement en charg
 
 Enfin Bind est un DNS à part entière et ne sert pas d'intermédiaire.
 
+https://www.isc.org/dnssec/
+
 # Élément de configuration 
 - [ ] faire le fichier de configuration
 - [ ] Les fichiers de zones
