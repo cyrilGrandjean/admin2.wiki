@@ -1,11 +1,8 @@
 A modifier:
-- Comment php est géré avec apache OK
-- Enlever ERP dans les besoins techniques OK
 - Eléments de config ajouter php/MySQL 
-- Ajouter sources pour la comparaison OK
 - Créer une page à part url page/auteur/date de consultation
 # Besoins techniques
-Le client désire un hébergeur web afin d'héberger 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
+Le client désire une solution afin d'implémenter 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
 # Identification des Solutions possibles
 
 ## Descriptif des solutions possibles
@@ -65,6 +62,7 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 - [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
 - [ ] Configurer Apache pour l'hébergement du site dynamique B2B
+ - [ ] Créer la base de données et établir le lien avec le site B2B
  - [ ] Configurer le module Apache mod-php pour la gestion des interactions entre le serveur et php 
 - [ ] ***Bonus:** Configurer Nginx comme reverse proxy*
  
