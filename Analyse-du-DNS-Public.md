@@ -1,6 +1,6 @@
 #  Besoins techniques
-Pour que le DNS puisse être fonctionnelle il nous faudra créer des fichiers de zones pour gérer les informations qui recevra.
-De plus il nous faudra posséder un soa avec un fichier de configuration appelé named.conf ce fichier est un fichier de configuration générique
+Pour que le DNS puisse être fonctionnelle, il nous faudra créer des fichiers de zones. Ceux-ci gèrerons les informations que le dns recevra.
+De plus il nous faudra posséder un SOA avec un fichier de configuration appelé named.conf ce fichier est un fichier de configuration générique
 qui comprendra, les adresse et ports que le serveur écoutera, un allow-recursion qui permet d'empêcher les requêtes récursives de n'importe qu'elle adresse et lui indique la zone dont il est responsable
 
 https://www.it-connect.fr/chapitres/dns-installer-un-serveur-bind-sous-linux/
@@ -43,8 +43,8 @@ interface: comment le DNS peut être configuré
 # Choix
 Nous avons décidé d'utiliser bind car celui-ci est open source.
 
-Nous voulions un DNS qui est une bonne documentation de configuration et une communauté active qui permettrait de trouver rapidement des réponses à des problèmes au qu'elle nous pourrions être confronté. Ce à quoi Bind répond parfaitement.
-Cela pars le faite que celui ci est le logiciel DNS le plus utilisé dans le monde, il possède donc une grande communauté et donc beaucoup de documentation sur internet.
+Nous voulions un DNS qui ait une bonne documentation de configuration et une communauté active, ce qui permettrait de trouver rapidement des réponses à des problèmes que nous pourrions rencontrer. Ce à quoi Bind répond parfaitement.
+Cela pars le faite qu'il est le logiciel DNS le plus utilisé dans le monde, il possède donc une grande communauté et beaucoup de documentation sur internet.
 
 Ils nous fallait aussi un DNS qui soit stable et qui prenne en charge l'IPv6 ce que bind fait parfaitement.
 
@@ -55,5 +55,6 @@ Il fallait aussi que ce DNS soit sécuriser et Bind prend complétement en charg
 Enfin Bind est un DNS à part entière et ne sert pas d'intermédiaire.
 
 # Élément de configuration 
+- [ ] faire le fichier de configuration
 - [ ] Les fichiers de zones
 - [ ] le SOA
