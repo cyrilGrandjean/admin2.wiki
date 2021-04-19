@@ -15,5 +15,16 @@
 - https://www.slideshare.net/IvanGeorgeArouje/apache-webserverarchitecture
 # Réseaux Interne
 # Mail
+- https://fr.wikipedia.org/wiki/Sendmail
+- https://en.wikipedia.org/wiki/Sendmail
+- https://fr.wikipedia.org/wiki/Postfix
+- https://en.wikipedia.org/wiki/Postfix_(software)
+- https://fr.wikipedia.org/wiki/Qmail
+- https://en.wikipedia.org/wiki/Qmail
+- https://fr.wikipedia.org/wiki/Dovecot
+- https://fr.wikipedia.org/wiki/Procmail
+- https://en.wikipedia.org/wiki/Procmail
+- https://linuxhint.com/postfix_vs_sendmail/#:~:text=The%20most%20common%20difference%20between,always%20running%20at%20the%20backend.
+- https://www.slant.co/versus/4996/4997/~postfix_vs_qmail
 # VOIP
 # Prototype

@@ -37,7 +37,7 @@
 * [Sécurisation](https://github.com/cyrilGrandjean/admin2/wiki/Sécurisation-du-Prototype)
 
 # Sources
-* [Sources](https://github.com/cyrilGrandjean/admin2/wiki/URL)
+* [Sources](https://github.com/cyrilGrandjean/admin2/wiki/Sources)
 
 # Planification
 * [Cyril](https://github.com/cyrilGrandjean/admin2/wiki/Planification-Cyril)
