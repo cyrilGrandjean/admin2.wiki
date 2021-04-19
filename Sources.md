@@ -1,4 +1,10 @@
 # DNS Public
+- https://www.it-connect.fr/chapitres/dns-installer-un-serveur-bind-sous-linux/
+- https://www.zytrax.com/books/dns/ch4/
+- http://mydns.bboy.net./survey/
+- https://www.isc.org/bind/
+- https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+- https://www.isc.org/dnssec/
 # Web Public
 - https://httpd.apache.org/
 - https://en.wikipedia.org/wiki/Apache_HTTP_Server
