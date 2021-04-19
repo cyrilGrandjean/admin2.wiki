@@ -1,10 +1,15 @@
 # Semaine 1
-Valider la configuration web
 # Semaine 2
-Commencer VoIP
-Valider la documentation DNS
+* Valider la configuration web
 # Semaine 3
-Avancer sur le VoIP
-Valider la documentation Mail
+* Commencer le Mail
+* Valider la documentation DNS
 # Semaine 4
+* Continuer le Mail
+* Valider la documentation Mail
+* Sécurisation Réseau interne
 # Semaine 5
+* Sécurisation prototype
+
+
+
