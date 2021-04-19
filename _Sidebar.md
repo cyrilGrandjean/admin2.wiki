@@ -39,7 +39,7 @@
 # Sources
 * [Sources](https://github.com/cyrilGrandjean/admin2/wiki/URL)
 
-# Plannification
-* [Cyril](https://github.com/cyrilGrandjean/admin2/wiki/Plannification-Cyril)
-* [Mikaël](https://github.com/cyrilGrandjean/admin2/wiki/Plannification-Mikaël)
-* [Quentin](https://github.com/cyrilGrandjean/admin2/wiki/Plannification-Quentin)
+# Planification
+* [Cyril](https://github.com/cyrilGrandjean/admin2/wiki/Planification-Cyril)
+* [Mikaël](https://github.com/cyrilGrandjean/admin2/wiki/Planification-Mikaël)
+* [Quentin](https://github.com/cyrilGrandjean/admin2/wiki/Planification-Quentin)
