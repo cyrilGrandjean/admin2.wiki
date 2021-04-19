@@ -1,6 +1,3 @@
-A modifier:
-- Eléments de config ajouter php/MySQL 
-- Créer une page à part url page/auteur/date de consultation
 # Besoins techniques
 Le client désire une solution afin d'implémenter 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL. 
 # Identification des Solutions possibles
