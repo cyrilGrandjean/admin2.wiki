@@ -16,7 +16,7 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 ## Comparatif
 
-  La performance de chaque serveur web a été mesurée par la vitesse de transfert de contenu statique au navigateur web. Nginx est environ 2.5x plus rapide qu'Apache, tout en consommant moins de mémoire et Apache est plus rapide qu'IIS et consomme moins de ressource que le serveur windows. Cependant, pour le contenu dynamique, Nginix n'est pas capable de le traiter en interne comme Apache le fait. Le contenu dynamique est passé à un processus externe (ex: php-fpm) le contenu final sera renvoyé à Nginix. (Le serveur web peut délivrer du contenu dynamique si il est utilisé avec le protocole SCGI (Simple Common Gateway Interface) et le module FastCGI.)
+  La performance de chaque solution web a été mesurée par la vitesse de transfert de contenu statique au navigateur web. Nginx est environ 2.5x plus rapide qu'Apache, tout en consommant moins de mémoire et Apache est plus rapide qu'IIS et consomme moins de ressource que le serveur windows. Cependant, pour le contenu dynamique, Nginix n'est pas capable de le traiter en interne comme Apache le fait. Le contenu dynamique est passé à un processus externe (ex: php-fpm) le contenu final sera renvoyé à Nginix. (Le serveur web peut délivrer du contenu dynamique si il est utilisé avec le protocole SCGI (Simple Common Gateway Interface) et le module FastCGI.)
 
   La sécurité des 3 serveurs web est excellente ils sont tout les 3 vastement utilisés. Ils représentent à eux 3 plus de 75% de l'utilisation des serveurs web. Apache (34.3%) Nginx (33.7%) IIS (7.1%) selon les chiffres de W3Techs.
 
