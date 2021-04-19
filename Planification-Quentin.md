@@ -1,4 +1,5 @@
 # Semaine 1
+* Configuration Web
 # Semaine 2
 * Valider la configuration web
 # Semaine 3
