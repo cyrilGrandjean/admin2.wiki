@@ -35,11 +35,12 @@ Pour l'ERP, les solutions sont disponibles sur la page [analyse web public](http
 * la documentation est moyenne.
 ## Choix, descriptif précis et justification de la solution
 ### Résolveur et SOA
-
+Nous avons décidé d'utiliser Bind 9 car il est compatible avec DNSSEC pour la sécurité et compatible avec l'adressage ipv6.
+Il est un des serveur DNS les plus réputés et les plus utilisés. Il possède une documentation très complète.
 ## Eléments de configuration
 ### Résolveur et SOA
 ### ERP
-	[ ] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
+	[v] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 
 ***
 ###### Source:
