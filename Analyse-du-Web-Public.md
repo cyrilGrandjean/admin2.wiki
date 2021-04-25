@@ -63,9 +63,9 @@ Architecture basée sur le traitement de requête. Chaque requête créé un nou
 
 # Éléments de configuration
 
-- [ ] Configurer Apache pour l'hébergement d'un site statique (vitrine)
-- [ ] Configurer Apache pour l'hébergement du site dynamique B2B
- - [ ] Créer la base de données et établir le lien avec le site B2B
- - [ ] Configurer le module Apache mod-php pour la gestion des interactions entre le serveur et php 
+- [x] Configurer Apache pour l'hébergement d'un site statique (vitrine)
+- [x] Configurer Apache pour l'hébergement du site dynamique B2B
+ - [x] Créer la base de données et établir le lien avec le site B2B
+ - [x] Configurer le module Apache mod-php pour la gestion des interactions entre le serveur et php 
 - [ ] ***Bonus:** Configurer Nginx comme reverse proxy*
  
