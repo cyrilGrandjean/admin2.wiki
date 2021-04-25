@@ -8,6 +8,11 @@ A modifier:
 # Besoin techniques
   Le client désire installer un moyen de communication disponible dans les bureaux mais aussi à l'extérieur. Les types d'appareils suivants doivent permettre aux employés de communiqué entre eux: PC, téléphone VoIP, Smartphone. Le service le plus adapté pour répondre aux besoins de Woodytoys est un PBX (Private Branch Exchange). Pour mettre en place se service, le client aurait également besoin d'un serveur VoIP.   
 
+## Identifications des besoins
+- Configuration d'un serveur VoIP
+- Mise en place d'un plan de numérotation
+- Connexion entre les différents départements selon les demandes du client
+
 # Identification et comparaison des solution possibles
 ## Descriptif des solutions possibles
 1. Asterisk/FreePBX:  Asterisk est un logiciel open source gratuit créé en 1999. Depuis 2018, l'entreprise est devenue une division de Sangoma Technologies Corporation. Asterisk est le logiciel de communication pbx open source le plus utilisé. Il est régulièrement mis à jour et est connu pour être très sécurisé.   
