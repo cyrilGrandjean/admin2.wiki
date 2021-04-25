@@ -1,6 +1,6 @@
 # Etat de configurations
 ## Les sites
-- [ ] page statique
+- [x] page statique
 - [x] page dynamique
   - [x] liaison avec une base de données MySQL
   - [x] lire des données depuis la bdd et les afficher
