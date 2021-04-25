@@ -1,7 +1,8 @@
 # Besoins techniques
 L'entreprise a besoin:
- * D'un service SMTP
- * D'un service IMAP/POP3
+ * D'un service SMTP pour l'envoie des mail.
+ * D'un service IMAP/POP3 pour la réception des mails.
+ * Savoir envoyer des mails a l’intérieur du réseaux et a l’extérieur.
 
 
 # Identification et comparaison des solutions possibles
@@ -24,7 +25,6 @@ Certains des avantages et des inconvénients de Sendmail sont indiqués ci-desso
 ##### Avantages
 * Portabilité
 * Souplesse
-* Facile à configurer
 
 ##### Inconvénients
 * Difficile à personnaliser
@@ -33,7 +33,7 @@ Certains des avantages et des inconvénients de Sendmail sont indiqués ci-desso
 #### 2. Qmail
 un MTA pour linux et autres dérivés d'Unix. Il possède la même utilité que sendmail mais possède une architecture modulaire.
 ##### Avantages
-* Sécurité convenable
+* Sécurité convenable (qmail possède une architecture modulaire composée de composant qui ne se font pas confiance entre eux.)
 * Compatible avec sendmail
 ##### Inconvénients
 * Documentation limité
