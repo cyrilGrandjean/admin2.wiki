@@ -1,10 +1,10 @@
 # Besoin techniques
-L'entreprise a besoins :
+L'entreprise a besoin :
  * d'un serveur résolveur (permet de faire toutes les requêtes récursives)
- * d'un serveur SOA (permet d'affirmer que le serveur interroger est bel et bien le serveur qui gère la zone demander.)
+ * d'un serveur SOA (permet d'affirmer que le serveur interrogé est bel et bien le serveur qui gère la zone demandée.)
  * d'un serveur ERP
  * des postes utilisateurs
-# Identification et comparaison des solution possibles
+# Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
 ### Résolveur et SOA
 1) Bind 9	serveur dns crée en 1980.
@@ -16,21 +16,21 @@ Pour l'ERP, les solutions sont disponibles sur la page [analyse web public](http
 ### Résolveur et SOA
 #### Bind 9
 ##### Avantages
-* Utilisée par 79% des serveur DNS.
+* Utilisé par 79% des serveur DNS.
 * Sa documentation est très complète.
 * BIND 9 est une réécriture complète il est donc mieux considéré sur le plan de la sécurité.
-* compatibilité avec le DNSSEC et IPv6.
+* Compatibilité avec le DNSSEC et IPv6.
 ##### Inconvénients
 * Consomme beaucoup de mémoire.
 #### Powerdns
 ##### Avantages
-* compatibilité avec DNSSEC.
+* Compatibilité avec DNSSEC.
 ##### Inconvénients
-* documentation moyenne.
+* Documentation moyenne.
 #### Dnsmasq
 ##### Avantages
-* Permet la mise en cache des requête DNS ce qui lui permet d’augmenter sa vitesse d’exécution.
-* compatibilité avec le DNSSEC et IPv6.
+* Permet la mise en cache des requêtes DNS ce qui lui permet d’augmenter sa vitesse d’exécution.
+* Compatibilité avec le DNSSEC et IPv6.
 ##### Inconvénients
 * la documentation est moyenne.
 ## Choix, descriptif précis et justification de la solution
