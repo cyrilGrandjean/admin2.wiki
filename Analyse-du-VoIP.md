@@ -21,21 +21,21 @@
 | Commercial(1)    | 1501        | 
 | Commercial(2)    | 1502        | 
 
-**Hangar:**
-* Autorisez les appels internes
-**Secrétariat:**
-* Autorisez les appels externes
-* Rediriger les appels internes destinés au directeur sur le softphone de la secrétaire
-**Comptabilité:**
-* Autoriser les appels vers l'extérieur
-* Un numéro par poste
-* Un numéro commun au 2 postes (qui appelle les 2 téléphones)
-**Commercial:**
-* Ils peuvent joindre l'extérieur
-* Ils peuvent joindre tous les départements en interne
-**Directeur:**
-* Il peut appeler n'importe qui en interne comme en externe
-* Tout appel qui est destiné au directeur sera d'abord reçu par la secrétaire
+- **Hangar:**
+  * Autorisez les appels internes
+- **Secrétariat:**
+  * Autorisez les appels externes
+  * Rediriger les appels internes destinés au directeur sur le softphone de la secrétaire
+- **Comptabilité:**
+  * Autoriser les appels vers l'extérieur
+  * Un numéro par poste
+  * Un numéro commun au 2 postes (qui appelle les 2 téléphones)
+- **Commercial:**
+  * Ils peuvent joindre l'extérieur
+  * Ils peuvent joindre tous les départements en interne
+- **Directeur:**
+  * Il peut appeler n'importe qui en interne comme en externe
+  * Tout appel qui est destiné au directeur sera d'abord reçu par la secrétaire
 
 **Mettre en place une messagerie vocale pour chaque employé**
  
