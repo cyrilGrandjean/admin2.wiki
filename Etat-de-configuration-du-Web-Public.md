@@ -14,6 +14,11 @@
 ## MySQL
 - [x] Création d'une base de données
 
+## Docker
+- [x] Dockerfile Apache2
+- [x] Dockerfile MySQL
+- [ ] Docker compose
+
 ## VPS
 - [ ] site statique
 - [x] site dynamique communiquant avec une bdd MySQL
