@@ -11,7 +11,7 @@ L'entreprise a besoins:
 2) Powerdns	serveur dns crée en 1999.
 3) Dnsmasq	serveur dns crée en 2001.
 ### ERP
-Pour l'ERP, les solutions sont disponibles sur la page (analyse web public)[https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public].
+Pour l'ERP, les solutions sont disponibles sur la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 ## Comparatif
 ### Résolveur et SOA
 #### Bind 9
@@ -39,7 +39,7 @@ Pour l'ERP, les solutions sont disponibles sur la page (analyse web public)[http
 ## Eléments de configuration
 ### Résolveur et SOA
 ### ERP
-	[ ] suivre la page (analyse web public)[https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public].
+	[ ] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 
 ***
 ###### Source:
