@@ -45,8 +45,10 @@ Pour l'ERP, les solutions sont disponibles sur la page [analyse web public](http
 ###### Source:
 * https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 * https://www.isc.org/bind/
+* https://fr.wikipedia.org/wiki/BIND
+* https://en.wikipedia.org/wiki/BIND
 * https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
 * https://en.wikipedia.org/wiki/PowerDNS
 * https://fr.wikipedia.org/wiki/Dnsmasq#:~:text=Dnsmasq%20est%20un%20serveur%20léger,service%20DNS%20d%27Internet
 * https://en.wikipedia.org/wiki/Dnsmasq
-* 
+* https://doc.powerdns.com/recursor/
