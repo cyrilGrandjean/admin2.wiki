@@ -1,4 +1,52 @@
-L'analyse du réseaux interne est divisée en 3 page:
-* [Analyse du réseaux interne pour le résolveur](https://github.com/cyrilGrandjean/admin2/wiki/Réseaux-interne-DNS)
-* [Analyse du réseaux interne pour l'intranet](https://github.com/cyrilGrandjean/admin2/wiki/Réseaux-interne-ERP)
-* [Analyse du réseaux interne pour les postes utilisateurs](https://github.com/cyrilGrandjean/admin2/wiki/Réseaux-interne-Post-Utilisateur)
+# Besoin techniques
+L'entreprise a besoins:
+ * d'un serveur résolveur (permet de faire tout les requête récursive)
+ * d'un serveur SOA (permet d'affirmer que le serveur interroger est bel et bien le serveur qui gère la zone demander.)
+ * d'un serveur ERP
+ * des postes utilisateurs
+# Identification et comparaison des solution possibles
+## Descriptif des solutions possibles
+### Résolveur et SOA
+1) Bind 9	serveur dns crée en 1980.
+2) Powerdns	serveur dns crée en 1999.
+3) Dnsmasq	serveur dns crée en 2001.
+### ERP
+Pour l'ERP, les solutions sont disponibles sur la page (analyse web public)[https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public].
+## Comparatif
+### Résolveur et SOA
+#### Bind 9
+##### Avantages
+* Utilisée par 79% des serveur DNS.
+* Sa documentation est très complète.
+* BIND 9 est une réécriture complète il est donc mieux considéré sur le plan de la sécurité.
+* compatibilité avec le DNSSEC et IPv6.
+##### Inconvénients
+* Consomme beaucoup de mémoire.
+#### Powerdns
+##### Avantages
+* compatibilité avec DNSSEC.
+##### Inconvénients
+* documentation moyenne.
+#### Dnsmasq
+##### Avantages
+* Permet la mise en cache des requête DNS ce qui lui permet d’augmenter sa vitesse d’exécution.
+* compatibilité avec le DNSSEC et IPv6.
+##### Inconvénients
+* la documentation est moyenne.
+## Choix, descriptif précis et justification de la solution
+### Résolveur et SOA
+
+## Eléments de configuration
+### Résolveur et SOA
+### ERP
+	[ ] suivre la page (analyse web public)[https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public].
+
+***
+###### Source:
+* https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+* https://www.isc.org/bind/
+* https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
+* https://en.wikipedia.org/wiki/PowerDNS
+* https://fr.wikipedia.org/wiki/Dnsmasq#:~:text=Dnsmasq%20est%20un%20serveur%20léger,service%20DNS%20d%27Internet
+* https://en.wikipedia.org/wiki/Dnsmasq
+* 
