@@ -1,6 +1,6 @@
 # Besoin techniques
-L'entreprise a besoins:
- * d'un serveur résolveur (permet de faire tout les requête récursive)
+L'entreprise a besoins :
+ * d'un serveur résolveur (permet de faire toutes les requêtes récursives)
  * d'un serveur SOA (permet d'affirmer que le serveur interroger est bel et bien le serveur qui gère la zone demander.)
  * d'un serveur ERP
  * des postes utilisateurs
