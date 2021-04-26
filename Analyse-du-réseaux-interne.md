@@ -40,7 +40,7 @@ Il est un des serveur DNS les plus réputés et les plus utilisés. Il possède 
 ## Eléments de configuration
 ### Résolveur et SOA
 ### ERP
-	[v] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
+- [ ] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 
 ***
 ###### Source:
