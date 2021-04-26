@@ -2,8 +2,8 @@
 Le client désire une solution afin d'implémenter 2 sites web, un site web vitrine statique (www.woodytoys.be) et un site web dynamique pour les revendeurs (b2b.woodytoys.be). Le client fournit les sites à héberger, les langages backend utilisés par Woodytoys sont PHP et MySQL.
 
 ## Identifications des besoins
-- Configuration d'une base de données (MySQL)
-- Configuration d'un serveur web pour la compatibilité avec PHP
+- Serveur de base de données (MySQL)
+- Serveur web compatible avec PHP
 - Mise en place d'un site statique vitrine
 - Mise en place d'un site dynamique communiquant avec une base de données pour les clients b2b 
 # Identification des Solutions possibles
