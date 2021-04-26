@@ -1,5 +1,6 @@
 #  Besoins techniques
 Pour que le DNS puisse être fonctionnel, il nous faudra un serveur SOA.
+
 Pour pouvoir fournir un nom de domaine accessible depuis internet (www.woodytoys.be)
 
 https://www.it-connect.fr/chapitres/dns-installer-un-serveur-bind-sous-linux/
