@@ -1,4 +1,4 @@
-![shema reseaux](https://github.com/cyrilGrandjean/admin2/blob/dev/schema/schema.png)
+![shema reseaux](https://github.com/cyrilGrandjean/admin2/blob/WIKI/schema.png)
 **Web Public:**
 * Sans certificat SSL:
   - Un utilisateur fait une requête sur le port 80. Si il utilise le nom de serveur www.l2-4.ephec-ti.be, Le DNS redirigera le client vers le site vitrine de woody toys.
