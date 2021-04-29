@@ -60,6 +60,6 @@ https://www.isc.org/dnssec/
 # Élément de configuration 
 
 - [ ] un SOA:
- - qui fera autorité sur la zone donnée
+ - qui fera autorité sur la zone l2-4.ephec-ti.be avec un record MX pour le mail.l2-4.ephec-ti.be
  - qui n'autorise pas la récursion
 
