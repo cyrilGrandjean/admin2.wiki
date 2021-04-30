@@ -10,4 +10,6 @@
   - La base de données est disponible sur le port 3306. Elle communique avec le site partenaire de woody toys (b2b.l2-4.ephec-ti.be).
 ***
 **Réseau interne:**
-Un employé sur le LAN est redirigé par le proxy HTTP vers le Cache/Forwarder qui redirige l'employé vers l'ERP. L'ERP permet de gérer les contacts avec les clients, les commandes ainsi 
+- Un employé sur le LAN est redirigé par le proxy HTTP vers le Cache/Forwarder qui redirige l'employé vers l'ERP. L'ERP permet de gérer les contacts avec les clients, les commandes ainsi
+**VoIP:**
+- Chaque département de Woody Toys possède une téléphone VoIP (ou softphone pour la secrétaire)   
