@@ -13,6 +13,11 @@ L'entreprise a besoin :
 ### ERP
 Pour l'ERP, les solutions sont disponibles sur la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 ## Comparatif
+| server DNS | Authoritative | Recursive | Secondary mode | DNSSEC | IPv6 | Software gratuit | interface |
+| ---------- | ------------- | --------- | -------------- | ------ | ---- | ---------------- | --------- |
+| bind | oui | oui | oui | oui | oui | oui |  command line |
+| Powerdns | oui | oui | oui | oui | oui | oui |  command line |
+| dnsmasq | partiel | oui | no | oui | oui | oui |  command line |
 ### Résolveur et SOA
 #### Bind 9
 ##### Avantages
@@ -39,6 +44,10 @@ Nous avons décidé d'utiliser Bind 9 car il est compatible avec DNSSEC pour la 
 Il est un des serveur DNS les plus réputés et les plus utilisés. Il possède une documentation très complète.
 ## Eléments de configuration
 ### Résolveur et SOA
+* modifier les fichier du DNS 
+- [ ] ajouter un fichier db.local
+- [ ] ajouter un fichier named.conf.internal
+- [ ] Intégrer le fichier named.conf.internal au fichier named.conf
 ### ERP
 - [ ] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
 
