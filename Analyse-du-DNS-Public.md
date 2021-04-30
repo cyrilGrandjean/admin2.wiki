@@ -22,7 +22,7 @@ djbdns:
 Est l'un des services DNS libre le plus utilisé. De plus il possède une forte sécurisation. Il prend aussi l'ipv6 en charge.
 
 
-| Serveur Web | Mode autoritaire | Récursivité | Cache | DNSSEC  | IPv6     | Software gratuit | Interface                                |
+| DNS Public  | Mode autoritaire | Récursivité | Cache | DNSSEC  | IPv6     | Software gratuit | Interface                                |
 | ----------- | ------------- | ----------- | ----- | ------- | -------- | ---------------- | ---------------------------------------- |
 | BIND  | oui           | oui         | oui   | oui     | oui      | oui              | Ligne de commande sur internet           |
 | pdnsd       | capacité limitée       | oui         | oui   | non     | oui      | oui              | Ligne de commande et pdnsd-ctl programme |
