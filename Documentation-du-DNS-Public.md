@@ -1,15 +1,14 @@
 # Organisation des configurations
 Les fichiers de configurations du DNS se trouvent [ici](https://github.com/cyrilGrandjean/admin2/tree/dev/DNS/bind)
 Ils sont organisés de la manière suivante:
-  - Le fichier de zone `db.l2-4.ephec-ti.be` contient les Ressource Records
-  - Le fichier `named.conf` contrôle le comportement général de bind c'est le fichier de configuration principal
-  - Le fichier `named.conf.options` précise toutes les options de configurations du serveur DNS    
-  - Le fichier `named.conf.external` permet d'accepter les requêtes externes
+  - Le fichier de zone `db.l2-4.ephec-ti.be` contient les Ressource Records ainsi que toutes informations relatives à la zone ciblée.
+  - Le fichier `named.conf` contrôle le comportement général de bind c'est le fichier de configuration principal. Il regroupe les autres fichiers de configurations.
+  - Le fichier `named.conf.options` précise toutes les options de configurations générales du serveur DNS.    
+  - Le fichier `named.conf.external` gère la zone externe, il fait le lien entre le LAN 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
-### Utiliser l'image la plus récente dans le Dockerfile ou utiliser le tag `:latest`
+### Utiliser l'image stable la plus récente dans le Dockerfile
   * `FROM internetsystemsconsortium/bind9:9.16`
-  * `FROM internetsystemsconsortium/bind9:latest`
 ### Reconstruire son Dockerfile
   * Ouvrir un terminal dans le dossier contenant le Dockerfile
   * `docker build -t "nom_image" .`
