@@ -14,6 +14,7 @@ Dans notre cas la DMZ contient,
   * Le serveur Mail, il doit être capable d'envoyer des mails aussi bien en interne qu'en externe il est donc indispensable qu'il ait accès à internet.
   * Le serveur VoIP, la secrétaire ainsi que les commerciaux doivent être joignable depuis l'extérieur.
   * Le DNS  
+
 **Zone Entreprise (LAN):**
 <br>
 Le Local Area Network contient toutes les ordinateurs des employés de Woody Toys ainsi que les téléphones VoIP.
