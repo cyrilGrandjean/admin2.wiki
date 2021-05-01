@@ -18,7 +18,7 @@ Ils sont organisés de la manière suivante:
   * il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
 # Troubleshooting
 ## Procédure et collecte d'information
-  * `dig` permet de faire une requête à un serveur DNS afin de voir si il répond
+  * `dig` permet de faire une requête à un résolveur DNS afin de voir si il répond
   * `curl` permet d'aller rechercher l'html d'un site en fonction de l'IP ou de son URL
 ## Erreur fréquentes
   * Nous avons rencontré certains problèmes car nous pensons que certains FAI ne donne pas accès par sécurité à certaines pages webs
