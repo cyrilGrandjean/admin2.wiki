@@ -20,5 +20,10 @@ Ils sont organisés de la manière suivante:
 ## Procédure et collecte d'information
   * `dig` permet de faire une requête à un résolveur DNS afin de voir si il répond
   * `curl` permet d'aller rechercher l'html d'un site en fonction de l'IP ou de son URL
+  * `named-checkzone` permet de vérifier que le fichier de zone est bien configuré renvoie OK en cas de succès 
+     - `named-checkzone [nom de zone] [nom du fichier de zone]`
+![bind_checkzone](https://i.imgur.com/6zIY2si.png)
+
+ 
 ## Erreur fréquentes
   * Nous avons rencontré certains problèmes car nous pensons que certains FAI ne donne pas accès par sécurité à certaines pages webs
