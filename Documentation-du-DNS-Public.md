@@ -14,9 +14,11 @@ Ils sont organisés de la manière suivante:
   * `docker build -t "nom_image" .`
   * Créer le container sur base de cette image
   * `docker run --name "nom_container" -dp 53:53 "nom_image"`
-## Procédure en cas d'ajout d'un nouvel utilisateur
-## Procédure en de départ d'un employé
 ## Procédure en cas d'ajout d'une nouvelle page web
+  * il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
 # Troubleshooting
 ## Procédure et collecte d'information
+  * `dig` permet de faire une requête à un serveur DNS afin de voir si il répond
+  * `curl` permet d'aller rechercher l'html d'un site en fonction de l'IP ou de son URL
 ## Erreur fréquentes
+  * Nous avons rencontré certains problèmes car nous pensons que certains FAI ne donne pas accès par sécurité à certaines pages webs
