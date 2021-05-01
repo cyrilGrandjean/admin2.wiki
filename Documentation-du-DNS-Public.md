@@ -14,7 +14,7 @@ Ils sont organisés de la manière suivante:
   * Ouvrir un terminal dans le dossier contenant le Dockerfile
   * `docker build -t "nom_image" .`
   * Créer le container sur base de cette image
-  * `docker run --name "nom_container" -dp : "nom_image"`
+  * `docker run --name "nom_container" -dp 53:53 "nom_image"`
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 ## Procédure en de départ d'un employé
 ## Procédure en cas d'ajout d'une nouvelle page web
