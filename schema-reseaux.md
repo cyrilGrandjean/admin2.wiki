@@ -1,15 +1,20 @@
 ![shema reseaux](https://github.com/cyrilGrandjean/admin2/blob/WIKI/schema.png)
-**Web Public:**
-* Sans certificat SSL:
-  - Un utilisateur fait une requête sur le port 80. Si il utilise le nom de serveur www.l2-4.ephec-ti.be, Le DNS redirigera le client vers le site vitrine de woody toys.
-  - Un client fait une requête sur le port 80. Si il utilise le nom de serveur b2b.l2-4.ephec-ti.be, le DNS redirigera l'utilisateur vers le site partenaire de woody toys.
-  - La base de données est disponible sur le port 3306. Elle communique avec le site partenaire de woody toys (b2b.l2-4.ephec-ti.be).
-* Avec certificat SSL:  
-  - Un utilisateur fait une requête sur le port 443. Si il utilise le nom de serveur www.l2-4.ephec-ti.be, Le DNS redirigera le client vers le site vitrine de woody toys. 
-  - Un client fait une requête sur le port 443. Si il utilise le nom de serveur b2b.l2-4.ephec-ti.be, le DNS redirigera le client vers le site partenaire de woody toys.
-  - La base de données est disponible sur le port 3306. Elle communique avec le site partenaire de woody toys (b2b.l2-4.ephec-ti.be).
-***
-**Réseau interne:**
-- Un employé sur le LAN est redirigé par le proxy HTTP vers le Cache/Forwarder qui redirige l'employé vers l'ERP. L'ERP permet de gérer les contacts avec les clients, les commandes ainsi
-**VoIP:**
-- Chaque département de Woody Toys possède une téléphone VoIP (ou softphone pour la secrétaire)   
+**Trusted Zone:**
+<br>
+La zone de confiance est une zone dans laquelle le firewall autorise un certain traffic en général pour la récolte de données. Elle n'est pas accesible depuis le réseau externe.
+<br>
+Dans notre cas, Nous y avons placé la base de données de Woody Toys.
+ 
+**Demilitarized Zone (DMZ):**
+<br>
+La zone démilitarisée est un sous réseau séparé et isolé du réseau local par un parefeu. Ce sous-réseau contient des serveurs qui sont susceptibles d'être accédé par internet. Par soucis de sécurité, la DMZ est isolée du réseau local ainsi le parefeu bloquera toute requête entrante en direction du réseau local. En cas de faille, le pirate n'aura pas accès aux données du réseau local juste aux machines de la DMZ.
+<br>
+Dans notre cas la DMZ contient,
+  * Le serveur WEB, il contient 2 sites web différents qui doivent tous les deux être accessible depuis internet.
+  * Le serveur Mail, il doit être capable d'envoyer des mails aussi bien en interne qu'en externe il est donc indispensable qu'il ait accès à internet.
+  * Le serveur VoIP, la secrétaire ainsi que les commerciaux doivent être joignable depuis l'extérieur.
+  * Le DNS  
+**Zone Entreprise (LAN):**
+<br>
+Le Local Area Network contient toutes les ordinateurs des employés de Woody Toys ainsi que les téléphones VoIP.
+
