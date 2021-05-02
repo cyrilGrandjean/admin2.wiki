@@ -1,4 +1,4 @@
-## [Schéma réseaux](https://github.com/cyrilGrandjean/admin2/wiki/schema-reseaux)
+## [Schéma réseau](https://github.com/cyrilGrandjean/admin2/wiki/schema-reseau)
 
 # DNS Public
 * [Analyse](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-DNS-Public)
