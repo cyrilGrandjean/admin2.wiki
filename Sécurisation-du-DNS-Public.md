@@ -1,8 +1,8 @@
 # Risque
-DNS spoofing: ou empoisonement du cache DNS qui est utiliser pour modifier les enregistrements et ainsi rediriger le trafic vers un autre site qui resemble au site de base mais qui à
+DNS spoofing: ou empoisonement du cache DNS qui est utiliser pour modifier les enregistrements et ainsi rediriger le trafic vers un autre site ressemblant au site de base mais qui à
 un rôle plus frauduleux.
-Cela permet de pouvoir récupérer les identifiants ainsi que d'autres informations sensibles
-Pour être mise en place il faut un "Man in the middle" qui est un logiciel qui permet d'intercepter les communications entre un utilisateur et le serveur DNS
+Cela permet de pouvoir récupérer les identifiants ainsi que d'autres informations sensibles.
+Pour être mise en place il faut un "Man in the middle" qui est un logiciel permetant d'intercepter les communications entre un utilisateur et le serveur DNS
 Ainsi que compromettre le serveur DNS: en le piratant pour renvoyer vers d'autres adresse IP  
 
 # Contre mesure
