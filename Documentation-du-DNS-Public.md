@@ -26,4 +26,4 @@ Ils sont organisés de la manière suivante:
 
  
 ## Erreur fréquentes
-  * Nous avons rencontré certains problèmes car nous pensons que certains FAI ne donne pas accès par sécurité à certaines pages webs
+  * Attention à la configuration du DNS si les fichiers de zone sont mal configurés, les sites n'agiront pas comme ils le devraient.
