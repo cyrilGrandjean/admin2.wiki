@@ -16,6 +16,7 @@ Ils sont organisés de la manière suivante:
   * `docker run --name "nom_container" -dp 53:53 "nom_image"`
 ## Procédure en cas d'ajout d'une nouvelle page web
   * il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
+   - tkt 
 # Troubleshooting
 ## Procédure et collecte d'information
   * `dig` permet de faire une requête à un résolveur DNS afin de voir si il répond
