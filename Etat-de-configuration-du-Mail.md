@@ -1,6 +1,9 @@
 # Etat de fonctionnement
-## Serveur SMTP
-## Serveur POP3/IMAP
-## Relier les 2
-## Interface web pour envoyer et lire les mails
-## Database pour stocker les identifiants et mails de chaque employés
+## [ ] Config Postfix
+  - [ ] Mise en place des fichiers de configurations
+  - [ ] Envoi mail en externe
+  - [ ] Envoi mail interne
+## [ ] Config Dovecot
+  - [ ] Récupération de mails
+## [ ] VPS
+
