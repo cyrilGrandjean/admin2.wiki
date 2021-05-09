@@ -15,8 +15,11 @@ Ils sont organisés de la manière suivante:
   * Créer le container sur base de cette image
   * `docker run --name "nom_container" -dp 53:53 "nom_image"`
 ## Procédure en cas d'ajout d'une nouvelle page web
-  * il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
-   - tkt 
+  * Il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
+   - `www     IN     A        192.168.30.3`
+le `www` est un préfixe par défaut (il peut être changé). Le `IN` indique que le Ressource Record appartient à Internet .Le `A` spécifie que le Ressource Record fait référence à une ipv4, cette dernière est lié au serveur web `192.168.30.3`.
+  * Dans le cas où le préfixe est différent de `www` (b2b) mais le Ressource Record pointe toujours vers le web, il faudra faire pointer l'alias vers le canonical name (CNAME) www
+   - `b2b     IN     CNAME    www`
 # Troubleshooting
 ## Procédure et collecte d'information
   * `dig` permet de faire une requête à un résolveur DNS afin de voir si il répond
