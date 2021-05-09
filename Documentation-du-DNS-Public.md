@@ -7,13 +7,8 @@ Ils sont organisés de la manière suivante:
   - Le fichier `named.conf.external` gère la zone externe, il fait le lien entre le LAN 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
-### Utiliser l'image stable la plus récente dans le Dockerfile
-  * `FROM internetsystemsconsortium/bind9:9.16`
-### Reconstruire son Dockerfile
-  * Ouvrir un terminal dans le dossier contenant le Dockerfile
-  * `docker build -t "nom_image" .`
-  * Créer le container sur base de cette image
-  * `docker run --name "nom_container" -dp 53:53 "nom_image"`
+### Mise à jour de Bind
+  * `sudo apt-get install bind9`
 ## Procédure en cas d'ajout d'une nouvelle page web
   * Il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
    - `www     IN     A        192.168.30.3`
