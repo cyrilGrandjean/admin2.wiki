@@ -27,6 +27,11 @@ le `www` est un préfixe (il peut être changé). Le `IN` indique que le Ressour
   * `named-checkzone` permet de vérifier que le fichier de zone est bien configuré renvoie OK en cas de succès 
      - `named-checkzone [nom de zone] [nom du fichier de zone]`
 ![bind_checkzone](https://i.imgur.com/6zIY2si.png)
+  * le dossier `/log/bind/` contient des logs d'erreurs afin de récupérer des informations concernant des éventuelles erreurs. 
+   - `queries.log` il contient des informations en rapport avec les requêtes. 
+   - `securite.log` il contient des traces de demandes d'accès de la part des clients et de la sécurité.
+   - `global.log` il contient le reste des informations générales de Bind.
+   - `config.log` contient les informations relatives à la configuration.
 
  
 ## Erreur fréquentes
