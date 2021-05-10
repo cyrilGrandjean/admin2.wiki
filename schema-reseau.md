@@ -13,7 +13,12 @@ Dans notre cas la DMZ contient,
   * Le serveur WEB, il contient 2 sites web différents qui doivent tous les deux être accessible depuis internet.
   * Le serveur Mail, il doit être capable d'envoyer des mails aussi bien en interne qu'en externe il est donc indispensable qu'il ait accès à internet.
   * Le serveur VoIP, la secrétaire ainsi que les commerciaux doivent être joignable depuis l'extérieur.
-  * Le DNS  
+  * Le DNS
+
+**Choix architecture réseau:**
+<br>
+Nous avons choisi de regrouper les services qui utilisent le DNS ensemble. Bind nous permet de rassembler et de différencier les différents services du serveur grâce au view externe pour le DNS externe et au view interne pour le DNS interne. 
+Cette configuration permet une seule sécurisation. Cette architecture est aussi plus simple à mettre en place et à modifier.
 
 **Zone Entreprise (LAN):**
 <br>
