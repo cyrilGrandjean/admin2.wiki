@@ -17,8 +17,11 @@ Dans notre cas la DMZ contient,
 
 **Choix architecture réseau:**
 <br>
-Nous avons choisi de regrouper les services qui utilisent le DNS ensemble. Bind nous permet de rassembler et de différencier les différents services du serveur grâce au view externe pour le DNS externe et au view interne pour le DNS interne. 
+Nous avons choisi de regrouper les services qui forment le DNS ensemble (SOA interne et externe, résolveur). Bind nous permet de rassembler et de différencier les différents services du serveur grâce au view externe pour le DNS externe et au view interne pour le DNS interne. 
 Cette configuration permet une seule sécurisation. Cette architecture est aussi plus simple à mettre en place et à modifier.
+<br>
+Ensuite, Nous avons décidé de rassembler tous les sites sur le même serveur web. Les sites utilisent les mêmes configurations, grâce à cela, nous avons pu faire virtual hosting afin de séparer les sites au sein du serveur web. Cette architecture nous permet de sécuriser le serveur web de manière efficace. 
+
 
 **Zone Entreprise (LAN):**
 <br>
