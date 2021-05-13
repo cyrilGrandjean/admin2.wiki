@@ -1,7 +1,7 @@
 # Organisation de la configuration du Web public
 Les fichiers de configuration du web se trouvent ici: https://github.com/cyrilGrandjean/admin2/tree/dev/web
 Ils sont organisés comme suit:
-![](https://imgur.com/o4AKVFM)
+![](https://i.imgur.com/o4AKVFM.png)
 apache2.conf est le fichier de configuration principal. Il inclut les autres fichiers de configuration.
 ports.conf est le fichier de configuration qui définit quels sont les ports à l'écoute. Ceux-ci sont modifiables (dans notre cas ils ne l'ont pas été).
 Les fichiers de configuration contenus dans les dossiers mods-enabled/, conf-enabled and sites-enabled/ contiennent les configurations qui gèrent les modules.    
