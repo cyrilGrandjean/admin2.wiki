@@ -4,12 +4,16 @@ Ils sont organisés comme suit:
 <br>
 ![](https://i.imgur.com/o4AKVFM.png)
 <br>
-Le dossier web contient 2 dossiers un pour le site vitrine woodytoys contenant un fichier index.html et l'autre pour le site dynamique b2b woodytoys contenant un index.php. Dans le cas du site dynamique, il fait appel à une base de données MySQL qui est organisée comme suit:
+Le dossier web contient deux dossiers un pour le site vitrine woodytoys contenant un fichier index.html et l'autre pour le site dynamique b2b woodytoys contenant un index.php. Dans le cas du site dynamique, il fait appel à une base de données MySQL qui est organisée comme suit:
 <br>
 ![](https://i.imgur.com/R4IKFD4.png)
 <br> 
-apache2.conf est le fichier de configuration principal. Il inclut les autres fichiers de configuration.
+# Organisation configuration apache
+Nous avons modifié 2 fichiers de la configuration apache de base: le fichier apache2.conf et nous avons également rajouté un fichier pour la configuration des virtual hosts: sites_woody.conf.
+
+Dans la configuration par défaut Apache, on retrouve également: 
 ports.conf est le fichier de configuration qui définit quels sont les ports à l'écoute. Ceux-ci sont modifiables (dans notre cas ils ne l'ont pas été).
+<br>
 Les fichiers de configuration contenus dans les dossiers mods-enabled/, conf-enabled and sites-enabled/ contiennent les configurations qui gèrent les modules.    
 Dans notre cas, nous avons modifié le dossier /sites-available. Dans ce dossier se trouve une configuration par défaut (000-default.conf) que nous avons désactivé à l'aide de la commande: a2dissite 000-default.conf.
 Ensuite, nous avons créer un fichier de configuration sites_woody.conf que nous avons activé avec la commande: a2ensite sites_woody.conf.
