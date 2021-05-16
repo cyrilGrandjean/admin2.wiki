@@ -32,3 +32,9 @@ Redondance: En mettant en place de la redondance, cela permettra de faire en sor
 Serveur tampon: ou "cleaning center", ce serveur tampon ferait en sorte de pouvoir filtrer le trafic et ne laisser entrer que ce qui est autoriser.
 
 Architecture: Mettre en place une architecture ou les différents services ne serait pas regrouper tous ensemble permettrait que si un service ce fait attaquer les autres n'en souffriront pas
+
+# Risque
+Transfert de Zone: Il faut empêcher qu'un autres serveur DNS puisse répondre au requête et ainsi ridiriger l'utilisateur vers un site qui serait frauduleux.
+
+# Contre mesure
+mettre allow-transfer { none;};
