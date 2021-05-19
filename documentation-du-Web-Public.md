@@ -41,7 +41,8 @@ Pour le contenu web, nous avons créé
 	- COPY ./"nom du site"/ /var/www/apache2/site-available
 * mettre en place le VirtualHost pour le site:
 
-	'<VirtualHost *:80>
+	```
+          <VirtualHost *:80>
                 ServerAdmin "addresse mail de l'admin"
                 ServerName "nom du serveur"
                 ServerAlias "nom du serveur plus www devant"
@@ -52,8 +53,7 @@ Pour le contenu web, nous avons créé
                         Options -Indexes +FollowSymLinks
                         AllowOverride All
                 </Directory>
-          </VirtualHost>
-'
+          </VirtualHost>```
 # Troubleshooting
 ## Procédure et collecte d'information
 ## Erreur fréquentes
