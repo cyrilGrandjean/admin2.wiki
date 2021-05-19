@@ -30,9 +30,30 @@ Pour le contenu web, nous avons créé
 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+### Mise a jour de Apache
+- sudo add-apt-repository ppa:ondrej/apache2 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
-## Procédure en de départ d'un employé
+* aller sur "http://b2b.l2-4.ephec-ti.be/"
+* entrer sont nom, sont prénom et sont sexe.
 ## Procédure en cas d'ajout d'une nouvelle page web
+* Ajout d'un dossié dans admin2/web contenant un fichier "index" et sont extention (php, html, ...) qui contient le site.
+* Dans le fichier admin2/web/Dockerfile rajouter une copie du site dans le fichier www d'apache
+	- COPY ./"nom du site"/ /var/www/apache2/site-available
+* mettre en place le VirtualHost pour le site:
+
+	'''<VirtualHost *:80>
+                ServerAdmin "addresse mail de l'admin"
+                ServerName "nom du serveur"
+                ServerAlias "nom du serveur plus www devant"
+                DocumentRoot /var/www/html/"nom du site"
+                ErrorLog ${APACHE_LOG_DIR}/error.log
+                CustomLog ${APACHE_LOG_DIR}/access.log combined
+                <Directory /var/www/html/"nom du site">
+                        Options -Indexes +FollowSymLinks
+                        AllowOverride All
+        </Directory>
+</VirtualHost>
+'''
 # Troubleshooting
 ## Procédure et collecte d'information
 ## Erreur fréquentes
