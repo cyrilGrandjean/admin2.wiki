@@ -8,8 +8,8 @@ Ils sont organisés de la manière suivante:
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 ### Mise à jour de Bind
-  * `sudo apt-get install bind9`
-## Procédure en cas d'ajout d'une nouvelle page web
+  * `apt-get update` & `apt-get upgrade`
+## Procédure pour rajouter un Ressource Record
   * Il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
    - `www     IN     A        192.168.30.3`
 le `www` est un préfixe (il peut être changé). Le `IN` indique que le Ressource Record appartient à Internet .Le `A` spécifie que le Ressource Record fait référence à une ipv4, cette dernière est lié au serveur web `192.168.30.3`.
@@ -29,5 +29,6 @@ le `www` est un préfixe (il peut être changé). Le `IN` indique que le Ressour
    - `config.log` contient les informations relatives à la configuration.
 
  
-## Erreur fréquentes
-  * Attention à la configuration du DNS si les fichiers de zone sont mal configurés, les sites n'agiront pas comme ils le devraient.
+## Erreurs fréquentes
+  * Oubli d'ouverture du port 53, dans ce cas le DNS n'est pas accessible.
+  * Pas de délégation dans une zone mère, le DNS sera introuvable.  
