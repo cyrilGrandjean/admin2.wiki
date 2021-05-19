@@ -12,14 +12,6 @@
 ├── LICENSE
 ├── Makefile
 ├── README.md
-├── VOIP
-│   ├── Dockerfile
-│   └── conf
-│       ├── extensions.conf
-│       ├── rtp.conf
-│       ├── sip.conf
-│       ├── users.conf
-│       └── voicemail.conf
 ├── database
 │   ├── Dockerfile
 │   └── woody.sql
