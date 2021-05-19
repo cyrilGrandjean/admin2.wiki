@@ -1,12 +1,12 @@
 # Etat de fonctionnement
 ## Etape de configuration
--[x] Crée le dockerfile sur base de l'image officiel de bind.
--[x] Crée un dossier nommer bind.
-    -[x] Crée le fichier named.conf (inclue les autres fichiers)
-    -[x] Crée le fichier named.conf.options (options de base pour bind)
-    -[x] Crée le fichier named.conf.external (fichier qui gere la view externe)
-    -[x] Crée le fichier named.conf.log (fichier options pour les logs)
-    -[x] Crée le fichier db.l2-4.ephec-ti.be (fichier de zone externe)
+- [x] Crée le dockerfile sur base de l'image officiel de bind.
+- [x] Crée un dossier nommer bind.
+    - [x] Crée le fichier named.conf (inclue les autres fichiers)
+    - [x] Crée le fichier named.conf.options (options de base pour bind)
+    - [x] Crée le fichier named.conf.external (fichier qui gere la view externe)
+    - [x] Crée le fichier named.conf.log (fichier options pour les logs)
+    - [x] Crée le fichier db.l2-4.ephec-ti.be (fichier de zone externe)
 
 ## Configuration
 ### Dockerfile
