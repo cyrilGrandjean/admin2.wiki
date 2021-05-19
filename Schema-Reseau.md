@@ -1,13 +1,13 @@
 ![shema reseaux](https://github.com/cyrilGrandjean/admin2/blob/WIKI/schema.png)
 **Trusted Zone:**
 <br>
-La zone de confiance est une zone dans laquelle le firewall autorise un certain traffic en général pour la récolte de données. Elle n'est pas accesible depuis le réseau externe.
+La zone de confiance est une zone dans laquelle le firewall autorise un certain trafic en général pour la récolte de données. Elle n'est pas accessible depuis le réseau externe.
 <br>
 Dans notre cas, Nous y avons placé la base de données de Woody Toys.
  
 **Demilitarized Zone (DMZ):**
 <br>
-La zone démilitarisée est un sous réseau séparé et isolé du réseau local par un parefeu. Ce sous-réseau contient des serveurs qui sont susceptibles d'être accédé par internet. Par soucis de sécurité, la DMZ est isolée du réseau local ainsi le parefeu bloquera toute requête entrante en direction du réseau local. En cas de faille, le pirate n'aura pas accès aux données du réseau local juste aux machines de la DMZ.
+La zone démilitarisée est un sous réseau séparé et isolé du réseau local par un pare-feu. Ce sous-réseau contient des serveurs qui sont susceptibles d'être accédé par internet. Par soucis de sécurité, la DMZ est isolée du réseau local ainsi le pare-feu bloquera toute requête entrante en direction du réseau local. En cas de faille, le pirate n'aura pas accès aux données du réseau local juste aux machines de la DMZ.
 <br>
 Dans notre cas la DMZ contient,
   * Le serveur WEB, il contient 2 sites web différents qui doivent tous les deux être accessible depuis internet.
@@ -25,5 +25,4 @@ Ensuite, Nous avons décidé de rassembler tous les sites sur le même serveur w
 
 **Zone Entreprise (LAN):**
 <br>
-Le Local Area Network contient toutes les ordinateurs des employés de Woody Toys ainsi que les téléphones VoIP.
-
+Le Local Area Network contient tous les ordinateurs des employés de Woody Toys ainsi que les téléphones VoIP.
