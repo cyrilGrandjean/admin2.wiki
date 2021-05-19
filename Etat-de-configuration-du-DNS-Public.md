@@ -24,9 +24,13 @@ FROM internetsystemsconsortium/bind9:9.16
 
 RUN apt-get update
 RUN apt-get install -y dnsutils
+# copy tout les fichier de config dans l'emplacment adequate
 COPY bind /etc/bind/
+# creation du dossier bind a la location suivante: /log/bind
 RUN mkdir -p /log/bind
+# ajout du group
 RUN chown -R bind:bind /log/bind
+# ajout des droits
 RUN chmod 775 -R /log/bind
 CMD /usr/sbin/named -f -c /etc/bind/named.conf -u bind
 ```
@@ -38,15 +42,16 @@ CMD /usr/sbin/named -f -c /etc/bind/named.conf -u bind
 // structure of BIND configuration files in Debian, *BEFORE* you customize
 // this configuration file.
 
-include "/etc/bind/named.conf.options";
-include "/etc/bind/named.conf.external";
-include "/etc/bind/named.conf.log";
+include "/etc/bind/named.conf.options";     //Lier vers le fichier named.conf.options
+include "/etc/bind/named.conf.external";    //Lien vers le fichier named.conf.external
+include "/etc/bind/named.conf.log";         //Lien vers le fichier named.conf.log
 ```
 ### named.conf.options
 ```
+  
 options {
     directory "/var/cache/bind";
-    listen-on port 53{ any; };
+    listen-on port 53{ any; };      // écoute tout les interface sur le port par default.
 
     allow-recursion {
         none;
@@ -69,9 +74,9 @@ options {
 ### named.conf.external
 ```
 view external {
-    match-clients { any; };
+    match-clients { any; };                     // accept des requete de n'importe quel ip
     allow-query {any;};
-    zone "l2-4.ephec-ti.be" IN {
+    zone "l2-4.ephec-ti.be" IN {                // lien a la zone externe
         type master;
         file "/etc/bind/db.l2-4.ephec-ti.be";
     };
@@ -104,33 +109,33 @@ mail   IN     A         135.125.101.209
 ```
 logging {
     channel "requetes" {
-    file "/log/bind/queries.log" size 10m;
-    print-time yes;
-    print-category yes;
+    file "/log/bind/queries.log" size 10m;  //Lier vers le fichier de log
+    print-time yes;                         // Affiche le temps dans le fichier de log
+    print-category yes;                     // affiche la categorie dans le fichier de log
     };
 category queries { "requetes"; };
 
     channel "securite" {
-    file "/log/bind/securite.log" size 5m;
-    print-category yes;
+    file "/log/bind/securite.log" size 5m;  //Lier vers le fichier de log
+    print-category yes;                     // affiche la categorie dans le fichier de log
     print-severity yes;
-    print-time yes;
+    print-time yes;                         // Affiche le temps dans le fichier de log
     };
 category security { "securite"; };
 
     channel "global" {
-    file "/log/bind/global.log" size 5m;
-    print-category yes;
+    file "/log/bind/global.log" size 5m;    // Lier vers le fichier de log
+    print-category yes;                     // affiche la categorie dans le fichier de log
     print-severity yes;
-    print-time yes;
+    print-time yes;                         // Affiche le temps dans le fichier de log
     };
 category general { "global"; };
 
     channel "configuration" {
-    file "/log/bind/config.log" size 5m;
-    print-category yes;
+    file "/log/bind/config.log" size 5m;    // Lier vers le fichier de log
+    print-category yes;                     // affiche la categorie dans le fichier de log
     print-severity yes;
-    print-time yes;
+    print-time yes;                         // Affiche le temps dans le fichier de log
     };
 category config { "configuration"; };
 
