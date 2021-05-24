@@ -45,11 +45,14 @@ Il est un des serveur DNS les plus réputés et les plus utilisés. Il possède 
 ## Eléments de configuration
 ### Résolveur et SOA
 * modifier les fichier du DNS 
-- [ ] ajouter un fichier db.local
-- [ ] ajouter un fichier named.conf.internal
-- [ ] Intégrer le fichier named.conf.internal au fichier named.conf
+- [ ] ajouter un fichier db.local (fichier de la zone local)
+- [ ] ajouter un fichier named.conf.internal ( pour séparer l interne de l externe)
+- [ ] Intégrer le fichier named.conf.internal au fichier named.conf ( ajouter un include dans le fichier named.conf)
 ### ERP
-- [ ] suivre la page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-du-Web-Public).
+- [ ] ajouter les site dans le serveur web.
+- [ ] ajouter un virtual hosting sur le serveur web.
+- [ ] lier le site a la base de donnée.
+
 
 ***
 ###### Source:
