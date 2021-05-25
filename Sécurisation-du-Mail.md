@@ -1,30 +1,23 @@
 # Risque
-- Le standard SMTP envoie les mails de manière non crypté et sans authentification, chaque message étant donc exposer à la vue de n'importe qui
-- usurpation du nom de c'est collaborateur 
-- déviation des réponses
-- utilisation d'un mail d'un collaborateur en créent une adresse très proche de l'original
+* Le standard SMTP envoie les mails de manière non crypté et sans authentification, chaque message étant donc exposer à la vue de n'importe qui, tout le monde peut les intercepter et ainsi voir leur contenu.
 
-# contre mesure
-- utiliser ssl/tls (secure sockets layer)
-- utiliser STARTTLS 
-- utiliser SPF 
-- utiliser DKIM 
+# Contre mesure
+* Utiliser ssl/tls (secure sockets layer) car il permet de pouvoir chiffrer les mails durant les échanges et ainsi même s'il devait être intercepter il ne pourrait pas être lut
+	Cela Postfix et Dovecot le font parfetement mais pour que cela soit utilisable il faut avoir un certificats qui doit valide.
 
-- mise en place d'un contrôle et d'une analyse des emails
-- créer une procédure d’authentification des emails
+# Risque 
+* le SPAM, qui est un mail qui n'est pas voulu par l'utilisateur qui le recoit, c'est mail peuvent être de type publicitaire mais peuvent tout autant avoir un role plus malhonete.
 
-# Justification
-Ssl car il permet de pouvoir chiffrer les mails durant les échanges et ainsi même s'il devait être intercepter il ne pourrait pas être lut
+# Contre mesure
+Utiliser SpamAssassin qui est un lociel Open Source et qui permet d'avoir un filtre qui permet d'empécher les mails qui serait non solicité. 
 
-STARTTLS permet à un client et un serveur de négocier l'utilisation de ssl pour une connexion SMTP:  Chaque bout de la connexion peut choisir d'authentifier l'autre, ou utiliser la connexion ssl uniquement dans un but de confidentialité.
+* STARTTLS  qui est une extension pour le protocole TLS et qui permet le cryptage d'information, il est un protocole compatible avec de nombreux domaines et certificats.
 
-Avantage : 
-- n'interfère pas avec les autres client et serveur
-- le cryptage en ssl protège aussi les en-têtes de messages ce qui procure une sécurité supplémentaire
+# Risque
+* Une possibilité est que des personnes non authoriser accède au serveur mail
 
-SPF permet d'empêcher les envois de mail de n'importe où dans le monde ce qui limite les envois au serveur et aux adresses IP qui auront été prédéfini
-
-DKIM offre une cryptographie grâce à une signature numérique. Cette signature ne sera connue que par le serveur et seuls les mails ayant la bonne clef ne seront pas qualifier de spam
+# Contre mesure
+Mettre en place un fail2ban pour pouvoir empêcher les ip suspecte d'accéder à notre serveur en bloquant celle qui tenterait de ce connecté en fesant un brute force 
 
 # Risque résiduel 
 - Si les utilisateurs de mails ne font pas attention et clic sur des liens noms sécuriser dans des mails
