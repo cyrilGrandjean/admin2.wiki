@@ -7,8 +7,18 @@ Ils sont organisés de la manière suivante:
   - Le fichier `named.conf.external` gère la zone externe, il fait le lien entre le LAN 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
-### Mise à jour de Bind
-  * `apt-get update` & `apt-get upgrade`
+### Maintenance Bind
+  * Nous avons utilisé l'image Docker bind9 dans un Dockerfile
+    - Instruction pour utiliser l'image bind9
+      * `FROM internetsystemsconsortium/bind9:9.16`
+  * Commandes relatives à bind9 (à exécuter dans le container bind9)
+    - `service bind9 status`: permet de savoir si le service est actif ou non
+    - `service bind9 start`: permet de lancer le service bind9
+    - `service bind9 stop`: permet de stopper le service bind9
+    - `service bind9 reload`: permet de relancer les configurations de bind9
+    - `service bind9 restart`: permet de relancer le service en entier
+  * Mise à jour de bind9
+    - `apt-get update` & `apt-get upgrade`
 ## Procédure pour rajouter un Ressource Record
   * Il faut la rajouter dans le fichier de zone correspondant et le lier à l'ip correspondante
    - `www     IN     A        192.168.30.3`
