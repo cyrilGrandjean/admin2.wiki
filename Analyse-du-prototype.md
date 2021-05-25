@@ -42,6 +42,8 @@ Le problème de notre prototype est qu'il est simulé, donc si nous voulons le c
 En d’autres mots, nous allons devoir faire en sorte que les services soit le plus indépendant possible pour qu'on puisse les implémentés facilement dans le réseau réel.
 De plus, tout ce que nous simulons comme par exemple les postes de travail, vont devoir être enlevé et remplacé par des postes réels.
 
+![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps.PNG)
+
 ![shema reseaux](https://github.com/cyrilGrandjean/admin2/blob/WIKI/schema.png)
 **Trusted Zone:**
 <br>
