@@ -82,9 +82,10 @@ Ensuite il faut faire un reload
 ```
 service bind9 reload 
 ```
-Pour savoir si le DNSsec est bien actif 
+Pour savoir si le DNSsec est bien actif
+```
 dig DNSKEY "nom de domaine complet" @localhost +multiline
-
+``` 
 Cette commande doit renvoyer un résultat dig classique avec les key affichées complètement
 
 Dernière il faut activé le dnssec dans le name serveur parent il faut donc donnée une entrée DS
