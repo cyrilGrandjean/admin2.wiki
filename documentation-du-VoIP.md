@@ -1,9 +1,75 @@
-# Organisation des configurations
+# Organisation de la configuration du VOIP
+
+Les fichiers de configuration du voip se trouve ici:
+"mettre la branche" 
+Ils sont organisés comme suit:
+* conf
+	* extensions.conf
+	* features.conf
+	* rtp.conf
+	* sip.conf
+	* users.conf
+	* voicemail.conf
+* Dockerfile
+
+Le Dockerfile va permettre de pouvoir installer asterisk sur debian et faire une copie de la configuration à la bonne place
+
+## sip.conf
+Contient la configuration de base d'Asterisk
+
+## users.conf
+Contient la configuration pour les utilisateurs
+
+## extenssion.conf
+Permet de pouvoir lier les appels ensemble
+
+## voicemail.conf
+Permet de pouvoir gérer les boites mails
+
 # Maintenance
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
-## Procédure en cas d'ajout d'un nouvel utilisateur
-## Procédure en de départ d'un employé
-## Procédure en cas d'ajout d'une nouvelle page web
+## Mettre à jour Asterisk
+* ouvrir le terminal
+* taper la commande "sudo apt update" pour récupérer l'index du package
+* taper la commande sudo apt install apache2
+* si apache2 avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas 
+Les nouveaux packages. La commandes "apt --only-upgrade install apache2" ne mettra à jour que les packages qui était déjà installé
+
+## Ajout d’un nouvel utilisateur
+Pour l'ajout d'un utilisateur ils faut:
+* ajouté un utilisateur dans user.conf
+```
+["numéro de téléphone"](base, "catégorie du numéro de téléphone")
+fullname="nom complet de l'utilisateur"
+secret="mot de passe de l'utilisateur
+```
+* ajouté de l'utilisateur dans voicemail.conf
+dans la catégorie corespondant à l'utilisateur,
+```
+[la catégorie de l'utilisateur]
+"numéro de téléphone" => "le mot de passe de la boite mail", "le nom de la parsonne possédant la boite mail"
+```
+
+## Retirer un utilisateur
+Pour retirer un utilisateur ils faut:
+* dans le fichié user.conf:
+Retiré les information de l'utilisateur
+```
+["numéro de téléphone"](base, "catégorie du numéro de téléphone")
+fullname="nom complet de l'utilisateur"
+secret="mot de passe de l'utilisateur
+```
+
+* dans le fichier voicemail.conf
+Retiré la ligne de l'utilisateur, 
+```
+[la catégorie de l'utilisateur]
+"numéro de téléphone" => "le mot de passe de la boite mail", "le nom de la personne possédant la boite mail"
+```
+
 # Troubleshooting
-## Procédure et collecte d'information
-## Erreur fréquentes
+Si le voip venait à être disfonctionnel:
+* Aller voir les logs: /var/log/asterisk/message
+
+Erreur fréquente
+* retransmission timeout: le packet met trop de temps pour être envoyer ce qui stop la connexions
+* utilisateur non connecté: l' appel est donc impossible
