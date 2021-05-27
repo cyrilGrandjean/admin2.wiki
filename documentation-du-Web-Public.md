@@ -59,7 +59,7 @@ Pour le contenu web, nous avons créé
           </VirtualHost>```
 # Troubleshooting
 ## Procédure et collecte d'information
-Si le site venais à avoir des dysfonctionnements les élément pour le débuggé serais:
+Si le site venais à avoir des dysfonctionnements les éléments pour le débugger seraient:
 * Logs: /var/log/apache2/access.log
 * Logs: /var/log/apache2/error.log
 
