@@ -18,7 +18,16 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
   - `10-ssl.conf` 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+* Mise à jour de Postfix
+    - service postfix stop: au préalable arrêter le service
+    - apt-get install --only-upgrade postfix: permet de mettre à jour uniquement postfix
+    - service postfix start: démarrer le service postfix
+* Mise à jour de Dovecot
+    - service dovecot stop: au préalable arrêter le service
+    - apt-get install --only-upgrade dovecot: permet de mettre à jour uniquement dovecot
+    - service dovecot start: démarrer le service dovecot
 ## Procédure en cas d'ajout d'un nouvel utilisateur
+* Insérer les données du nouvel utilisateur dans la base de données
 ## Procédure en de départ d'un employé
 # Troubleshooting
 ## Procédure et collecte d'information
