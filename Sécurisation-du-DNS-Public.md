@@ -34,3 +34,57 @@ Transfert de Zone: Il faut empêcher qu'un autres serveur DNS puisse répondre a
 
 # Contre mesure
 Mettre « allow-transfer { none;}; » dans le fichier named.conf.options
+
+
+# Installation DNSsec
+Dans le fichier /DNS/bind/named.conf.options ajouter les commandes ci-dessous pour activer le DNSSEC
+```
+dnssec-enable yes;
+dnssec-validation yes;
+dnssec-lookaside auto;
+```
+
+ensuite il faut ce rendre dans le fichier bind
+```
+cd /DNS/bind/
+```
+On va ensuite devoir créer une paire de clé de signature de zone ZSK
+```
+dnssec-keygen -a NSEC3RSASHA1 -b 2048 -n ZONE "nom de domaine"
+```
+Créer une paire de clé de signature de clé (KSK) 
+```
+dnssec-keygen -f KSK -a NSEC3RSASHA1 -b 4096 -n ZONE "nom de domaine"
+```
+Ensuite renomer les clés pour avoir plus facile(pas obligatoire)
+
+```
+mv K"nom de domaine"...+0..key K"nom de domaine".zsk.key
+mv K"nom de domaine"...+0..private K"nom de domaine".fr.zsk.private
+mv K"nom de domaine"...+0..key K"nom de domaine".ksk.key
+mv K"nom de domaine"...+0..private K"nom de domaine".ksk.private
+```
+dans le fichier de zone ajouté
+```
+$INCLUDE K"nom de domaine".zsk.key
+$INCLUDE K"nom de domaine".ksk.key
+```
+Ensuite il faut signé le fichier pour l'utiliser
+```
+sudo dnssec-signzone -e20160101 -t -g -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine".key -o "nom de domaine" -t "fichier de zone" "nom de domaine".zsk.key
+```
+
+Dans le fichier /DNS/bind/named.conf.external
+Modifier ligne file pour pointer vers le fichier signé
+(extension .signed)
+
+Ensuite il faut faire un reload
+```
+service bind9 reload 
+```
+Pour savoir si le DNSsec est bien actif 
+dig DNSKEY "nom de domaine complet" @localhost +multiline
+
+Cette commande doit renvoyer un résultat dig classique avec les key affichées complètement
+
+Dernière il faut activé le dnssec dans le name serveur parent il faut donc donnée une entrée DS
