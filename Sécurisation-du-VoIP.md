@@ -17,3 +17,4 @@
 * https://wiki.archlinux.org/title/fail2ban
 * https://wiki.archlinux.org/title/Systemd#Using_units
 * https://www.the-lazy-dev.com/en/install-fail2ban-with-docker/
+* https://blog.malandra.be/comment-configurer-fail2ban-pour-votre-serveur-asterisk/
