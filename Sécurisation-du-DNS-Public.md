@@ -38,7 +38,7 @@ Mettre « allow-transfer { none;}; » dans le fichier named.conf.options
 # Contre mesure mise en place
 Tout d'abord nous avont empêché qu'un autre DNS puisse répondre au requète, pour empêché que l'utilisateur puisse être rediriger vers un site qui serait frauduleux.
 
-Ensuite nous avons implémenté le DNSsec pour pouvoir authentifier une zone DNS et garantir sont authenticité grâce à un système de clé.
+Ensuite nous avons implémenté le DNSsec pour pouvoir authentifier une zone DNS et garantir son authenticité grâce à un système de clé.
 
 # Installation DNSsec
 Dans le fichier /DNS/bind/named.conf.options ajouter les commandes ci-dessous pour activer le DNSSEC
@@ -48,7 +48,7 @@ dnssec-validation yes;
 dnssec-lookaside auto;
 ```
 
-ensuite il faut ce rendre dans le fichier bind
+ensuite il faut se rendre dans le fichier bind
 ```
 cd /etc/bind/
 ```
@@ -68,12 +68,12 @@ mv K"nom de domaine"...+0..private K"nom de domaine".fr.zsk.private
 mv K"nom de domaine"...+0..key K"nom de domaine".ksk.key
 mv K"nom de domaine"...+0..private K"nom de domaine".ksk.private
 ```
-dans le fichier de zone ajouté
+Dans le fichier de zone ajouté
 ```
 $INCLUDE K"nom de domaine".zsk.key
 $INCLUDE K"nom de domaine".ksk.key
 ```
-Ensuite il faut signé le fichier pour l'utiliser
+Ensuite il faut signer le fichier pour l'utiliser
 ```
 sudo dnssec-signzone -e20160101 -t -g -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine".key -o "nom de domaine" -t "fichier de zone" K"nom de domaine".zsk.key
 ```
@@ -90,6 +90,6 @@ Pour savoir si le DNSsec est bien actif
 ```
 dig DNSKEY "nom de domaine complet" @localhost +multiline
 ``` 
-Cette commande doit renvoyer un résultat dig classique avec les key affichées complètement
+Cette commande doit renvoyer un résultat dig classique avec les keys affichées complètement
 
-Dernière il faut activé le dnssec dans le name serveur parent il faut donc donnée une entrée DS
+Dernière il faut activer le dnssec dans le name serveur parent il faut donc donnée une entrée DS
