@@ -9,14 +9,14 @@ Cela permet aussi de faire des économies car nous n'avons besoin que d'un seul 
 
 Finalement cela permet de pouvoir lancer et paramétrer les différents services en une seul fois.
 
-# Inconvénient
+## Inconvénient
 Les inconvénients de cette architecture sont que si le serveur contenant le dns interne et externe venait à tomber à cause d'une panne, d'une attaque. Les deux services seraient alors indisponible. 
 De plus, avec cette configuration le DNS interne est plus exposé.
 
-# Docker
+## Docker
 Chaque service que nous utiliserons auront leurs propres centenaire docker dédié excepté pour le DNS externe et le DNS externe qui seront rassembler dans le même conteneur.
 
-# Subnet
+## Subnet
 
 ### Trusted zone 
 192.168.10.0/24
@@ -40,7 +40,7 @@ Chaque service que nous utiliserons auront leurs propres centenaire docker dédi
 * Comptable 1: 192.168.0.130
 * Comptable 2: 192.168.0.131
 
-# limitation au niveau du prototype
+## limitation au niveau du prototype
 Le problème de notre prototype est qu'il est simulé, donc si nous voulons le configuré pour une entreprise réelle, nous devons faire en sorte qu'il soit le plus semblable possible à ce que nous aurions dû faire dans le monde réel ce qui permetrait de pouvoir 
 l'implémenter sans avoir à modifier trop de chose. Même si il est pratiquement sur que nous allons devoir appliquer des modifications.
 
@@ -54,7 +54,7 @@ pas penser à tout et certain besoin pourrait être oublié pour les personnes a
 
 Certaines ips dans les configurations pourrait aussi devoir être modifiers car tout les reseaux non pas les mêmes besoins en terme de réseau.
 
-# Schéma prototype
+## Schéma prototype
 ![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
 Pour notre architecture du VPS, nous avons décidé d'avoir une partie ou les services seront exposé donc susceptibles d'être accédé par internet reprenant le DNS , le voip, le mail et les différent web à côté de
