@@ -1,7 +1,7 @@
 # VPS
 Pour mettre en place les différents services, nous avons décidé de tout mettre sur un seul vps, celui de Cyril Grandjean.
 
-D'une part cela permet d'avoir une meilleure sécurité car nous n’avons pas besoin de firewall entre les différent vps.
+D'une part cela permet d'avoir une meilleure sécurité car nous n’avons pas besoin de firewall entre les différents vps.
 
 D'autres part tout est regroupé en un seul point donc il est plus facile de faire le maintien du serveur.
 
