@@ -9,8 +9,9 @@ Cela permet aussi de faire des économies car nous n'avons besoin que d'un seul 
 
 Finalement cela permet de pouvoir lancer et paramétrer les différents services en une seul fois.
 
-## Inconvénient:
+Inconvénient:
 Les inconvénients de cette architecture sont que si le serveur contenant le dns interne et externe venait à tomber à cause d'une panne, d'une attaque. Les deux services seraient alors indisponible. 
+De plus, avec cette configuration le DNS interne est plus exposé.
 
 # Docker
 Chaque service que nous utiliserons auront leurs propres centenaire docker dédié excepté pour le DNS externe et le DNS externe qui seront rassembler dans le même conteneur.
@@ -40,10 +41,10 @@ Chaque service que nous utiliserons auront leurs propres centenaire docker dédi
 * Comptable 2: 192.168.0.131
 
 # limitation au niveau du prototype
-Le problème de notre prototype est qu'il est simulé, donc si nous voulons le configuré pour une entreprise réelle, nous devons faire en sorte qu'il soit le plus semblable possible à ce que nous aurions dû faire dans le monde réel ce qui permettrait de pouvoir 
+Le problème de notre prototype est qu'il est simulé, donc si nous voulons le configuré pour une entreprise réelle, nous devons faire en sorte qu'il soit le plus semblable possible à ce que nous aurions dû faire dans le monde réel ce qui permetrait de pouvoir 
 l'implémenter sans avoir à modifier trop de chose. Même si il est pratiquement sur que nous allons devoir appliquer des modifications.
 
-En simulation, nous ne somme pas autant confronté à des incompatibilités matériels, des produits ne fonctionnant pas comme prévu,...
+En simulation, nous ne somme pas antant confronté à des imcompatibilités matériels, des produits ne fonctionnant pas comme prévu,...
 
 En d’autres mots, nous allons devoir faire en sorte que les services soit le plus indépendant possible pour qu'on puisse les implémentés facilement dans le réseau réel.
 De plus, tout ce que nous simulons comme par exemple les postes de travail, vont devoir être enlevé et remplacé par des postes réels.
@@ -54,5 +55,7 @@ pas penser à tout et certain besoin pourrait être oublié pour les personnes a
 Certaines ips dans les configurations pourrait aussi devoir être modifiers car tout les reseaux non pas les mêmes besoins en terme de réseau.
 
 
-![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps%20config.PNG)
+![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
+Pour notre architecture du VPS, nous avons décidé d'avoir une partie ou les services seront exposé donc susceptibles d'être accédé par internet reprenant le DNS , le voip, le mail et les différent web à côté de
+ca nous avont une zone non exposé donc qui n'est pas acceccible à internet comprenant notre base de donée et finalement nous avons une partie reprenant les différents employés que nous simulons.
