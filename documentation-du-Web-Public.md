@@ -30,23 +30,26 @@ Pour le contenu web, nous avons créé
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 ### Mise à jour d’Apache
-* sudo apt-get update
-* sudo add-apt-repository ppa:ondrej/apache2 
+* Ouvrir le terminal
+* taper la commande "sudo apt update" pour récupérer l'index du package
+* taper la commande sudo apt install apache2
+* si apache2 avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas Les nouveaux packages. La commandes "apt --only-upgrade install apache2" ne mettra à jour que les packages qui était déjà installé
+
 ### Mise a jour de Mysql
-* sudo apt-get update
-* sudo apt-get install mysql-server
-## Procédure en cas d'ajout d'un nouvel utilisateur
-* aller sur "http://b2b.l2-4.ephec-ti.be/"
-* entrer son nom, son prénom et son sexe.
+* Ouvrir le terminal
+* taper la commande "sudo apt update" pour récupérer l'index du package
+* taper la commande sudo apt install mysql-server
+* si mysql-server avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas Les nouveaux packages. La commandes "apt --only-upgrade install mysql-server" ne mettra à jour que les packages qui était déjà installé
 ## Procédure en cas d'ajout d'une nouvelle page web
-* Ajout d'un dossier dans admin2/web contenant un fichier "index" et sont extension (php, html, ...) qui contient le site.
+### Apache
+* Ajout d'un dossier dans admin2/web contenant un fichier "index" et son extension (php, html, ...) qui contient le site.
 * Dans le fichier admin2/web/Dockerfile rajouter une copie du site dans le fichier www d'apache
 	- COPY ./"nom du site"/ /var/www/apache2/site-available
 * mettre en place le VirtualHost pour le site:
 
 	```
           <VirtualHost *:80>
-                ServerAdmin "addresse mail de l'admin"
+                ServerAdmin "adresse mail de l'admin"
                 ServerName "nom du serveur"
                 ServerAlias "nom du serveur plus www devant"
                 DocumentRoot /var/www/html/"nom du site"
@@ -57,9 +60,21 @@ Pour le contenu web, nous avons créé
                         AllowOverride All
                 </Directory>
           </VirtualHost>```
+### DNS
+* ajout du virtual host dans le SOA interne si on veut que le site soit interne ou externe si on veut que le site soit externe 
+#### Externe
+```
+@       IN      NS      ns.l2-4.ephec-ti.be.
+"nom du domaine" IN A "addresse IP"
+```
+#### Interne
+```
+@       IN      NS      ns.local.
+"nom du domaine" IN A "addresse IP"
+```
 # Troubleshooting
 ## Procédure et collecte d'information
-Si le site venais à avoir des dysfonctionnements les éléments pour le débugger seraient:
+Si le site venais à avoir des dysfonctionnements les élément pour le débuggé serais:
 * Logs: /var/log/apache2/access.log
 * Logs: /var/log/apache2/error.log
 
@@ -70,3 +85,5 @@ Utilisé curl qui est un client utilisable en ligne de commande et qui permet de
 
 ## Erreur fréquentes
 * impossible de trouver/atteindre une ressource demandée par le virtual hosting
+	* Pour réparer cela il faut configurer un fichier .htaccess pour pouvoir modifier les paramètres
+* oublie d'ouvrir les ports lier au port 80 et port 443
