@@ -13,5 +13,5 @@ Un pirate en interne peut profiter des vulnérabilités des protocoles ARP. Ce p
   - Surveiller le réseau interne avec des outils tels que Arpwatch. Il enregistre en continu toutes les activités ARP dans une base de données. Si il détecte une anomalie le programme enverra un mail d'avertissement à l'administrateur. Ce programme ne fonctionne qu'avec un réseau interne configuré avec des IP statiques (ce qui est le cas de Woodytoys).
 ## Contres mesures pour les attaques externes:
 ### DoS/DDoS 
-* Installer un fail2ban fonctionnera très bien dans le cas d'une attaque DoS pourrait fonctionner moins bien contre une attaque DDoS dépendant de l'ampleur de celle-ci. (Mis en place dans la ) 
+* Installer un fail2ban fonctionnera très bien dans le cas d'une attaque DoS pourrait fonctionner moins bien contre une attaque DDoS dépendant de l'ampleur de celle-ci. (Mis en place dans la [sécurisation du prototype](https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-prototype)) 
 * Ne permettre que les sous-réseaux connus de l'entreprise à effectuer des requêtes, ainsi toutes requêtes d'une IP inconnue sera abandonnée.
