@@ -54,7 +54,7 @@ pas penser à tout et certain besoin pourrait être oublié pour les personnes a
 
 Certaines ips dans les configurations pourrait aussi devoir être modifiers car tout les reseaux non pas les mêmes besoins en terme de réseau.
 
-
+# Schéma prototype
 ![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
 Pour notre architecture du VPS, nous avons décidé d'avoir une partie ou les services seront exposé donc susceptibles d'être accédé par internet reprenant le DNS , le voip, le mail et les différent web à côté de
