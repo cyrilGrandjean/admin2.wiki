@@ -9,7 +9,7 @@ Cela permet aussi de faire des économies car nous n'avons besoin que d'un seul 
 
 Finalement cela permet de pouvoir lancer et paramétrer les différents services en une seul fois.
 
-Inconvénient:
+# Inconvénient
 Les inconvénients de cette architecture sont que si le serveur contenant le dns interne et externe venait à tomber à cause d'une panne, d'une attaque. Les deux services seraient alors indisponible. 
 De plus, avec cette configuration le DNS interne est plus exposé.
 
