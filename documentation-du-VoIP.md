@@ -31,45 +31,45 @@ Permet de pouvoir gérer les boites mails
 * ouvrir le terminal
 * taper la commande "sudo apt update" pour récupérer l'index du package
 * taper la commande sudo apt install asterisk
-* si asterisk avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas 
-Les nouveaux packages. La commandes "apt --only-upgrade install asterisk" ne mettra à jour que les packages qui était déjà installé
+* si asterisk avait déjà été installé, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas 
+Les nouveaux packages. La commandes "apt --only-upgrade install asterisk" ne mettra à jour que les packages qui étaient déjà installés
 
 ## Ajout d’un nouvel utilisateur
-Pour l'ajout d'un utilisateur ils faut:
-* ajouté un utilisateur dans user.conf
+Pour l'ajout d'un utilisateur il faut:
+* ajouter un utilisateur dans user.conf
 ```
 ["numéro de téléphone"](base, "catégorie du numéro de téléphone")
 fullname="nom complet de l'utilisateur"
-secret="mot de passe de l'utilisateur
+secret="mot de passe de l'utilisateur"
 ```
-* ajouté de l'utilisateur dans voicemail.conf
-dans la catégorie corespondant à l'utilisateur,
+* ajouter de l'utilisateur dans voicemail.conf
+dans la catégorie correspondante à l'utilisateur,
 ```
 [la catégorie de l'utilisateur]
 "numéro de téléphone" => "le mot de passe de la boite mail", "le nom de la parsonne possédant la boite mail"
 ```
 
 ## Retirer un utilisateur
-Pour retirer un utilisateur ils faut:
-* dans le fichié user.conf:
-Retiré les information de l'utilisateur
+Pour retirer un utilisateur il faut:
+* dans le fichier user.conf:
+Retirer les informations de l'utilisateur
 ```
 ["numéro de téléphone"](base, "catégorie du numéro de téléphone")
 fullname="nom complet de l'utilisateur"
-secret="mot de passe de l'utilisateur
+secret="mot de passe de l'utilisateur"
 ```
 
 * dans le fichier voicemail.conf
-Retiré la ligne de l'utilisateur, 
+Retirer la ligne de l'utilisateur, 
 ```
 [la catégorie de l'utilisateur]
 "numéro de téléphone" => "le mot de passe de la boite mail", "le nom de la personne possédant la boite mail"
 ```
 
 # Troubleshooting
-Si le voip venait à être disfonctionnel:
+Si le voip venait à être dysfonctionnel:
 * Aller voir les logs: /var/log/asterisk/message
 
-Erreur fréquente
-* retransmission timeout: le packet met trop de temps pour être envoyer ce qui stop la connexions
-* utilisateur non connecté: l' appel est donc impossible
+Erreurs fréquentes
+* retransmission timeout: le paquet met trop de temps pour être envoyé ce qui stoppe la connexion
+* utilisateur non connecté: l'appel est donc impossible
