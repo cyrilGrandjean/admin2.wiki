@@ -24,7 +24,7 @@ Pour ce qui est de la hiérarchie des différent micro-service, nous avons déci
 ## Docker
 Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent contanaire 
 
-# État d'avancement et de fonctionnement de prototype
+## État d'avancement et de fonctionnement de prototype
 
 |             | Analyse | Etat de configuration | Documentation | Sécurisation  |
 | ----------- | ------- | --------------------- | ------------- | ------------- |
@@ -32,7 +32,6 @@ Nous avons décidé pour Docker de séparer chaque service de notre réseau en d
 | Web Public | :heavy_check_mark: le 27/03 | :heavy_check_mark: le 22/04 | :x: | :x: |
 | Réseaux Interne | :x: | :x: | :x: | :x: |
 | Mail | :heavy_check_mark: le 06/04 | :x: | :x: | :x: |
-| Réseaux Interne | :heavy_check_mark: | :x: | :x: | :x: |
 | VoIP | :heavy_check_mark: le 06/04 | :x: | :x: | :x: |
 | Prototype | :x: | :x: | :x: | :x: |
 | Schéma | :heavy_check_mark: le 11/05 | :x: | :x: | :x: |
