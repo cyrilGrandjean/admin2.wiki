@@ -7,6 +7,7 @@ Un pirate en interne peut profiter des vulnérabilités des protocoles ARP. Ce p
 * Denial of Services (DoS): attaque consistant à surcharger un serveur afin de rendre les services indisponible aux utilisateurs légitimes.
 * Distributed Denial of Service (DDoS): attaque d'un grand nombre d'adresses IP différentes afin de surcharger un serveur et de le rendre inutilisable.
 * DNS cache poisoning: un pirate créé une réponse malicieuse à une requête DNS qui pointe vers un site malicieux dans le but de voler les identifiants de l'utilisateur. Le danger de cette attaque est que la réponse malicieuse du pirate peut être enregistrée dans le serveur DNS et propagée comme du poison à travers d'autres serveurs DNS car les serveurs communiquent entres eux.
+* Cross Site Scripting (XSS): est une attaque qui consiste à insérer du code dans les inputs des sites web afin de le faire exécuter par des utilisateurs sans qu'ils s'en aperçoivent. Cette attaque est facilement résolvable, cependant elle doit être résolue dans le code du site web en question.   
 # Contre-mesures mises en place
 ## Contres mesures pour les attaques internes:
   - Avoir des employés digne de confiance 
