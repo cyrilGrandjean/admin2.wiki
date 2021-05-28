@@ -16,5 +16,15 @@ Un pirate en interne peut profiter des vulnérabilités des protocoles ARP. Ce p
 ### DoS/DDoS 
 * Installer un fail2ban fonctionnera très bien dans le cas d'une attaque DoS pourrait fonctionner moins bien contre une attaque DDoS dépendant de l'ampleur de celle-ci. (Mis en place dans la [sécurisation du prototype](https://github.com/cyrilGrandjean/admin2/wiki/S%C3%A9curisation-du-Prototype)) 
 * Ne permettre que les sous-réseaux connus de l'entreprise à effectuer des requêtes, ainsi toutes requêtes d'une IP inconnue sera abandonnée.
+### Attaques DNS
+* Installer DNSSEC, il permet de signer la zone DNS afin de garantir son authenticité. Il permet d'éviter le man-in-the-middle car le canal est encrypté de bout en bout. Le client peut vérifier l'authenticité de la réponse DNS en la comparant avec la clé du serveur.
+## Mise en place
+### Refus des requêtes provenant de l'extérieur
+Ne permettre que les requêtes venant de réseaux et de sous réseaux appartenant à WoodyToys. Changer le fichier named.conf.options et rajouter la commande `allow-query {};` dans les crochets rajouter tout les sous-réseaux de Woodytoys.
+### HTTPS
+Puisque le nom de domaine n'est pas résolvable depuis l'extérieur il n'est pas possible d'utiliser un Certificate Authority (CA) tel que Let's Encrypt. Il va falloir créer un certificat auto-signé. 
 ### DNSSEC
-* DNSSEC permet de signer la zone DNS afin de garantir son authenticité. Il permet d'éviter le man-in-the-middle car le canal est encrypté de bout en bout. Le client peut ainsi vérifier l'authenticité de la réponse en la comparant avec la clé du serveur.
+Implémentation cfr [Wiki Sécurisations DNS](https://github.com/cyrilGrandjean/admin2/wiki/S%C3%A9curisation-du-DNS-Public#installation-dnssec)
+
+
+ 
