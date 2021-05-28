@@ -1,28 +1,28 @@
-# Bonne Pratique 
+# Bonnes Pratiques
 ## Branche git
 * Branche ```XXXX``` pour faire la configuration par exemple du service interne et ensuite la merge quand elle sera finie dans ```dev```
 * Branche ```dev``` où l'on place les configurations quand elles sont fonctionnelles
 
 # Commit
-Au niveau des commit nous avons décidé de faire de petits commits qui décrive les changements apportés. Mais si le commit en lui-même n'explique pas assez bien les changements, une description peut être rajouté.
+Au niveau des commit nous avons décidé de faire de petits commits qui décrivent les changements apportés. Mais si le commit en lui-même n'explique pas assez bien les changements, une description peut être rajoutée.
 
 # structure wiki
-Pour le wiki nous avons une side barre reprenant les différents services avec leurs analyses, leur état de configurations, leurs documentations et leurs sécurisations
+Pour le wiki nous avons une sidebar reprenant les différents services avec leurs analyses, leur état de configurations, leurs documentations et leurs sécurisations
 
 # automatisme
 Le dockercompose: permet de pouvoir lancer tous les conteneurs dans un réseau privé
-makefile: permet de pouvoir lancer simplement certaine commande (ex: "make build" permet de faire la commande "docker-compose -p admin2dc -f docker-compose.yml build")
+makefile: permet de pouvoir lancer simplement certaines commandes (ex: "make build" permet de faire la commande "docker-compose -p admin2dc -f docker-compose.yml build")
 
 # Hiérarchie
-Pour ce qui est de la hiérarchie des différent micro-service, nous avons décidé de tous les regroupés dans un seul dossier, pour chaque service, (nous avons par exemple le dossier web qui reprend le b2b, l'intranet, le site_statique, le Dockerfile, apache2.conf, sites_woody.conf)
+Pour ce qui est de la hiérarchie des différent micro-service, nous avons décidé de tous les regrouper dans un seul dossier, pour chaque service, (nous avons par exemple le dossier web qui reprend le b2b, l'intranet, le site_statique, le Dockerfile, apache2.conf, sites_woody.conf)
 
 # Méthode de développement suivie
 ## Déroulement
-* Tout d'abord nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle si est bien configuré nous la mergeons dans la branche dev
-* Depuis la branche dev nous pouvons alors faite un pull sur le vps de Cyril pour l'implémenter dessus.
+* Tout d'abord nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle-ci est bien configurée nous la mergeons dans la branche dev
+* Depuis la branche dev nous pouvons alors faire un pull sur le vps de Cyril pour l'implémenter dessus.
 
 ## Docker
-Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent centenaire 
+Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent containers 
 
 ## État d'avancement et de fonctionnement de prototype
 
@@ -38,5 +38,5 @@ Nous avons décidé pour Docker de séparer chaque service de notre réseau en d
 
 # Organisation du travail
 Dans l'ensemble du travail, nous étions très souvent en appels vocal à deux ou à trois, mais quand cela n'était pas possible ou que nous voulions avancer à d'autres moment, nous pouvions nous envoyer des messages si nous avions des questions. 
-Pour ne pas nous gêné nous avons très vite défini un système de branche github pour ne pas nous gêner dans notre travail.
-Cette méthode de travail nous a à tous les trois convenus et nous l'avons garder tout le long du projet sans nécessairement apporter de réel modification.
+Pour ne pas nous gêner nous avons très vite défini un système de branche github pour ne pas nous gêner dans notre travail.
+Cette méthode de travail nous a à tous les trois convenus et nous l'avons gardé tout le long du projet sans nécessairement apporter de réelles modifications.
