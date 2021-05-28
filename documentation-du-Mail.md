@@ -28,8 +28,10 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
     - service dovecot start: démarrer le service dovecot
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 * Insérer les données du nouvel utilisateur dans la base de données
+  - `INSERT INTO `woodydb`.`users`(`id`, `domain_id`, `password`, `email`, `maildir`) VALUES ('x', '1', 'pswd', 'email', 'dir')`
 ## Procédure en de départ d'un employé
 * Enlever les identifiants de l'ex employé de la base de données ainsi que son fichier
+  - `DELETE FROM `woodydb`.`users` WHERE id='x'`
 # Troubleshooting
 ## Procédure et collecte d'information
 * Afin de vérifier que les différents services tournent:
