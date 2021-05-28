@@ -34,7 +34,7 @@ Nous avons décidé pour Docker de séparer chaque service de notre réseau en d
 | Mail | :heavy_check_mark: le 06/04 | :x: | :x: | :x: |
 | VoIP | :heavy_check_mark: le 06/04 | :x: | :x: | :x: |
 | Prototype | :x: | :x: | :x: | :x: |
-| Schéma | :heavy_check_mark: le 11/05 | :x: | :x: | :x: |
+| Schéma | :heavy_check_mark: le 11/05 | -- | -- | -- |
 
 # Organisation du travail
 Dans l'emsemble du travail, nous étions très souvent en appels vocals à deux ou à trois, mais quand cela n'était pas possible ou que nous voulions avancer à d'autres moment, nous pouvions nous envoyer des messages si nous avions des questions. 
