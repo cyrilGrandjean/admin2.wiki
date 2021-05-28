@@ -30,9 +30,9 @@ Permet de pouvoir gérer les boites mails
 ## Mettre à jour Asterisk
 * ouvrir le terminal
 * taper la commande "sudo apt update" pour récupérer l'index du package
-* taper la commande sudo apt install apache2
-* si apache2 avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas 
-Les nouveaux packages. La commandes "apt --only-upgrade install apache2" ne mettra à jour que les packages qui était déjà installé
+* taper la commande sudo apt install asterisk
+* si asterisk avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas 
+Les nouveaux packages. La commandes "apt --only-upgrade install asterisk" ne mettra à jour que les packages qui était déjà installé
 
 ## Ajout d’un nouvel utilisateur
 Pour l'ajout d'un utilisateur ils faut:
