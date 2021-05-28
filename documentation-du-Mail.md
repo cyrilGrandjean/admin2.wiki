@@ -29,6 +29,11 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 * Insérer les données du nouvel utilisateur dans la base de données
 ## Procédure en de départ d'un employé
+* Enlever les identifiants de l'ex employé de la base de données ainsi que son fichier
 # Troubleshooting
 ## Procédure et collecte d'information
+* Afin de vérifier que les différents services tournent:
+  - `service postfix status`
+  - `service dovecot status`
+* consultation des logs d'erreur
 ## Erreur fréquentes
