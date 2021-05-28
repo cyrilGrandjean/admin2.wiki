@@ -4,14 +4,17 @@
 Un pirate en interne peut profiter des vulnérabilités des protocoles ARP. Ce protocole est utilisé pour résoudre des adresses IP en adresses MAC et pour rapporter les problèmes de sécurité à des administrateurs.
   - ARP spoofing: manipulation des entrées ARP en utilisant des paquets de données falsifiées. Le but du pirate est de manipuler la table ARP de l'ordinateur client (ARP poisoning). Le pirate va pouvoir rediriger les données vers un ordinateur compromis avant de les rediriger vers l'ordinateur visé. Le pirate devient alors l'homme du milieu.
 ### Attaques depuis l'extérieur:
-* Denial of Service (DoS): attaque d'une IP consistant à surcharger un serveur afin de rendre le service indisponible aux utilisateurs légitimes.
+* Denial of Services (DoS): attaque consistant à surcharger un serveur afin de rendre les services indisponible aux utilisateurs légitimes.
 * Distributed Denial of Service (DDoS): attaque d'un grand nombre d'adresses IP différentes afin de surcharger un serveur et de le rendre inutilisable.
-*   
+* DNS cache poisoning: un pirate créé une réponse malicieuse à une requête DNS qui pointe vers un site malicieux dans le but de voler les identifiants de l'utilisateur. Le danger de cette attaque est que la réponse malicieuse du pirate peut être enregistrée dans le serveur DNS et propagée comme du poison à travers d'autres serveurs DNS car les serveurs communiquent entres eux.
 # Contre-mesures mises en place
 ## Contres mesures pour les attaques internes:
   - Avoir des employés digne de confiance 
   - Surveiller le réseau interne avec des outils tels que Arpwatch. Il enregistre en continu toutes les activités ARP dans une base de données. Si il détecte une anomalie le programme enverra un mail d'avertissement à l'administrateur. Ce programme ne fonctionne qu'avec un réseau interne configuré avec des IP statiques (ce qui est le cas de Woodytoys).
+  - S'assurer que le réseau interne tourne sur le protocole https ainsi toutes les informations sont encryptées.
 ## Contres mesures pour les attaques externes:
 ### DoS/DDoS 
-* Installer un fail2ban fonctionnera très bien dans le cas d'une attaque DoS pourrait fonctionner moins bien contre une attaque DDoS dépendant de l'ampleur de celle-ci. (Mis en place dans la [sécurisation du prototype](https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-prototype)) 
+* Installer un fail2ban fonctionnera très bien dans le cas d'une attaque DoS pourrait fonctionner moins bien contre une attaque DDoS dépendant de l'ampleur de celle-ci. (Mis en place dans la [sécurisation du prototype](https://github.com/cyrilGrandjean/admin2/wiki/S%C3%A9curisation-du-Prototype)) 
 * Ne permettre que les sous-réseaux connus de l'entreprise à effectuer des requêtes, ainsi toutes requêtes d'une IP inconnue sera abandonnée.
+### DNSSEC
+* DNSSEC permet de signer la zone DNS afin de garantir son authenticité. Il permet d'éviter le man-in-the-middle car le canal est encrypté de bout en bout. Le client peut ainsi vérifier l'authenticité de la réponse en la comparant avec la clé du serveur.
