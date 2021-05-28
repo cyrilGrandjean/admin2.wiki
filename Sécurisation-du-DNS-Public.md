@@ -35,6 +35,10 @@ Transfert de Zone: Il faut empêcher qu'un autres serveur DNS puisse répondre a
 # Contre mesure
 Mettre « allow-transfer { none;}; » dans le fichier named.conf.options
 
+# Contre mesure mise en place
+Tout d'abord nous avont empêché qu'un autre DNS puisse répondre au requète, pour empêché que l'utilisateur puisse être rediriger vers un site qui serait frauduleux.
+
+Ensuite nous avons implémenté le DNSsec pour pouvoir authentifier une zone DNS et garantir sont authenticité grâce à un système de clé.
 
 # Installation DNSsec
 Dans le fichier /DNS/bind/named.conf.options ajouter les commandes ci-dessous pour activer le DNSSEC
