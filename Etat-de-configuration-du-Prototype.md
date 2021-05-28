@@ -1,6 +1,6 @@
 # Bonne Pratique 
 ## Branche git
-* Branche ````XXXX``` pour faire la configuration par exemple du service interne et ensuite la merge quand elle sera fini dans ```dev```
+* Branche ```XXXX``` pour faire la configuration par exemple du service interne et ensuite la merge quand elle sera fini dans ```dev```
 * Branche ```dev``` où l'on place les configurations quand elles sont fonctionnelle
 
 # Commit
