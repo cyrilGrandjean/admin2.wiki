@@ -11,11 +11,11 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
   - `master.cf`: fichier contenant les processus qui servent à implémenter les différents services Postfix
 * Dovecot contient les fichiers de configuration afin de paramétrer les serveur pop3/imap:
   - `dovecot.conf`: fichier principal de configuration dovecot, il inclut les autres fichiers de la configuration
-  - `10-mail.conf`
-  - `10-master.conf`
-  - `auth-sql.conf.ext`
-  - `20-lmtp.conf`
-  - `10-ssl.conf` 
+  - `10-mail.conf`: fichier de configuration de la boite mail
+  - `10-master.conf`: fichier de liaison entre postfix et dovecot
+  - `auth-sql.conf.ext`: précise l'utilisation d'une base de données 
+  - `10-ssl.conf`: fichier qui définit l'utilisation SSL
+  - `dovecot-sql.conf.ext`: précise les informations de connexion à la base de données 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 * Mise à jour de Postfix
@@ -38,4 +38,6 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
   - `service postfix status`
   - `service dovecot status`
 * consultation des logs d'erreur
-## Erreur fréquentes
+## Erreurs fréquentes
+* Il se peut que le FAI bloque par défaut le protocole SMTP, dans ce cas il faut l'activer.
+* Lors des tests il se peut que les mails aillent dans le dossier spam.  
