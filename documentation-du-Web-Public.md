@@ -33,13 +33,13 @@ Pour le contenu web, nous avons créé
 * Ouvrir le terminal
 * taper la commande "sudo apt update" pour récupérer l'index du package
 * taper la commande sudo apt install apache2
-* si apache2 avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas Les nouveaux packages. La commandes "apt --only-upgrade install apache2" ne mettra à jour que les packages qui était déjà installé
+* si apache2 avait déjà été installé, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas les nouveaux packages. La commande "apt --only-upgrade install apache2" ne mettra à jour que les packages qui étaient déjà installés
 
-### Mise a jour de Mysql
+### Mise à jour de Mysql
 * Ouvrir le terminal
 * taper la commande "sudo apt update" pour récupérer l'index du package
 * taper la commande sudo apt install mysql-server
-* si mysql-server avait déjà été installer, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas Les nouveaux packages. La commandes "apt --only-upgrade install mysql-server" ne mettra à jour que les packages qui était déjà installé
+* si mysql-server avait déjà été installé, il essayera de se mettre à jour vers la dernière version. Si vous ne voulez pas les nouveaux packages. La commandes "apt --only-upgrade install mysql-server" ne mettra à jour que les packages qui étaient déjà installés
 ## Procédure en cas d'ajout d'une nouvelle page web
 ### Apache
 * Ajout d'un dossier dans admin2/web contenant un fichier "index" et son extension (php, html, ...) qui contient le site.
@@ -74,16 +74,16 @@ Pour le contenu web, nous avons créé
 ```
 # Troubleshooting
 ## Procédure et collecte d'information
-Si le site venais à avoir des dysfonctionnements les élément pour le débuggé serais:
+Si le site viendrait à avoir des dysfonctionnements les éléments pour le débugger seraient:
 * Logs: /var/log/apache2/access.log
 * Logs: /var/log/apache2/error.log
 
 ### Procédure de test: 
-Utilisé curl qui est un client utilisable en ligne de commande et qui permet de pouvoir envoyer des requêtes et ainsi obtenir une réponse
+Utiliser curl qui est un client utilisable en ligne de commande et qui permet de pouvoir envoyer des requêtes et ainsi obtenir une réponse
 
 * curl "nom du domaine ou de l'ip du site à tester"
 
 ## Erreur fréquentes
 * impossible de trouver/atteindre une ressource demandée par le virtual hosting
 	* Pour réparer cela il faut configurer un fichier .htaccess pour pouvoir modifier les paramètres
-* oublie d'ouvrir les ports lier au port 80 et port 443
+* oublier d'ouvrir les ports liés au port 80 et port 443
