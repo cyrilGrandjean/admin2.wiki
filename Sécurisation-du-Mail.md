@@ -17,23 +17,23 @@ Utiliser SpamAssassin qui est un logiciel Open Source et qui permet d'avoir un f
 * Une possibilité est que des personnes non autorisé accède au serveur mail
 
 # Contre mesure
-Mettre en place un fail2ban pour pouvoir empêcher les ips suspecte d'accéder à notre serveur en bloquant celle qui tenterait de se connecter en fessant un brute force 
+Mettre en place un fail2ban pour pouvoir empêcher les ips suspecte d'accéder à notre serveur en bloquant celle qui tenterait de se connecter en faisant un brute force 
 
 # Risque 
-* Spoofing: utilisation d'un mail d'un collaborateur en créant une adresse très proche de l'original
+* Spoofing: utilisation d'un mail d'un collaborateur en créant une adresse très proche de l'originale
 
 # Contre mesure
-Utiliser SPF qui permet d'empêcher les envois de mail de n'importe où dans le monde ce qui limite les envois au serveur et aux adresses IP qui auront été prédéfini
+Utiliser SPF qui permet d'empêcher les envois de mail de n'importe où dans le monde ce qui limite les envois au serveur et aux adresses IP qui auront été prédéfinies
 
 # Contre-mesures mises en place
-Chiffrer les mails grâce à ssl/tls pour que les mails ne puissent pas être lu durant les échanges
+Chiffrer les mails grâce à ssl/tls pour que les mails ne puissent pas être lus durant les échanges
 
 Déployé SPF/DKIM/DMARK
 
-Mise en place d'un fail2ban pour permettre de filtrer les mails qui serait indésirable (SPAM)
+Mise en place d'un fail2ban pour permettre de filtrer les mails qui seraient indésirables (SPAM)
 
 Déploiement d'un fail2ban pour pouvoir empêcher les ips qui seraient suspecte
 
 # Risque résiduel 
-- Si les utilisateurs de mails ne font pas attention et clic sur des liens noms sécuriser dans des mails
-- Si certains utilisateurs cse mails se font voler leurs informations
+- Si les utilisateurs de mails ne font pas attention et clic sur des liens non sécurisés dans des mails
+- Si certains utilisateurs se font voler leurs informations
