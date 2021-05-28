@@ -46,7 +46,7 @@ dnssec-lookaside auto;
 
 ensuite il faut ce rendre dans le fichier bind
 ```
-cd /DNS/bind/
+cd /etc/bind/
 ```
 On va ensuite devoir créer une paire de clé de signature de zone ZSK
 ```
