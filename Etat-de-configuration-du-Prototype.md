@@ -1,16 +1,16 @@
 # Bonne Pratique 
 ## Branche git
-* Branche ```XXXX``` pour faire la configuration par exemple du service interne et ensuite la merge quand elle sera fini dans ```dev```
-* Branche ```dev``` où l'on place les configurations quand elles sont fonctionnelle
+* Branche ```XXXX``` pour faire la configuration par exemple du service interne et ensuite la merge quand elle sera finie dans ```dev```
+* Branche ```dev``` où l'on place les configurations quand elles sont fonctionnelles
 
 # Commit
-Au niveau des commit nous avons décidé de faire de petits commits qui décrive les changements apporté. Mais si le commit en lui même n'explique pas asser bien les changements, une description peut être rajouté.
+Au niveau des commit nous avons décidé de faire de petits commits qui décrive les changements apportés. Mais si le commit en lui-même n'explique pas assez bien les changements, une description peut être rajouté.
 
 # structure wiki
-Pour le wiki nous avons une side barre reprenant les différents services avec leur analyses, leur état de configurations, leur documentations et leur sécurisations
+Pour le wiki nous avons une side barre reprenant les différents services avec leurs analyses, leur état de configurations, leurs documentations et leurs sécurisations
 
 # automatisme
-Le dockercompose: permet de pouvoir lancer tout les conteneurs dans un reseau privé
+Le dockercompose: permet de pouvoir lancer tous les conteneurs dans un réseau privé
 makefile: permet de pouvoir lancer simplement certaine commande (ex: "make build" permet de faire la commande "docker-compose -p admin2dc -f docker-compose.yml build")
 
 # Hiérarchie
@@ -18,11 +18,11 @@ Pour ce qui est de la hiérarchie des différent micro-service, nous avons déci
 
 # Méthode de développement suivie
 ## Déroulement
-* Tout d'abort nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle si est bien configuré nous la mergeons dans la branche dev
-* Depuis la branche dev nous pouvons alors faite un pull sur le vps de cyril pour l'implémenter dessus.
+* Tout d'abord nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle si est bien configuré nous la mergeons dans la branche dev
+* Depuis la branche dev nous pouvons alors faite un pull sur le vps de Cyril pour l'implémenter dessus.
 
 ## Docker
-Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent contanaire 
+Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent centenaire 
 
 ## État d'avancement et de fonctionnement de prototype
 
@@ -37,6 +37,6 @@ Nous avons décidé pour Docker de séparer chaque service de notre réseau en d
 | Schéma | :heavy_check_mark: le 11/05 | -- | -- | -- |
 
 # Organisation du travail
-Dans l'emsemble du travail, nous étions très souvent en appels vocals à deux ou à trois, mais quand cela n'était pas possible ou que nous voulions avancer à d'autres moment, nous pouvions nous envoyer des messages si nous avions des questions. 
-Pour ne pas nous géné nous avons très vite défini un système de branche github pour ne pas nous géner dans notre travails.
-Cette méthode de travail nous a à tous les trois convenus et nous l'avons garders tout le long du projet sans nécéssairement apporté de réel modification. 
+Dans l'ensemble du travail, nous étions très souvent en appels vocal à deux ou à trois, mais quand cela n'était pas possible ou que nous voulions avancer à d'autres moment, nous pouvions nous envoyer des messages si nous avions des questions. 
+Pour ne pas nous gêné nous avons très vite défini un système de branche github pour ne pas nous gêner dans notre travail.
+Cette méthode de travail nous a à tous les trois convenus et nous l'avons garder tout le long du projet sans nécessairement apporter de réel modification.
