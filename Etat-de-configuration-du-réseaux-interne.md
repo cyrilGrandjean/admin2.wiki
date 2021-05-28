@@ -1,19 +1,17 @@
 # Etat de fonctionnement
 ## Etat de configuration du Réseau Interne
 
-### Etat de fonctionnement
-
 ### Etape de configuration 
 - [x] Créer le dockerfile sur base de l'image officiel de bind. (cfr configuration DNS public: [dockerfile](https://github.com/cyrilGrandjean/admin2/wiki/Etat-de-configuration-du-DNS-Public#dockerfile))
 - [x] Créer un dossier nommer bind.
 	- [x]  Créer le fichier named.conf (inclue les autres fichiers) (cfr configuration DNS public: [namedconf](https://github.com/cyrilGrandjean/admin2/wiki/Etat-de-configuration-du-DNS-Public#namedconf))
 	- [x]  Créer le fichier named.conf.options (options de base pour bind) (cfr configuration DNS public: [namedconfoption](https://github.com/cyrilGrandjean/admin2/wiki/Etat-de-configuration-du-DNS-Public#namedconfoptions))
-	- [x]  créé le fichier named.conf.internal
-	- [x]  créé le fichier db.local
+	- [x]  créer le fichier named.conf.internal
+	- [x]  créer le fichier db.local
 - [x] ajout d'un fichier "index.php" dans "admin2/web/intranet"
 - [x] Ajout dans le fichier "admin2/web/sites_woody.conf" du virtual Host
-- [x] Ajout d'une table dans "admin2/database/woody.sql" et insertion de donnée
-- [x] créé un Dockerfile par défault reprenant les commades utiles de base
+- [x] Ajout d'une table dans "admin2/database/woody.sql" et insertion de données
+- [x] créer un Dockerfile par défault reprenant les commades utiles de base
 	
 	
 # Configuration DNS interne
