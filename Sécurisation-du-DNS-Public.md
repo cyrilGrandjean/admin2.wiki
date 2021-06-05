@@ -64,7 +64,7 @@ Ensuite renomer les clés pour avoir plus facile(pas obligatoire)
 
 ```
 mv K"nom de domaine"...+0..key K"nom de domaine".zsk.key
-mv K"nom de domaine"...+0..private K"nom de domaine".fr.zsk.private
+mv K"nom de domaine"...+0..private K"nom de domaine".zsk.private
 mv K"nom de domaine"...+0..key K"nom de domaine".ksk.key
 mv K"nom de domaine"...+0..private K"nom de domaine".ksk.private
 ```
