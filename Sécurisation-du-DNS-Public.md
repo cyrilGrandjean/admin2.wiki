@@ -75,7 +75,7 @@ $INCLUDE K"nom de domaine".ksk.key
 ```
 Ensuite il faut signer le fichier pour l'utiliser
 ```
-sudo dnssec-signzone -e20160101 -t -g -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine".ksk.key -o "nom de domaine" -t "fichier de zone" K"nom de domaine".zsk.key
+sudo dnssec-signzone -t -g -A -3 $(head -c 1000 /dev/urandom | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine".ksk.key -o "nom de domaine" -t "fichier de zone" K"nom de domaine".zsk.key
 ```
 
 Dans le fichier /DNS/bind/named.conf.external
