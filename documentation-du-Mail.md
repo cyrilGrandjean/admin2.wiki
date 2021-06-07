@@ -49,5 +49,6 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
   - Il ne pourra pas utilisé le domaine (l2-4.ephec-ti.be), l'envoyeur du mail sera en no-reply.  
 * Le fichier Dovecot 10-mail.conf si mal configuré Dovecot ne fera pas le lien avec les données des boites mails.
   - L'utilisateur ne trouvera pas ses mails car l'adresse destinataire ne sera pas délivrable.
-* Le fichier Dovecot 10-master.conf si le fichier est mal configuré, il ne peut pas y avoir de communication entre Postfix et Dovecot les services ne fonctionneront pas. 
+* Le fichier Dovecot 10-master.conf si le fichier est mal configuré.
+  - Il ne peut pas y avoir de communication entre Postfix et Dovecot les services ne fonctionneront pas. 
 
