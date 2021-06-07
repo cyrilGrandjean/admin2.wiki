@@ -63,4 +63,4 @@ contiendra plusieurs employés
 ![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
 Pour notre architecture du VPS, nous avons décidé d'avoir une partie où les services seront exposés donc susceptibles d'être accédés par internet reprenant le DNS , le voip, le mail et les différent web à côté de
-ca nous avons une zone non exposée donc qui n'est pas accessible à internet comprenant notre base de données et finalement nous avons une partie reprenant les différents employés que nous simulons.
+ca nous avons une zone non exposée donc qui n'est pas accessible à internet comprenant notre base de données. Pour séparer les zones nous utilisons un firewall et c'est lui qui indique si oui ou non on peut accéder au serveur, et finalement nous avons une partie reprenant les différents employés que nous simulons.
