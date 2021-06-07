@@ -27,8 +27,22 @@ Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe
 - Mise en place du HTTPS
 - Isolation de la database
 
-
 ## Interception d'appels important.
+
 ### Risque
 
 ### Contre-mesures
+
+# Analyse de sécurité
+
+## Attaque DOS ou DDOS
+
+### Risque
+
+Denial of Services (DoS): attaque consistant à surcharger un serveur afin de rendre les services indisponible aux
+utilisateurs légitimes.
+
+Distributed Denial of Service (DDoS): attaque d'un grand nombre d'adresses IP différentes afin de surcharger un serveur
+et de le rendre inutilisable.
+
+### Contre mesure

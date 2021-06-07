@@ -20,7 +20,7 @@ bloquer l’attaquant Asterisk au niveau du réseau.
 
 ### mise en place
 
-Instalation du fail2ban sur le vps.
+Installation du fail2ban sur le vps.
 
 ```sudo apt install fail2ban```
 
@@ -63,6 +63,7 @@ actionban = iptables -I f2b-wplogin 1 -s <ip> -j DROP
  
 actionunban = iptables -D f2b-wplogin -s <ip> -j DROP
 ```
+Fail2ban doit lire des fichiers de logs
 
 ## Interception d'appels important.
 
