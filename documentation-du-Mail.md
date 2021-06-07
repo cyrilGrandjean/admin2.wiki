@@ -39,18 +39,18 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
   - `service dovecot status`
 * Consultation des logs d'erreurs Dovecot
   - Pour trouver les logs d'erreurs de dovecot on peut utiliser la commande suivante: `doveadm log find` (le fichier de log se trouve dans /var/log/dovecot.log)
-    * Pour lire les logs on utilise la commande `doveadm log errors`
+    * Pour lire les logs on peut utiliser la commande `doveadm log errors` ou lire le fichier `/var/log/dovecot.log`
 * Consultation des logs d'erreurs Postfix
     - Les logs d'erreurs de Postfix se trouvent dans `/var/log/mail.log`
 ## Erreurs fréquentes
 * Il se peut que le FAI bloque par défaut le protocole SMTP. 
-  - Dans ce cas il faut l'activer dans les paramètres du routeur.
+  - Dans ce cas, le protocole sera bloqué et les mails n'arriveront pas. Pour le résoudre, il faut l'activer dans les paramètres du routeur.
 * Lors des tests vers des adresses mails extérieures, il se peut que les mails aillent dans le dossier spam.
-  - Après avoir signaler le message comme non-spam, les mails devraient être accessible depuis la boite de réception.
-* Le fichier Postfix `mysql-virtualbox-mailbox-maps.conf` ce qui permet à postfix de mapper les adresses mail depuis la database.
+  - Après avoir signalé le message comme non-spam, les mails devraient être accessible depuis la boite de réception principale.
+* Le fichier Postfix `mysql-virtualbox-mailbox-maps.conf` ce qui permet à postfix de mapper les adresses mail depuis la database. Si ce-dernier est mal configuré:
   - Le service ne parviendrai pas à lier le message et l'adresse mail, l'envoyeur du mail serait en non identifié, no-reply il serait impossible de lui répondre.   
-* Le fichier Postfix `mysql-virtualbox-mailbox-domains.conf` permet à postfix de faire le lien avec le nom de domaine.
-  - Il ne pourra pas utilisé le domaine (l2-4.ephec-ti.be), l'envoyeur du mail sera en no-reply.  
+* Le fichier Postfix `mysql-virtualbox-mailbox-domains.conf` permet à postfix de faire le lien avec le nom de domaine. Si ce dernier est mal configuré:
+  - Il ne pourra pas utilisé le domaine (l2-4.ephec-ti.be), l'adresse de l'envoyeur du mail sera définie par ce qui est configuré dans le fichier `generic` (no-reply@l2-4.ephec-ti.be).
 * Le fichier Dovecot 10-mail.conf si mal configuré Dovecot ne fera pas le lien avec les données des boites mails.
   - L'utilisateur ne trouvera pas ses mails car l'adresse destinataire ne sera pas délivrable.
 * Le fichier Dovecot 10-master.conf si le fichier est mal configuré.
