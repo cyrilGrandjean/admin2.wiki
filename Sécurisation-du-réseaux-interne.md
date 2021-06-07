@@ -23,9 +23,21 @@ Un pirate en interne peut profiter des vulnérabilités des protocoles ARP. Ce p
 ### Refus des requêtes provenant de l'extérieur
 Ne permettre que les requêtes venant de réseaux et de sous réseaux appartenant à WoodyToys. Changer le fichier named.conf.options et rajouter la commande `allow-query {};` dans les crochets rajouter tout les sous-réseaux de Woodytoys.
 ### HTTPS
-Puisque le nom de domaine n'est pas résolvable depuis l'extérieur il n'est pas possible d'utiliser un Certificate Authority (CA) tel que Let's Encrypt. Il va falloir créer un certificat auto-signé. 
-### DNSSEC
-Implémentation cfr [Wiki Sécurisations DNS](https://github.com/cyrilGrandjean/admin2/wiki/S%C3%A9curisation-du-DNS-Public#installation-dnssec)
+Puisque le nom de domaine n'est pas résolvable depuis l'extérieur il n'est pas possible d'utiliser un Certificate Authority (CA) tel que Let's Encrypt. Il va falloir créer un certificat auto-signé.
+Pour se faire nous avons utilisé l'outil "omgwtfssl" qui permet de créer des certificats auto-signés. Nous avons créer plusieurs certificats:
+* apache.crt & apache.key: ils correspondent aux clés créer pour le serveur web (apache) afin que ce dernier puisse utiliser https. 
+* ca.crt: il correspond aux clés utilisateurs afin que chaque utilisateur puisse s'identifier au sein du réseau interne.
+* Avant de lancer le docker compose Dans le dossier admin2, si les clés ne sont pas créer nous avons prévu une commande dans le fichier Makefile
+`make setup-ssl-apache` : va générer les certificats dans le fichier certificats. Cette commande lance un docker run du container "omgwtfssl"
+* Pour tester, rentrer dans un poste utilisateur dans ce cas ci le directeur
+`docker exec -ti directeur bash`
+* mise à jour des certificats
+`update-ca-certificates`
+* test du site
+`curl https://www.local`
+
+ 
+
 
 
  
