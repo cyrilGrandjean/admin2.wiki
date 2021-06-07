@@ -54,6 +54,11 @@ pas penser à tout et certains besoins pourraient être oubliés pour les person
 
 Certaines ips dans les configurations pourraient aussi devoir être modifiées car tous les réseaux n'ont pas les mêmes besoins en terme de réseau.
 
+Concrètement, comme l'entreprise n'utilise pas docker, nous allons devoir 
+* pour les employés, implémenter les commandes utiles directement pour les postes utilisateurs et plus dans un centenaire docker, il y aura aussi plus d'ip pour les différents postes car un poste utilisateur comme par exemple commerciaux 
+contiendra plusieurs employés 
+* pour les serveurs, nous allons devoir remplacer les conteneurs docker en serveur réel 
+
 ## Schéma prototype
 ![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
