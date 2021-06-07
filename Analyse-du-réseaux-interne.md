@@ -71,7 +71,8 @@ page [analyse web public](https://github.com/cyrilGrandjean/admin2/wiki/Analyse-
 ### Résolveur et SOA
 
 Nous avons décidé d'utiliser Bind 9 car il est compatible avec DNSSEC pour la sécurité et compatible avec l'adressage
-ipv6. Il est un des serveur DNS les plus réputés et les plus utilisés. Il possède une documentation très complète.
+ipv6. Il est un des serveurs DNS les plus réputés et les plus utilisés. Il possède une documentation très complète. De
+plus, Bind9 permet de faire resolveur.
 
 ### ERP
 

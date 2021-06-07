@@ -26,3 +26,9 @@ Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe
 
 - Mise en place du HTTPS
 - Isolation de la database
+
+
+## Interception d'appels important.
+### Risque
+
+### Contre-mesures
