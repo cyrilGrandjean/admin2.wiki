@@ -54,8 +54,13 @@ pas penser à tout et certains besoins pourraient être oubliés pour les person
 
 Certaines ips dans les configurations pourraient aussi devoir être modifiées car tous les réseaux n'ont pas les mêmes besoins en terme de réseau.
 
+Concrètement, comme l'entreprise n'utilise pas docker, nous allons devoir 
+* pour les employés, implémenter les commandes utiles directement pour les postes utilisateurs et plus dans un centenaire docker, il y aura aussi plus d'ip pour les différents postes car un poste utilisateur comme par exemple commerciaux 
+contiendra plusieurs employés 
+* pour les serveurs, nous allons devoir remplacer les conteneurs docker en serveur réel 
+
 ## Schéma prototype
 ![shema vps](https://github.com/cyrilGrandjean/admin2/blob/WIKI/vps_config.PNG)
 
 Pour notre architecture du VPS, nous avons décidé d'avoir une partie où les services seront exposés donc susceptibles d'être accédés par internet reprenant le DNS , le voip, le mail et les différent web à côté de
-ca nous avons une zone non exposée donc qui n'est pas accessible à internet comprenant notre base de données et finalement nous avons une partie reprenant les différents employés que nous simulons.
+ca nous avons une zone non exposée donc qui n'est pas accessible à internet comprenant notre base de données. Pour séparer les zones nous utilisons un firewall et c'est lui qui indique si oui ou non on peut accéder au serveur, et finalement nous avons une partie reprenant les différents employés que nous simulons.

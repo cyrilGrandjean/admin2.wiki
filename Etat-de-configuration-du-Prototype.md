@@ -18,8 +18,11 @@ Pour ce qui est de la hiérarchie des différent micro-service, nous avons déci
 
 # Méthode de développement suivie
 ## Déroulement
-* Tout d'abord nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle-ci est bien configurée nous la mergeons dans la branche dev
-* Depuis la branche dev nous pouvons alors faire un pull sur le vps de Cyril pour l'implémenter dessus.
+![shema déroulement](https://github.com/cyrilGrandjean/admin2/blob/WIKI/déroulement_schèma.PNG)
+* Nous commencons d'abord par travailler en local grâce à une branche github que nous créons sur base de la branche dev. De plus, pour les différents services nous avons un conteneur docker pour pouvoir simuler ceux-ci.
+* Ensuite nous testons en local le fonctionnement, nous alors ensuite pouvoir merge la branche créer dans la branche dev.
+* Depuis la branche dev nous pouvons alors faire un pull sur le vps de Cyril pour l'implémenter dessus. Ce vps permet de pouvoir simuler les serveurs et de contenir les configurations.
+
 
 ## Docker
 Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent containers 
@@ -38,5 +41,12 @@ Nous avons décidé pour Docker de séparer chaque service de notre réseau en d
 
 # Organisation du travail
 Dans l'ensemble du travail, nous étions très souvent en appels vocal à deux ou à trois, mais quand cela n'était pas possible ou que nous voulions avancer à d'autres moment, nous pouvions nous envoyer des messages si nous avions des questions. 
+
 Pour ne pas nous gêner nous avons très vite défini un système de branche github pour ne pas nous gêner dans notre travail.
 Cette méthode de travail nous a à tous les trois convenus et nous l'avons gardé tout le long du projet sans nécessairement apporter de réelles modifications.
+
+Pour ce qui est du travail en lui même, nous nous disiont que nous aurions du nous mettre à travailler sur le projet plutôt, car beaucoup de chose on été fait un peu dans la précipitation, ce qui n'est pas toujours bon pour un projet et donc certaine partie aurais pu être plus pousser ou mieux faite.
+
+Nous avons aussi parfois commencer à travailler sur un services ou sur une partie d'un travail qui dépendait directement d'un autres alors que celui-ci n'était pas encore fini ou pas encore commencé. Ce qui nous à mis quelque baton dans les roues.
+
+Donc la prochaines fois nous pourrions peut être mettre en place un fil conducteur pour savoir ce qu'il fallait fair en priorité et ne pas commenecer des choses qui ne peuvent pas être finalisé sans une autre.

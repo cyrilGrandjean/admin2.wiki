@@ -49,6 +49,9 @@ dans la catégorie correspondante à l'utilisateur,
 "numéro de téléphone" => "le mot de passe de la boite mail", "le nom de la parsonne possédant la boite mail"
 ```
 
+
+Pour ce qui est du fichier "enxtension.conf", celui-ci est variable et n'est pas hard coder, donc il n'y a pas de modification manuel à y apporter car elles se feront automatiquement faite.
+
 ## Retirer un utilisateur
 Pour retirer un utilisateur il faut:
 * dans le fichier user.conf:
@@ -71,5 +74,11 @@ Si le voip venait à être dysfonctionnel:
 * Aller voir les logs: /var/log/asterisk/message
 
 Erreurs fréquentes
-* retransmission timeout: le paquet met trop de temps pour être envoyé ce qui stoppe la connexion
-* utilisateur non connecté: l'appel est donc impossible
+* retransmission timeout: le paquet met trop de temps pour être envoyé ce qui stoppe la connexion -> erreur 408
+     * une possibilité pour réparer cela serait de faire un redemarage du softphone et vérifier l'enregistrement
+
+* erreur Gone: indique que l'utilisateur qu'on tente de joindre à déjà exister sur le serveur mais actuelement il n'existe plus -> erreur 410
+     * Pour réparer cela, il faut contacter l'administrateur, pour qu'il indique la manière de joindre l'utilisateur ou qu'il ajoute l'utilisateur
+
+* erreur Unsupported Media Type: cette erreur indique que le serveur ne peut pas traiter une demande car le contenu du message n'est pas suporté par le serveur -> erreur 415
+     *  Pour réparer cela, il faut que l'utilisateur utilise un contenu suporter par le serveur ou que l'administrateur du reseau modifie le serveur pour qu'il puisse authoriser plus de format de message  
