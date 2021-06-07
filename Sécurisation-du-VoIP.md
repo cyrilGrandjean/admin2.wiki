@@ -63,7 +63,12 @@ actionban = iptables -I f2b-wplogin 1 -s <ip> -j DROP
  
 actionunban = iptables -D f2b-wplogin -s <ip> -j DROP
 ```
-Fail2ban doit lire des fichiers de logs
+Fail2ban doit lire des fichiers de logs.
+Dans notre cas, nous utilisons un volume docker pour extraire les logs du containers
+```
+volumes:
+            - '/var/log/asterisk/messages:/var/log/asterisk/messages'
+```
 
 ## Interception d'appels important.
 
