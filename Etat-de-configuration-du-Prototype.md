@@ -18,8 +18,11 @@ Pour ce qui est de la hiérarchie des différent micro-service, nous avons déci
 
 # Méthode de développement suivie
 ## Déroulement
-* Tout d'abord nous créons une branche dans le github, nous travaillons sur celle-ci et quand celle-ci est bien configurée nous la mergeons dans la branche dev
-* Depuis la branche dev nous pouvons alors faire un pull sur le vps de Cyril pour l'implémenter dessus.
+![shema déroulement](https://github.com/cyrilGrandjean/admin2/blob/WIKI/déroulement_schèma.PNG)
+* Nous commencons d'abord par travailler en local grâce à une branche github que nous créons sur base de la branche dev. De plus, pour les différents services nous avons un conteneur docker pour pouvoir simuler ceux-ci.
+* Ensuite nous testons en local le fonctionnement, nous alors ensuite pouvoir merge la branche créer dans la branche dev.
+* Depuis la branche dev nous pouvons alors faire un pull sur le vps de Cyril pour l'implémenter dessus. Ce vps permet de pouvoir simuler les serveurs et de contenir les configurations.
+
 
 ## Docker
 Nous avons décidé pour Docker de séparer chaque service de notre réseau en différent containers 
