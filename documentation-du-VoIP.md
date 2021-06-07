@@ -75,10 +75,11 @@ Si le voip venait à être dysfonctionnel:
 
 Erreurs fréquentes
 * retransmission timeout: le paquet met trop de temps pour être envoyé ce qui stoppe la connexion -> erreur 408
-     * une possibilité pour réparer cela serait de faire un redemarage du softphone et vérifier l'enregistrement
+     * une possibilité pour réparer cela serait de faire un redémarrage du softphone et vérifier l'enregistrement
 
-* erreur Gone: indique que l'utilisateur qu'on tente de joindre à déjà exister sur le serveur mais actuelement il n'existe plus -> erreur 410
+* erreur Gone: indique que l'utilisateur qu'on tente de joindre a déjà existé sur le serveur mais actuellement il n'existe plus -> erreur 410
      * Pour réparer cela, il faut contacter l'administrateur, pour qu'il indique la manière de joindre l'utilisateur ou qu'il ajoute l'utilisateur
 
-* erreur Unsupported Media Type: cette erreur indique que le serveur ne peut pas traiter une demande car le contenu du message n'est pas suporté par le serveur -> erreur 415
-     *  Pour réparer cela, il faut que l'utilisateur utilise un contenu suporter par le serveur ou que l'administrateur du reseau modifie le serveur pour qu'il puisse authoriser plus de format de message  
+* erreur Unsupported Media Type: cette erreur indique que le serveur ne peut pas traiter une demande car le contenu du message n'est pas supporté par le serveur -> erreur 415
+     *  Pour réparer cela, il faut que l'utilisateur utilise un contenu supporté par le serveur ou que l'administrateur du réseau modifie le serveur pour qu'il puisse autoriser plus de format de message  
+ 
