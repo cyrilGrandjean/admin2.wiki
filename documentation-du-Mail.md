@@ -37,7 +37,11 @@ Les dossiers contiennent les configurations et le paramétrage de ces différent
 * Afin de vérifier que les différents services tournent:
   - `service postfix status`
   - `service dovecot status`
-* consultation des logs d'erreur
+* Consultation des logs d'erreurs Dovecot
+  - Pour trouver les logs d'erreurs de dovecot on peut utiliser la commande suivante: `doveadm log find` (le fichier de log se trouve dans /var/log/dovecot.log)
+    * Pour lire les logs on utilise la commande `doveadm log errors`
+* Consultation des logs d'erreurs Postfix
+    - Les logs d'erreurs de Postfix se trouvent dans `/var/log/mail.log`
 ## Erreurs fréquentes
 * Il se peut que le FAI bloque par défaut le protocole SMTP. 
   - Dans ce cas il faut l'activer dans les paramètres du routeur.
