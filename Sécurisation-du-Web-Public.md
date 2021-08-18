@@ -16,6 +16,102 @@ Utiliser un fail2ban qui va éviter les attaques brut-force. Fail2ban consiste a
 il y a des comportements suspect. Lorsqu'il remarques un comportement suspect, il va récupérer L’IP de l’hôte de se
 comportement et la bannir pendant un temps définit
 
+### mise en place
+
+Installation du fail2ban sur le vps.
+
+```sudo apt install fail2ban```
+
+Il faut aller ajouter le fichier jail.local dans l'emplacement suivant `/etc/fail2ban/`
+
+jail.local (fichier de configuration pour le activer le fail2ban pour un service)
+```
+[DEFAULT]
+bantime = 1d
+
+
+[sshd]
+enabled = true
+
+[asterisk]
+enabled = true
+banaction = docker-action
+action = %(action_)s
+
+[apache]
+enabled = true
+banaction = docker-action
+action = %(action_)s
+filter = apache-auth
+logpath = /var/log/apache/access.log
+
+[apache-noscript]
+enable = true
+banaction = docker-action
+action = %(action_)s
+logpath = /var/log/apache/error.log
+
+[apache-overflows]
+enable = true
+banaction = docker-action
+action = %(action_)s
+logpath = /var/log/apache/error.log
+
+[apache-badbots]
+
+enabled  = true
+banaction = docker-action
+action = %(action_)s
+filter   = apache-badbots
+logpath  = /var/log/apache*/*error.log
+
+[apache-nohome]
+
+enabled  = true
+banaction = docker-action
+action = %(action_)s
+filter   = apache-nohome
+logpath  = /var/log/apache*/*error.log
+maxretry = 2
+
+[php-url-fopen]
+
+enabled = true
+banaction = docker-action
+action = %(action_)s
+filter  = php-url-fopen
+logpath = /var/log/apache*/*access.log
+```
+
+Il faut aller ajouter le fichier docker-action.conf dans l'emplacement suivant `/etc/fail2ban/action.d`
+
+docker-action.conf (action qui permet de ban une ip correctement)
+
+```
+[Definition]
+ 
+actionstart = iptables -N f2b-wplogin
+              iptables -A f2b-wplogin -j RETURN
+              iptables -I FORWARD -j f2b-wplogin
+ 
+actionstop = iptables -D FORWARD -j f2b-wplogin
+             iptables -F f2b-wplogin
+             iptables -X f2b-wplogin
+ 
+actioncheck = iptables -n -L FORWARD | grep -q 'f2b-wplogin[ \t]'
+ 
+actionban = iptables -I f2b-wplogin 1 -s <ip> -j DROP
+ 
+actionunban = iptables -D f2b-wplogin -s <ip> -j DROP
+```
+Fail2ban doit lire des fichiers de logs.
+Dans notre cas, nous utilisons un volume docker pour extraire les logs du containers
+```
+volumes:
+            - '/var/log/apache/messages:/var/log/asterisk/messages'
+```
+
+
 ## HTTPS non configurer
 
 ### Risque
