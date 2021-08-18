@@ -136,6 +136,13 @@ cfr [wiki DNS publique](https://github.com/cyrilGrandjean/admin2/wiki/documentat
   suivante `listen-on port 53 { any; };`
 
 # Nouveau post utilisateur
+
+## En cas d'ajout d'un utilisateur
+
+L'utilisateur doit connaître L’IP du dns il faut donc lui donnée. L'utilisateur doit posséder tout les applications
+relatif au service qu'il doit utiliser: lynx, curl, mutt, etc. L'utilisateur doit connaître la clé ca.crt pour faire
+confiance au site interne. On doit donc lui donnée et la stocker dans ``/usr/local/share/ca-certificates/`` et exécuter
+la commande suivante : `update-ca-certificate` pour que la clé soit prise en compte automatiquement. 
 ## ajouter un utilisateur:
 * Mettre down le docker-compose.
 * Dupliquer le dossier [default](https://github.com/cyrilGrandjean/admin2/tree/dev/employes) et renommer la copie par le nom de l'utilisateur.
@@ -157,11 +164,4 @@ cfr [wiki DNS publique](https://github.com/cyrilGrandjean/admin2/wiki/documentat
 S'il faut modifier certaine config de l'utilisateur, il suffit de modifier le dockerfile se trouvant dans son dossier.
 
 
-
-## En cas d'ajout d'un utilisateur
-
-L'utilisateur doit connaître L’IP du dns il faut donc lui donnée. L'utilisateur doit posséder tout les applications
-relatif au service qu'il doit utiliser: lynx, curl, mutt, etc. L'utilisateur doit connaître la clé ca.crt pour faire
-confiance au site interne. On doit donc lui donnée et la stocker dans ``/usr/local/share/ca-certificates/`` et exécuter
-la commande suivante : `update-ca-certificate` pour que la clé soit prise en compte automatiquement. 
 
