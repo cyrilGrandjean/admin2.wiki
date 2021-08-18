@@ -38,54 +38,30 @@ enabled = true
 banaction = docker-action
 action = %(action_)s
 
-[apache]
-enabled = true
-banaction = docker-action
-action = %(action_)s
-filter = apache-auth
-logpath = /var/log/apache/access.log
-
-[apache-noscript]
+[caddy]
 enable = true
+port = http,https
 banaction = docker-action
 action = %(action_)s
-logpath = /var/log/apache/error.log
-
-[apache-overflows]
-enable = true
-banaction = docker-action
-action = %(action_)s
-logpath = /var/log/apache/error.log
-
-[apache-badbots]
-
-enabled  = true
-banaction = docker-action
-action = %(action_)s
-filter   = apache-badbots
-logpath  = /var/log/apache*/*error.log
-
-[apache-nohome]
-
-enabled  = true
-banaction = docker-action
-action = %(action_)s
-filter   = apache-nohome
-logpath  = /var/log/apache*/*error.log
-maxretry = 2
-
-[php-url-fopen]
-
-enabled = true
-banaction = docker-action
-action = %(action_)s
-filter  = php-url-fopen
-logpath = /var/log/apache*/*access.log
+filter = caddy
+logpath = /var/log/access.log
+maxretry = 20
+findtime = 1
 ```
+
+Il faut ajouter un filtre dans le dossier `/etc/fail2ban/filtre.d`
+
+`caddy.conf` filtre qui gère la regex pour obtenir L’IP a bannir.
+```
+    [Definition]
+
+    failregex = ^<HOST>\s
+```
+
 
 Il faut aller ajouter le fichier docker-action.conf dans l'emplacement suivant `/etc/fail2ban/action.d`
 
-docker-action.conf (action qui permet de ban une ip correctement)
+`docker-action.conf` (action qui permet de ban une ip correctement)
 
 ```
 [Definition]
@@ -108,7 +84,7 @@ Fail2ban doit lire des fichiers de logs.
 Dans notre cas, nous utilisons un volume docker pour extraire les logs du containers
 ```
 volumes:
-            - '/var/log/apache:/var/log/apache'
+            - '/var/log/access.log:/var/log/access.log'
 ```
 
 
