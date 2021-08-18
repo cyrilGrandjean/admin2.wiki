@@ -108,7 +108,7 @@ Fail2ban doit lire des fichiers de logs.
 Dans notre cas, nous utilisons un volume docker pour extraire les logs du containers
 ```
 volumes:
-            - '/var/log/apache/messages:/var/log/asterisk/messages'
+            - '/var/log/apache:/var/log/apache'
 ```
 
 
