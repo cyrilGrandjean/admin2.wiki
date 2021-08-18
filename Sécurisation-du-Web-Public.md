@@ -24,9 +24,11 @@ Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe
 
 ### Contre mesure
 
-Mise en place d'un reverse proxi. Nous allons utiliser caddy qui permet de gérer les certificats et de les mettre à jour
+Mise en place d'un reverse proxy. Nous allons utiliser caddy qui permet de gérer les certificats et de les mettre à jour
 automatiquement. Dans notre cas nous allons l'installer via un container docker. Le fichier de configuration de caddy
-est le suivant: Caddyfile
+est le suivant: 
+
+Caddyfile
 
 ```
 www.l2-4.ephec-ti.be, b2b.l2-4.ephec-ti.be {
@@ -67,6 +69,16 @@ donnée.
 
 Restreindre les droits du site a simplement aller chercher des données dans la DB et de pouvoir modifier seulement
 certaine table.
+
+le port de la base de donnée n'est pas accessible depuis l extérieure.
+
+`nmap -p 3306 135.125.101.209`
+résultat
+```
+	PORT     STATE  SERVICE
+
+	3306/tcp closed mysql
+```
 
 # Source
 
