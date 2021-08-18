@@ -24,13 +24,28 @@ Les fichier de configuration du service interne sont les suivants:
   |   |--named.conf.internal (fichier de la configuration de la zone interne et de l’accès liste qui permet de de dire qu'elle réseaux a accès a cette zone)
   ```
 
+# Docker:
+
+Dans le cadre du projet, afin de le stimuler, nous avons créer des dockerfile. Ils sont utiliser dans le [docker compose](https://github.com/cyrilGrandjean/admin2/blob/dev/docker-compose.yml).
+## Liste de commande utiles:
+* Pour voir quel conteneur est lancé: `docker ps`.
+* Pour construire tout les image present dans le dock-compose: `docker-compose -p <COMPOSE_NAME> -f <COMPOSE_FILE> build`.
+* Pour lancer un docker compose: `docker-compose -p <COMPOSE_NAME> -f <COMPOSE_FILE> up -d`.
+* Pour restart un docker compose: `docker-compose -p <COMPOSE_NAME> -f <COMPOSE_FILE> restart`.
+* Pour arrêter un docker compose: `docker-compose -p <COMPOSE_NAME> -f <COMPOSE_FILE> down`.
+* Pour accéder au logs d'un conteneur:`docker logs <NOM_DU_SERVICE/ID_CONTAINER>`.
+* Pour supprimer un container docker:`docker rm <ID_CONTAINER>`.
+* Pour supprimer les images qui ne sont pas utiliser:`docker image prune`.
+* Pour supprimer les volumes qui ne sont pas utiliser:`docker volume prune`.
+## Remarque:
+Tout changement fait sur un conteneur docker ne se répercute pas sur le Dockerfile, Donc si vous voulez effectuer un changement sur une configuration du conteneur il faut la faire dans le dockerfile.
 # WEB interne
 
 ## Maintenance
 
 ### Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-Mettre a jour les logiciel pour le web interne equivaut a faire le faire sur le web publique
+Mettre a jour les logiciel pour le web interne équivaut a le faire sur le web publique
 (
 cfr [maintenance web publique](https://github.com/cyrilGrandjean/admin2/wiki/documentation-du-Web-Public#proc%C3%A9dure-pour-mettre-%C3%A0-jour-les-logiciels-serveur))
 
@@ -74,7 +89,7 @@ obtenir une réponse
 
 ### Erreur fréquentes
 
-* impossible de trouver/atteindre une ressource demandée par le virtual hosting il faut règlé cella en allant dans le
+* impossible de trouver/atteindre une ressource demandée par le virtual hosting il faut réglé cella en allant dans le
   fichier `sites_woody.conf` et aller vérifier si le virtual hosting est bien rédiger.
 
 # DNS interne
@@ -121,6 +136,27 @@ cfr [wiki DNS publique](https://github.com/cyrilGrandjean/admin2/wiki/documentat
   suivante `listen-on port 53 { any; };`
 
 # Nouveau post utilisateur
+## ajouter un utilisateur:
+* Mettre down le docker-compose.
+* Dupliquer le dossier [default](https://github.com/cyrilGrandjean/admin2/tree/dev/employes) et renommer la copie par le nom de l'utilisateur.
+* Rajouter dans le docker compose un nouveau service tel que :
+```
+<nom user>:
+        build: ./employes/<nom du dossier>
+        container_name: <nom user>
+        stdin_open: true
+        dns: <adresse ip serveur dns>
+        networks:
+            entreprise:
+                ipv4_address: <adresse ip>
+        volumes: 
+            - /home/cyril/certificate/ca.crt:/usr/local/share/ca-certificates/ca.crt
+```
+* Construire les images
+* Lancer le docker compose
+S'il faut modifier certaine config de l'utilisateur, il suffit de modifier le dockerfile se trouvant dans son dossier.
+
+
 
 ## En cas d'ajout d'un utilisateur
 
