@@ -26,7 +26,7 @@ Les fichier de configuration du service interne sont les suivants:
 
 # Docker:
 
-Dans le cadre du projet, afin de le stimuler, nous avons créer des dockerfile. Ils sont utiliser dans le [docker compose](https://github.com/cyrilGrandjean/admin2/blob/dev/docker-compose.yml).
+Dans le cadre du projet, afin de le simuler, nous avons créer des dockerfile. Ils sont utiliser dans le [docker compose](https://github.com/cyrilGrandjean/admin2/blob/dev/docker-compose.yml).
 ## Liste de commande utiles:
 * Pour voir quel conteneur est lancé: `docker ps`.
 * Pour construire tout les image present dans le dock-compose: `docker-compose -p <COMPOSE_NAME> -f <COMPOSE_FILE> build`.
