@@ -1,0 +1,5 @@
+- Cyril:
+  - 
+- Quentin:
+  - https://ephec-my.sharepoint.com/:v:/g/personal/he201860_students_ephec_be/EXCkvj7CTAFAjzDu95XnPuQBLoicjQb-yb0Oim2dO0g-pg?e=8cQ35V
+- Mikael:
