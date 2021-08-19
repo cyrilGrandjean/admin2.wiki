@@ -26,13 +26,12 @@ Mettre en place un fail2ban pour pouvoir empêcher les ips suspecte d'accéder �
 Utiliser SPF qui permet d'empêcher les envois de mail de n'importe où dans le monde ce qui limite les envois au serveur et aux adresses IP qui auront été prédéfinies
 
 # Contre-mesures mises en place
-Chiffrer les mails grâce à ssl/tls pour que les mails ne puissent pas être lus durant les échanges
+Tous d'abort pour les contres mesures qui vont être mise en place, nous aurons le chiffrements des mails grâce à ssl/tls pour que les mails ne puissent pas être lus durant les échanges
 
-Déployé SPF/DKIM/DMARK
+Ensuite un déployé SPF/DKIM/DMARK va être mis en place pour avoir une bonne authentification des mails 
 
-Mise en place d'un fail2ban pour permettre de filtrer les mails qui seraient indésirables (SPAM)
+Dernièrement mise un place d'un spamAssassin pour pouvoir bloquer les potentiel spam
 
-Déploiement d'un fail2ban pour pouvoir empêcher les ips qui seraient suspecte
 
 # Risque résiduel 
 - Si les utilisateurs de mails ne font pas attention et clic sur des liens non sécurisés dans des mails
