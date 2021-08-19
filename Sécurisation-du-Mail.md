@@ -211,7 +211,7 @@ opendkim-testkey: key OK
 
 Ces que tous va bien
 
-# Instalation DMARC
+# Installation DMARC
 
 Tous d'abord installé le packet opendmarc
 ```
@@ -241,7 +241,7 @@ Pour tester l'enregistrement DMARC
 dig txt + short _dmarc.example.com
 ```
 
-# Instalation SpamAssassin
+# Installation SpamAssassin
 
 Tout d'abord installé spamAssassin
 ```
