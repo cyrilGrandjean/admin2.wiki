@@ -136,7 +136,7 @@ Créé ensuite une table de signature
  /etc/opendkim/signing.table
 ```
 
-Créé ce fichier 
+Ajouté dans ce fichier 
 ```
 *@l2-4.ephec-ti.be default._domainkey.l2-4.ephec-ti.be
 ```
