@@ -1,5 +1,7 @@
-- Cyril:
-  - 
-- Quentin:
-  - https://ephec-my.sharepoint.com/:v:/g/personal/he201860_students_ephec_be/EXCkvj7CTAFAjzDu95XnPuQBLoicjQb-yb0Oim2dO0g-pg?e=8cQ35V
-- Mikael:
+* Cyril:
+  - https://ephec-my.sharepoint.com/:v:/g/personal/he201803_students_ephec_be/ERhct7JQskhFrv9CvQvCGcMBvfpsUH0RlGe1o783nbWNHg?e=uBrlJY
+
+* Quentin:
+  - https://ephec-my.sharepoint.com/:v:/g/personal/he201860_students_ephec_be/EbDpvtQDsmBHhBR3djIH33sBJ88c078JLTQ-0PSjd7cbvQ?e=SvP0Ng
+
+* Mikael:
