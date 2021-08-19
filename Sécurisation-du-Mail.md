@@ -53,11 +53,6 @@ Ensuite installer SPF avec
 apt install postfix-policyd-spf-python
 ```
 
-Pour tester le bon fonctionnement de spf utilisé 
-```
-dig l2-4.ephec-ti.be TXT @localhost
-```
-
 Pour activer le service ajouté ceci commande dans le fichier /etc/postfix/master.cf
 ```
 policy-spf unix - nn - - spawn
@@ -73,6 +68,11 @@ smtpd_recipient_restrictions =
 ```
 
 ensuite relancer le service postfix
+
+Pour tester le bon fonctionnement de spf utilisé 
+```
+dig l2-4.ephec-ti.be TXT @localhost
+```
 
 # Installation Opendkim
 
