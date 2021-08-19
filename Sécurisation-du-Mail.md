@@ -1,3 +1,4 @@
+[Video securisation](https://ephec-my.sharepoint.com/:v:/g/personal/he201775_students_ephec_be/ER7iin4fiZRIi7ISFm3CuXEBYOrvdV82IAgssrV-qkwTNw?e=IEGSKN)
 # Risque
 * Le standard SMTP envoie les mails de manière non crypté et sans authentification, chaque message étant donc exposé à la vue de n'importe qui, tout le monde peut les intercepter et ainsi voir leur contenu.
 
