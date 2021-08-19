@@ -46,7 +46,7 @@ Dans le fichier de zone du DNS externe ajouter le record
 @	IN	TXT	"v=spf1 include:mail.domaine ip4:YOUR_IPv4_ADDRESS ~all"
 ```
 
-Relancer Bin9 
+Relancer Bind9 
 
 Pour tester le bon fonctionnement de spf utilisé 
 ```
