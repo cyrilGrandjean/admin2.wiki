@@ -188,10 +188,9 @@ La chaine de caractère après le "p" est la clé public
 
 Faite alors un enregistrement TXT dans votre DNS externe en ajoutant default._domainkey
 ```
-default._domainkey      IN      TXT     ( "v=DKIM1; h=sha256; k=rsa; "
-          "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuFtVhniEqek+0aIAshBDI3Cxdf+cFJzpwbbYSPnZojQZO722VjyiLgsrSvlO5WTmxjRn7UK+IBEV4PYoJQxK3XSOntqb5W/4XMkcDmujw10m2oTVk40ft2SmZBE2rGHjv3RJBdoqDzmLXrUmu6lzDNaqbglg7smZLf+6dCSUSemdL6pHKdHlViNeJWnz50OTPrluVJce9gB+Kw"
-          "grsFL3RlHrIXFe8LMj7v3FykSORUdsgXfVKuu4tSJGhAWqgwpw/2Mn3EnNKbL5q3kOoB/EXHEKG2LgT0/pAq9CSfdSVOy6lXNbmoafoFIALucjxiOiCuxxH4W/3P3aJZVY/aHITwIDAQAB" )  ; ----- DKIM key default for l2-4.ephec-ti.be
-
+default._domainkey      IN      TXT     (  "v=DKIM1; h=sha256; k=rsa; "
+          "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyqYJ6nTsrfVcLGzPyFPus2feXP04K02SUsbZqVwkse7rYWI3KUCAbq3bA8Q2mLECPYsBJcdfF7DXjf42JfKu7he3UqXGXKH6Y4P3eMb7ghMk5N7NpwRXCoNs8syKQ4TIdfPOhu90jRkKJc9U2MXkUp02Nt0cvcsM0qHo+u1EgPknqJQGPSi0dc5iCrfnpzrxvH4dWmBiRW9hlv"
+          "0hd+4viEKEHVYG/jHIJeWF6Ra8IjVuSam3Qbe0eAk1UtBjtoHQUXHWBbwFdb6LM5z6TmLEZ5dWJf82UPvmwQZ+/Zck0Z3NKL6DsMem2+g3zjzSv2xOOWz1kWrtdl1uBgLWUFX1+wIDAQAB" )  ; ----- DKIM key default for l2-4.ephec-ti.be
 ```
 
 Pour tester la clé DKIM utilisé la commande
@@ -219,25 +218,60 @@ apt-get install opendmarc
 
 Dans le fichier de zone du dns externe ajouter 
 ```
-_dmarc	in	TXT	"v=DMARC1; p=none; pct=100; rua=mailto:mikael@l2-4.ephec-ti.be"
+_dmarc TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@example.com;ruf=mailto:dmarc@example.com;rf=afrf" )
 ```
 
-Allé dans le fichier /etc/opendmarc.conf remplacé le socket par
+Allé dans le fichier /etc/opendmarc.conf et ajouté
 ```
-Socket inet : 8892@localhost
+AuthservID mail.example.com
+PidFile /var/run/opendmarc.pid #Debian default
+RejectFailures false
+Syslog true
+TrustedAuthservIDs mail.example.com,mail2.example.com
+UMask 0002
+UserID opendmarc:opendmarc
+IgnoreHosts /etc/opendmarc/ignore.hosts
+HistoryFile /var/run/opendmarc/opendmarc.dat
+#for testing:
+SoftwareHeader true
 ```
 
-Ajouter dans /etc/postfix/main.cf 
+Créé les fichié d'exclusion
 ```
-milter_default_action = accepter
-protocole_milter = 2
-smtpd_milters = inet:localhost:8892
-non_smtpd_milters = inet:localhost:8892
+mkdir /etc/opendmarc/
+nano /etc/opendmarc/ignore.hosts
 ```
 
-Pour tester l'enregistrement DMARC
+Et ajouté 
 ```
-dig txt + short _dmarc.example.com
+localhost
+10.0.0.0/24
+```
+
+Maintenant dans le fichier opendmarc ajouté
+```
+SOCKET="inet:54321@localhost"
+```
+
+Ensuite démaré le service opendmarc
+```
+service opendmarc start
+```
+
+Dans le fichier /etc/postfix/main.cf ajouté 
+```
+smtpd_milters = inet:localhost:12345,inet:localhost:54321
+non_smtpd_milters = $smtpd_milters
+```
+
+On doit ensuite relancé Postfix
+```
+service postfix reload
+```
+
+Pour tester l'enregistrement DMARC allé sur https://dmarcian.com/dmarc-inspector/?domain=skyminds.net ou avec la commande
+```
+dig txt +short _dmarc.l2-4.ephec-ti.be
 ```
 
 # Installation SpamAssassin
