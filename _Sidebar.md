@@ -36,6 +36,9 @@
 * [Documentation](https://github.com/cyrilGrandjean/admin2/wiki/documentation-du-Prototype)
 * [Sécurisation](https://github.com/cyrilGrandjean/admin2/wiki/Sécurisation-du-Prototype)
 
+# Vidéo présentation
+* [Vidéos présentation aout](https://github.com/cyrilGrandjean/admin2/wiki/Vid%C3%A9o-pr%C3%A9sentation-aout)
+
 # Sources
 * [Sources](https://github.com/cyrilGrandjean/admin2/wiki/Sources)
 
