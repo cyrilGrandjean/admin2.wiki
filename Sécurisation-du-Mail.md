@@ -48,14 +48,14 @@ Dans le fichier de zone du DNS externe ajouter le record
 
 Relancer Bind9 
 
-Pour tester le bon fonctionnement de spf utilisé 
-```
-dig l2-4.ephec-ti.be TXT @localhost
-```
-
 Ensuite installer SPF avec
 ```
 apt install postfix-policyd-spf-python
+```
+
+Pour tester le bon fonctionnement de spf utilisé 
+```
+dig l2-4.ephec-ti.be TXT @localhost
 ```
 
 Pour activer le service ajouté ceci commande dans le fichier /etc/postfix/master.cf
