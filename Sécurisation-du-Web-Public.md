@@ -133,14 +133,8 @@ exemple. La couche d'abstraction permet de séparer le traitement de la base de 
 ## Droit de Database
 
 ### Risque
-
-Le site web possède des droits d'accès a la DB. L'attaquant vas prendre le droit du site web et agir sur la base de
-donnée.
-
+La base de donnée est accessible de l extérieur du serveur et donc accessible par tout le monde
 ### Contre mesure
-
-Restreindre les droits du site a simplement aller chercher des données dans la DB et de pouvoir modifier seulement
-certaine table.
 
 le port de la base de donnée n'est pas accessible depuis l extérieure.
 
@@ -152,7 +146,95 @@ résultat
 	3306/tcp closed mysql
 ```
 
+
+### Risque
+Le site web possède tous les droits d'accès a la DB. L'attaquant va prendre le droit du site web et agir sur la base de
+donnée.
+
+### Contre mesure
+Restreindre les droits du site a simplement aller chercher des données dans la DB et de pouvoir modifier seulement
+certaine table.
+
+Pour restreindre les droits on doit créer un utilisateur dans [woody.sql](https://github.com/cyrilGrandjean/admin2/blob/dev/database/woody.sql).
+On rajoute donc les lignes suivantes dedans :
+```
+CREATE USER 'userweb'@192.168.10.2 IDENTIFIED BY 'motdepasse'; -- mdp à changer
+
+# Donner des permissions à l'utilisateur
+GRANT SELECT ON 'clients' TO 'userweb'@192.168.10.2;
+GRANT INSERT ON 'clients' TO 'userweb'@192.168.10.2;
+
+
+GRANT SELECT ON 'commandes' TO 'userweb'@192.168.10.2;
+GRANT INSERT ON 'commandes' TO 'userweb'@192.168.10.2;
+```
+
+On doit aussi modifier le fichier [index.php](https://github.com/cyrilGrandjean/admin2/blob/dev/web/b2b/index.php) pour qu'il utilise l'utilisateur que l'on vient de créer:
+
+```
+<?php
+try { 
+    // insérer le nom d'utilisateur ou il est noté 'userweb'
+    // insérer le mots de passe, de l'utilisateur utilisé, ou il est noté 'motdepasse'
+    $objetPdo = new PDO('mysql:host=192.168.10.2;dbname=woody;charset=utf8', 'userweb', 'motdepasse');
+    echo "connect OK";
+    $pdoStat = $objetPdo->prepare('SELECT * FROM clients');
+    $request = $pdoStat->execute();
+    $clients = $pdoStat->fetchAll();
+
+} catch (PDOException $e) {
+    echo $e;
+}
+?>
+...
+```
+
+### Risque
+Le serveur web possède tous les droits sur chaque fichier. Donc si le serveur est corrompu par quelqu'un il peut faire ce qu'il veut sur le serveur.
+### Contre mesure
+Nous allons modifier les permissions des fichiers et des répertoires.
+
+On ajoute un groupe pour le site A :
+```
+groupadd www-site-a
+```
+On fait de même pour le site B :
+```
+groupadd www-site-b
+```
+On ajoute le groupe www-site-a à l’utilisateur A :
+```
+usermod -a -G www-site-a usera
+```
+On ajoute le groupe www-site-b à l’utilisateur B :
+```
+usermod -a -G www-site-b userb
+```
+
+On change les permissions de tous les fichiers et répertoires récursivement pour chaque site :
+```
+chown -R root:www-site-a /var/www/site-a
+chown -R root:www-site-b /var/www/site-b
+```
+Tous les répertoires doivent avoir les droits 1775 :
+* seul le root et utilisateur peuvent supprimer les fichiers
+* utilisateur : peut lire écrire exécuté.
+* groupe : peut lire écrire exécuté.
+* public : seulement en lecture et exécution.
+```
+find /var/www -type d -exec chmod 2775 {} +
+```
+Tous les fichiers doivent être en 664 :
+* utilisateur : peut lire écrire.
+* groupe : peut lire écrire.
+* public : seulement en lecture.
+```
+find /var/www -type f -exec chmod 0664 {} +
+```
+
+
 # Source
 
 * https://stackoverflow.com/questions/60174/how-can-i-prevent-sql-injection-in-php
 * https://fr.wikipedia.org/wiki/PHP_Data_Objects
+* https://tech.feub.net/2014/06/permissions-des-fichiers-et-repertoires-dun-serveur-web/
