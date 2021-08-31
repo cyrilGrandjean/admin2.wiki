@@ -130,7 +130,7 @@ La mise en place d'un PDO permet d’empêcher les injections SQL. PDO constitue
 entre l'application PHP et un système de gestion de base de données (SGDB) tel que MySQL, PostgreSQL ou MariaDB par
 exemple. La couche d'abstraction permet de séparer le traitement de la base de données proprement dite.
 
-## Droit de Database
+## Database
 
 ### Risque
 La base de donnée est accessible de l extérieur du serveur et donc accessible par tout le monde
