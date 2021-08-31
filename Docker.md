@@ -3,7 +3,7 @@
 Dans le cadre du projet, afin de le simuler, nous avons créer des dockerfile. Ils sont utiliser dans le [docker compose](https://github.com/cyrilGrandjean/admin2/blob/dev/docker-compose.yml).
 
 Pour créer un service nous procédons de cette facons 
-'''
+```
 services:
     "nom du service":
         build: ./database
@@ -12,7 +12,7 @@ services:
         networks:
             entreprise:
                 ipv4_address: "ip dans l'entreprise"
-'''
+```
 
 Pour créer un utilisateur nous procédons de cette facons 
 ```
